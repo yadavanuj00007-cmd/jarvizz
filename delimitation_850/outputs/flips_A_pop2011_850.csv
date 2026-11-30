@@ -1,0 +1,62 @@
+new_pc_id,state,parent_pcs,majority_parent_2024_winner,winner_front,winner_party_attributed,nda_pct,india_pct,margin_pct,reserved
+A_pop2011_850:WES:Maharashtra:045,Maharashtra,Mumbai North West (99%); Mumbai North central (1%),NDA,INDIA,Shiv Sena (Uddhav Balasaheb Thackrey),48.16,48.17,0.01,GEN
+A_pop2011_850:HIN:Jharkhand:019,Jharkhand,Ranchi (65%); Lohardaga (35%),NDA,INDIA,Indian National Congress,42.7,42.74,0.04,SC
+A_pop2011_850:HIN:Uttar Pradesh:089,Uttar Pradesh,Bhadohi (63%); Allahabad (37%),NDA,INDIA,All India Trinamool Congress,43.09,43.19,0.11,GEN
+A_pop2011_850:SOU:Telangana:003,Telangana,Zahirabad (68%); Nizamabad (32%),INDIA,NDA,Bharatiya Janata Party,41.95,41.82,0.12,GEN
+A_pop2011_850:SOU:Andhra Pradesh:025,Andhra Pradesh,Kadapa (46%); Rajampet (26%); Nellore (22%); Thirupathi(SC) (7%),OTH:Yuvajana Sramika Rythu Congress Party,NDA,Telugu Desam,45.39,7.33,0.13,GEN
+A_pop2011_850:HIN:Uttar Pradesh:006,Uttar Pradesh,Nagina (67%); Moradabad (30%); Bijnor (3%),OTH:Aazad Samaj Party (Kanshi Ram),NDA,Bharatiya Janata Party,35.82,23.79,0.17,GEN
+A_pop2011_850:WES:Maharashtra:071,Maharashtra,Satara (78%); Madha (22%),NDA,INDIA,Nationalist Congress Party – Sharadchandra Pawar,45.93,46.1,0.17,GEN
+A_pop2011_850:HIN:Haryana:014,Haryana,Bhiwani-Mahendragarh (66%); Gurgaon (21%); Rohtak (13%),NDA,INDIA,Indian National Congress,48.22,48.46,0.23,GEN
+A_pop2011_850:HIN:Bihar:070,Bihar,Gaya (54%); Jahanabad (31%); Aurangabad (15%),NDA,INDIA,Rashtriya Janata Dal,44.66,44.99,0.33,GEN
+A_pop2011_850:HIN:Haryana:011,Haryana,Bhiwani-Mahendragarh (55%); Hisar (45%),NDA,INDIA,Indian National Congress,47.06,47.44,0.38,GEN
+A_pop2011_850:HIN:Uttar Pradesh:105,Uttar Pradesh,Domariyaganj (100%),NDA,INDIA,Samajwadi Party,43.25,43.7,0.45,GEN
+A_pop2011_850:SOU:Kerala:011,Kerala,Thrissur (73%); Alathur (27%),NDA,INDIA:LDF,Communist Party of India,33.07,66.34,0.69,GEN
+A_pop2011_850:NOR:Punjab:012,Punjab,Faridkot (62%); Ludhiana (23%); Fatehgarh Sahib (14%),IND:9:SARABJEET SINGH KHALSA,INDIA:AAP,Aam Aadmi Party,16.15,46.65,0.87,SC
+A_pop2011_850:WES:Maharashtra:059,Maharashtra,Shirdi (61%); Pune (39%),INDIA,NDA,Shiv Sena,45.0,44.11,0.89,GEN
+A_pop2011_850:WES:Maharashtra:014,Maharashtra,Ramtek (55%); Nagpur (45%),INDIA,NDA,Shiv Sena,47.74,46.64,1.1,GEN
+A_pop2011_850:EAS:West Bengal:044,West Bengal,Arambagh (67%); Tamluk (33%),INDIA:AITC,NDA,Bharatiya Janata Party,46.83,51.24,1.4,GEN
+A_pop2011_850:HIN:Rajasthan:016,Rajasthan,Alwar (67%); Dausa (20%); Jaipur Rural (14%),NDA,INDIA,Indian National Congress,48.21,49.63,1.42,GEN
+A_pop2011_850:WES:Maharashtra:043,Maharashtra,Mumbai North West (52%); Mumbai North East (48%),NDA,INDIA,Shiv Sena (Uddhav Balasaheb Thackrey),47.23,48.71,1.48,GEN
+A_pop2011_850:HIN:Uttar Pradesh:055,Uttar Pradesh,Misrikh (83%); Unnao (17%),NDA,INDIA,Samajwadi Party,43.26,44.76,1.5,GEN
+A_pop2011_850:SOU:Telangana:001,Telangana,Adilabad (50%); Peddapalle (50%),NDA,INDIA,Indian National Congress,39.5,41.18,1.69,GEN
+A_pop2011_850:HIN:Uttar Pradesh:054,Uttar Pradesh,Hardoi (79%); Misrikh (21%),NDA,INDIA,Samajwadi Party,42.27,43.98,1.71,SC
+A_pop2011_850:HIN:Uttar Pradesh:133,Uttar Pradesh,Chandauli (42%); Machhlishahr (34%); Robertsganj (23%),INDIA,NDA,Bharatiya Janata Party,43.16,41.44,1.71,SC
+A_pop2011_850:HIN:Uttar Pradesh:079,Uttar Pradesh,Hamirpur (78%); Jhansi (22%),INDIA,NDA,Bharatiya Janata Party,45.88,44.13,1.75,SC
+A_pop2011_850:HIN:Chhattisgarh:005,Chhattisgarh,Korba (64%); Bilaspur (36%),INDIA,NDA,Bharatiya Janata Party,46.68,44.88,1.8,ST
+A_pop2011_850:HIN:Haryana:015,Haryana,Gurgaon (79%); Rohtak (21%),NDA,INDIA,Indian National Congress,47.54,49.4,1.86,GEN
+A_pop2011_850:HIN:Uttar Pradesh:004,Uttar Pradesh,Muzaffarnagar (66%); Kairana (18%); Bijnor (16%),INDIA,NDA,Bharatiya Janata Party,43.66,41.73,1.93,GEN
+A_pop2011_850:HIN:Rajasthan:034,Rajasthan,Jalore (66%); Barmer (34%),NDA,INDIA,Indian National Congress,40.28,42.23,1.94,SC
+A_pop2011_850:WES:Maharashtra:036,Maharashtra,Bhiwandi (63%); Palghar (37%),INDIA,NDA,Bharatiya Janata Party,38.71,36.74,1.97,ST
+A_pop2011_850:HIN:Rajasthan:010,Rajasthan,Jaipur Rural (62%); Sikar (38%),NDA,INDIA,Indian National Congress,47.78,49.82,2.04,GEN
+A_pop2011_850:HIN:Uttar Pradesh:095,Uttar Pradesh,Ambedkar Nagar (52%); Faizabad (48%),INDIA,NDA,Bharatiya Janata Party,45.35,43.27,2.09,GEN
+A_pop2011_850:HIN:Uttar Pradesh:005,Uttar Pradesh,Muzaffarnagar (61%); Bijnor (39%),INDIA,NDA,Bharatiya Janata Party,42.36,39.81,2.55,GEN
+A_pop2011_850:WES:Maharashtra:058,Maharashtra,Pune (43%); Shirur (36%); Baramati (21%),NDA,INDIA,Indian National Congress,45.51,48.15,2.65,GEN
+A_pop2011_850:HIN:Uttar Pradesh:112,Uttar Pradesh,Gorakhpur (73%); Sant Kabir Nagar (27%),NDA,INDIA,Samajwadi Party,43.8,46.47,2.67,GEN
+A_pop2011_850:WES:Maharashtra:070,Maharashtra,Satara (58%); Madha (42%),NDA,INDIA,Nationalist Congress Party – Sharadchandra Pawar,44.2,46.95,2.75,SC
+A_pop2011_850:HIN:Uttar Pradesh:049,Uttar Pradesh,Dhaurahra (63%); Kheri (37%),INDIA,NDA,Bharatiya Janata Party,43.97,41.08,2.89,GEN
+A_pop2011_850:HIN:Uttar Pradesh:037,Uttar Pradesh,Mainpuri (60%); Agra (28%); Etah (11%),INDIA,NDA,Bharatiya Janata Party,46.61,43.53,3.08,GEN
+A_pop2011_850:NOR:Punjab:015,Punjab,Faridkot (57%); Bathinda (39%); Firozpur (3%),IND:9:SARABJEET SINGH KHALSA,INDIA:AAP,Aam Aadmi Party,11.52,42.73,3.17,GEN
+A_pop2011_850:HIN:Uttar Pradesh:008,Uttar Pradesh,Moradabad (41%); Nagina (30%); Bijnor (29%),INDIA,NDA,Bharatiya Janata Party,38.75,35.49,3.26,GEN
+A_pop2011_850:HIN:Uttar Pradesh:138,Uttar Pradesh,Mirzapur (74%); Robertsganj (26%),NDA,INDIA,Samajwadi Party,40.07,43.45,3.38,GEN
+A_pop2011_850:SOU:Andhra Pradesh:024,Andhra Pradesh,Thirupathi(SC) (75%); Nellore (25%),OTH:Yuvajana Sramika Rythu Congress Party,NDA,Bharatiya Janata Party,47.92,4.75,3.61,SC
+A_pop2011_850:HIN:Uttar Pradesh:058,Uttar Pradesh,Mohanlalganj (98%); Unnao (2%),INDIA,NDA,Bharatiya Janata Party,48.4,44.78,3.62,GEN
+A_pop2011_850:WES:Gujarat:002,Gujarat,Banaskantha (68%); Kachchh (32%),INDIA,NDA,Bharatiya Janata Party,50.54,46.84,3.69,GEN
+A_pop2011_850:HIN:Uttar Pradesh:066,Uttar Pradesh,Farrukhabad (60%); Sultanpur (40%),NDA,INDIA,Samajwadi Party,42.83,46.73,3.9,SC
+A_pop2011_850:HIN:Uttar Pradesh:113,Uttar Pradesh,Bansgaon (92%); Sant Kabir Nagar (8%),NDA,INDIA,Indian National Congress,43.2,47.13,3.93,SC
+A_pop2011_850:HIN:Uttar Pradesh:014,Uttar Pradesh,Amroha (71%); Baghpat (29%),NDA,INDIA,Indian National Congress,39.64,43.56,3.93,GEN
+A_pop2011_850:HIN:Uttar Pradesh:033,Uttar Pradesh,Fatehpur Sikri (53%); Firozabad (47%),NDA,INDIA,Indian National Congress,40.65,44.94,4.29,GEN
+A_pop2011_850:HIN:Uttar Pradesh:088,Uttar Pradesh,Phulpur (92%); Bhadohi (8%),NDA,INDIA,Samajwadi Party,41.78,46.39,4.61,GEN
+A_pop2011_850:SOU:Andhra Pradesh:034,Andhra Pradesh,Thirupathi(SC) (66%); Chittoor(SC) (34%),OTH:Yuvajana Sramika Rythu Congress Party,NDA,Bharatiya Janata Party,48.86,3.92,5.0,GEN
+A_pop2011_850:NOR:Punjab:005,Punjab,Khadoor Sahib (39%); Jalandhar (32%); Hoshiarpur (29%),IND:3:AMRITPAL SINGH,INDIA:INC,Indian National Congress,16.24,52.01,5.28,SC
+A_pop2011_850:HIN:Uttar Pradesh:109,Uttar Pradesh,Maharajganj (85%); Sant Kabir Nagar (15%),NDA,INDIA,Indian National Congress,43.91,49.68,5.77,GEN
+A_pop2011_850:HIN:Haryana:006,Haryana,Sonipat (54%); Karnal (46%),INDIA,NDA,Bharatiya Janata Party,50.75,44.73,6.02,GEN
+A_pop2011_850:HIN:Uttar Pradesh:125,Uttar Pradesh,Ballia (64%); Salempur (36%),INDIA,NDA,Bharatiya Janata Party,49.1,41.05,8.05,GEN
+A_pop2011_850:HIN:Bihar:020,Bihar,Katihar (71%); Purnia (26%); Madhepura (3%),INDIA,NDA,Janata Dal  (United),45.59,37.45,8.14,ST
+A_pop2011_850:HIN:Uttar Pradesh:118,Uttar Pradesh,Salempur (62%); Bansgaon (30%); Lalganj (8%),INDIA,NDA,Bharatiya Janata Party,49.44,40.26,9.18,GEN
+A_pop2011_850:HIN:Haryana:012,Haryana,Bhiwani-Mahendragarh (42%); Rohtak (38%); Hisar (20%),NDA,INDIA,Indian National Congress,43.01,53.18,10.17,GEN
+A_pop2011_850:HIN:Uttar Pradesh:007,Uttar Pradesh,Nagina (57%); Bijnor (39%); Moradabad (4%),OTH:Aazad Samaj Party (Kanshi Ram),NDA,Bharatiya Janata Party,38.14,22.68,10.6,GEN
+A_pop2011_850:WES:Goa:001,Goa,South Goa (51%); North Goa (49%),INDIA,NDA,Bharatiya Janata Party,51.56,40.11,11.45,GEN
+A_pop2011_850:HIN:Rajasthan:027,Rajasthan,Nagaur (52%); Rajsamand (48%),INDIA,NDA,Bharatiya Janata Party,54.45,40.99,13.46,GEN
+A_pop2011_850:NOR:Assam:021,Assam,Jorhat (53%); Dibrugarh (47%),INDIA,NDA,Bharatiya Janata Party,49.56,34.12,15.44,GEN
+A_pop2011_850:HIN:Bihar:017,Bihar,Kishanganj (55%); Purnia (45%),INDIA,NDA,Janata Dal  (United),37.8,21.27,16.43,GEN
+A_pop2011_850:WES:Dadra & Nagar :001,Dadra & Nagar Haveli and Daman & Diu,Daman & Diu (65%); Dadar & Nagar Haveli (35%),IND:1:PATEL UMESHBHAI BABUBHAI,NDA,Bharatiya Janata Party,53.92,29.1,24.81,GEN

@@ -1,0 +1,181 @@
+new_pc_id,state,parent_pcs,winner_front,nda_pct,india_pct,margin_pct
+G_uniform50_ceil:HIN:Bihar:046,Bihar,Patliputra (62%); Patna Sahib (38%),NDA,47.05,47.02,0.03
+G_uniform50_ceil:HIN:Rajasthan:012,Rajasthan,Alwar (69%); Jaipur Rural (17%); Dausa (14%),INDIA,48.86,48.92,0.06
+G_uniform50_ceil:WES:Maharashtra:051,Maharashtra,Maval (64%); Baramati (36%),INDIA,46.16,46.27,0.12
+G_uniform50_ceil:SOU:Karnataka:019,Karnataka,Davanagere (60%); Chitradurga (40%),NDA,47.67,47.54,0.13
+G_uniform50_ceil:HIN:Uttar Pradesh:004,Uttar Pradesh,Muzaffarnagar (74%); Bijnor (26%),INDIA,41.48,41.62,0.14
+G_uniform50_ceil:WES:Maharashtra:070,Maharashtra,Hatkanangale (93%); Kolhapur (7%),NDA,40.5,40.34,0.15
+G_uniform50_ceil:SOU:Karnataka:016,Karnataka,Haveri (68%); Bellary (32%),INDIA,49.25,49.44,0.19
+G_uniform50_ceil:HIN:Rajasthan:032,Rajasthan,Banswara (52%); Chittorgarh (48%),INDIA,46.17,46.43,0.26
+G_uniform50_ceil:HIN:Rajasthan:013,Rajasthan,Alwar (75%); Dausa (14%); Bharatpur (11%),INDIA,48.68,49.04,0.36
+G_uniform50_ceil:EAS:West Bengal:043,West Bengal,Arambagh (99%); Tamluk (1%),INDIA:AITC,45.85,52.22,0.37
+G_uniform50_ceil:SOU:Andhra Pradesh:029,Andhra Pradesh,Kadapa (60%); Nandyal (40%),NDA,45.14,8.11,0.45
+G_uniform50_ceil:NOR:Punjab:005,Punjab,Khadoor Sahib (62%); Hoshiarpur (31%); Jalandhar (7%),IND:3:AMRITPAL SINGH,13.12,46.78,0.48
+G_uniform50_ceil:HIN:Uttar Pradesh:119,Uttar Pradesh,Mirzapur (91%); Robertsganj (9%),INDIA,41.45,41.96,0.51
+G_uniform50_ceil:SOU:Kerala:015,Kerala,Thrissur (81%); Chalakudy (19%),NDA,32.96,64.29,0.54
+G_uniform50_ceil:HIN:Uttar Pradesh:036,Uttar Pradesh,Bareilly (84%); Aonla (10%); Pilibhit (5%),INDIA,48.4,48.98,0.58
+G_uniform50_ceil:SOU:Telangana:003,Telangana,Zahirabad (74%); Nizamabad (26%),INDIA,41.44,42.03,0.59
+G_uniform50_ceil:SOU:Karnataka:037,Karnataka,Hassan (89%); Mandya (11%),INDIA,48.12,48.77,0.65
+G_uniform50_ceil:SOU:Andhra Pradesh:036,Andhra Pradesh,Rajampet (78%); Chittoor(SC) (22%),OTH:Yuvajana Sramika Rythu Congress Party,45.86,3.94,0.82
+G_uniform50_ceil:SOU:Andhra Pradesh:027,Andhra Pradesh,Kadapa (41%); Nellore (23%); Rajampet (22%); Thirupathi(SC) (14%),NDA,45.83,7.08,0.82
+G_uniform50_ceil:WES:Maharashtra:042,Maharashtra,Mumbai North West (53%); Mumbai North central (47%),INDIA,47.92,48.76,0.84
+G_uniform50_ceil:EAS:West Bengal:001,West Bengal,Coochbehar (81%); Jalpaiguri (19%),INDIA:AITC,47.09,50.95,0.88
+G_uniform50_ceil:HIN:Bihar:056,Bihar,Aurangabad (61%); Gaya (39%),INDIA,46.0,46.9,0.9
+G_uniform50_ceil:SOU:Karnataka:018,Karnataka,Chitradurga (78%); Bellary (22%),NDA,49.13,48.19,0.95
+G_uniform50_ceil:EAS:West Bengal:053,West Bengal,Bankura (62%); Purulia (38%),INDIA:AITC,42.07,51.49,0.95
+G_uniform50_ceil:NOR:Punjab:013,Punjab,Faridkot (71%); Khadoor Sahib (18%); Firozpur (11%),INDIA:AAP,12.71,40.57,0.99
+G_uniform50_ceil:WES:Maharashtra:065,Maharashtra,Satara (71%); Madha (29%),INDIA,45.35,46.39,1.04
+G_uniform50_ceil:EAS:West Bengal:002,West Bengal,Coochbehar (81%); Alipurduars (19%),INDIA:AITC,47.15,50.79,1.04
+G_uniform50_ceil:HIN:Haryana:002,Haryana,Ambala (58%); Kurukshetra (42%),INDIA,45.51,46.58,1.07
+G_uniform50_ceil:HIN:Uttar Pradesh:075,Uttar Pradesh,Kaushambi (92%); Pratapgarh (8%); Phulpur (0%),INDIA,45.54,46.65,1.11
+G_uniform50_ceil:EAS:West Bengal:044,West Bengal,Tamluk (76%); Ghatal (24%),NDA,47.06,51.18,1.15
+G_uniform50_ceil:SOU:Karnataka:012,Karnataka,Koppal (66%); Haveri (34%),INDIA,48.11,49.27,1.16
+G_uniform50_ceil:SOU:Telangana:008,Telangana,Medak (75%); Zahirabad (25%),NDA,35.28,34.05,1.22
+G_uniform50_ceil:HIN:Chhattisgarh:001,Chhattisgarh,SURGUJA (58%); Korba (42%),NDA,47.31,46.09,1.22
+G_uniform50_ceil:WES:Maharashtra:054,Maharashtra,Pune (57%); Shirur (33%); Shirdi (10%),NDA,47.24,45.96,1.27
+G_uniform50_ceil:SOU:Kerala:014,Kerala,Thrissur (60%); Alathur (40%),INDIA:LDF,30.73,68.69,1.33
+G_uniform50_ceil:HIN:Uttar Pradesh:013,Uttar Pradesh,Meerut (32%); Muzaffarnagar (29%); Bijnor (29%); Baghpat (11%),INDIA,41.68,43.01,1.33
+G_uniform50_ceil:HIN:Jharkhand:019,Jharkhand,Chatra (44%); Khunti (34%); Lohardaga (22%),INDIA,44.56,46.02,1.47
+G_uniform50_ceil:HIN:Uttar Pradesh:007,Uttar Pradesh,Moradabad (44%); Bijnor (29%); Nagina (26%),NDA,38.75,37.19,1.56
+G_uniform50_ceil:HIN:Uttar Pradesh:062,Uttar Pradesh,Misrikh (33%); Jalaun (29%); Etawah (24%); Akbarpur (14%),NDA,45.76,44.19,1.57
+G_uniform50_ceil:NOR:Punjab:004,Punjab,Khadoor Sahib (62%); Amritsar (38%),IND:3:AMRITPAL SINGH,13.54,43.73,1.66
+G_uniform50_ceil:SOU:Telangana:018,Telangana,Mahbubnagar (74%); Nagarkurnool (26%),INDIA,38.96,40.69,1.72
+G_uniform50_ceil:HIN:Uttar Pradesh:067,Uttar Pradesh,Jhansi (71%); Jalaun (29%),NDA,47.14,45.35,1.79
+G_uniform50_ceil:WES:Maharashtra:013,Maharashtra,Ramtek (51%); Nagpur (49%),NDA,48.21,46.38,1.83
+G_uniform50_ceil:SOU:Karnataka:020,Karnataka,Davanagere (81%); Shimoga (19%),NDA,48.17,46.28,1.89
+G_uniform50_ceil:HIN:Jharkhand:003,Jharkhand,Dumka (51%); Godda (49%),NDA,46.99,45.02,1.97
+G_uniform50_ceil:HIN:Uttar Pradesh:065,Uttar Pradesh,Jalaun (52%); Akbarpur (48%),NDA,46.54,44.57,1.97
+G_uniform50_ceil:HIN:Uttar Pradesh:086,Uttar Pradesh,Shrawasti (63%); Kaiserganj (37%),NDA,47.35,45.37,1.98
+G_uniform50_ceil:HIN:Haryana:012,Haryana,Bhiwani-Mahendragarh (48%); Gurgaon (33%); Rohtak (19%),INDIA,47.41,49.4,2.0
+G_uniform50_ceil:EAS:West Bengal:054,West Bengal,Bankura (89%); Bishnupur (11%),INDIA:AITC,43.15,52.52,2.0
+G_uniform50_ceil:HIN:Rajasthan:004,Rajasthan,Churu (67%); BIKANER (33%),INDIA,47.75,49.8,2.04
+G_uniform50_ceil:HIN:Uttar Pradesh:050,Uttar Pradesh,Mohanlalganj (78%); Unnao (22%),NDA,47.51,45.45,2.06
+G_uniform50_ceil:HIN:Uttar Pradesh:097,Uttar Pradesh,Gorakhpur (46%); Sant Kabir Nagar (31%); Bansgaon (24%),INDIA,43.78,45.93,2.15
+G_uniform50_ceil:HIN:Bihar:058,Bihar,Nawada (43%); Gaya (31%); Jahanabad (26%),NDA,45.12,42.92,2.2
+G_uniform50_ceil:WES:Maharashtra:047,Maharashtra,Maval (59%); Mumbai South (41%),NDA,47.98,45.76,2.22
+G_uniform50_ceil:WES:Maharashtra:053,Maharashtra,Pune (66%); Baramati (34%),NDA,48.35,46.11,2.24
+G_uniform50_ceil:WES:Maharashtra:015,Maharashtra,Ramtek (54%); Bhandara Gondiya (27%); Nagpur (19%),INDIA,45.45,47.85,2.4
+G_uniform50_ceil:SOU:Telangana:001,Telangana,Peddapalle (54%); Adilabad (46%),INDIA,38.88,41.37,2.49
+G_uniform50_ceil:HIN:Uttar Pradesh:041,Uttar Pradesh,Kheri (79%); Shahjahanpur (21%),INDIA,43.61,46.19,2.59
+G_uniform50_ceil:WES:Maharashtra:052,Maharashtra,Pune (38%); Maval (33%); Shirur (29%),NDA,47.95,45.31,2.64
+G_uniform50_ceil:HIN:Haryana:009,Haryana,Hisar (71%); Bhiwani-Mahendragarh (29%),INDIA,45.33,48.03,2.71
+G_uniform50_ceil:HIN:Uttar Pradesh:091,Uttar Pradesh,Domariyaganj (79%); Basti (21%),INDIA,42.29,45.01,2.72
+G_uniform50_ceil:HIN:Rajasthan:008,Rajasthan,Sikar (51%); Jaipur Rural (49%),INDIA,47.27,50.06,2.79
+G_uniform50_ceil:HIN:Uttar Pradesh:029,Uttar Pradesh,Firozabad (92%); Fatehpur Sikri (8%),INDIA,43.62,46.44,2.81
+G_uniform50_ceil:NOR:Punjab:017,Punjab,Bathinda (78%); Sangrur (22%),INDIA:AAP,10.31,48.05,2.86
+G_uniform50_ceil:HIN:Rajasthan:025,Rajasthan,Jodhpur (61%); Pali (21%); Barmer (18%),NDA,46.08,43.12,2.96
+G_uniform50_ceil:NOR:Punjab:015,Punjab,Firozpur (46%); Faridkot (38%); Bathinda (16%),INDIA:AAP,16.74,44.41,2.98
+G_uniform50_ceil:HIN:Uttar Pradesh:077,Uttar Pradesh,Bhadohi (52%); Allahabad (48%),INDIA,42.11,45.13,3.01
+G_uniform50_ceil:EAS:West Bengal:021,West Bengal,Bangaon (62%); Basirhat (21%); Barasat (16%),INDIA:AITC,42.87,50.82,3.02
+G_uniform50_ceil:EAS:West Bengal:047,West Bengal,Medinipur (45%); Kanthi (28%); Jhargram (27%),INDIA:AITC,45.16,52.01,3.1
+G_uniform50_ceil:HIN:Bihar:013,Bihar,Kishanganj (77%); Araria (23%),INDIA,35.07,38.35,3.27
+G_uniform50_ceil:WES:Gujarat:003,Gujarat,Banaskantha (70%); Patan (30%),NDA,50.53,47.17,3.35
+G_uniform50_ceil:HIN:Jharkhand:014,Jharkhand,Jamshedpur (40%); Singhbhum (37%); Ranchi (23%),NDA,46.55,43.09,3.45
+G_uniform50_ceil:SOU:Andhra Pradesh:026,Andhra Pradesh,Thirupathi(SC) (76%); Nellore (24%),NDA,47.84,4.76,3.48
+G_uniform50_ceil:HIN:Uttar Pradesh:032,Uttar Pradesh,Mainpuri (58%); Agra (25%); Etah (18%),NDA,47.1,43.49,3.61
+G_uniform50_ceil:SOU:Telangana:007,Telangana,Medak (38%); Zahirabad (38%); Karimnagar (24%),NDA,38.42,34.74,3.68
+G_uniform50_ceil:HIN:Rajasthan:003,Rajasthan,BIKANER (89%); Churu (11%),NDA,50.62,46.87,3.75
+G_uniform50_ceil:WES:Maharashtra:068,Maharashtra,Kolhapur (50%); Ratnagiri- Sindhudurg (50%),INDIA,46.14,49.89,3.76
+G_uniform50_ceil:SOU:Andhra Pradesh:003,Andhra Pradesh,Araku (ST) (66%); Vizianagaram (34%),NDA,45.22,7.93,3.83
+G_uniform50_ceil:HIN:Uttar Pradesh:057,Uttar Pradesh,Farrukhabad (54%); Sultanpur (46%),INDIA,42.51,46.35,3.84
+G_uniform50_ceil:WES:Maharashtra:028,Maharashtra,Aurangabad (55%); Jalna (23%); Dindori (22%),NDA,36.9,33.02,3.88
+G_uniform50_ceil:HIN:Uttar Pradesh:084,Uttar Pradesh,Baharaich (67%); Ambedkar Nagar (33%),INDIA,42.36,46.38,4.02
+G_uniform50_ceil:SOU:Andhra Pradesh:037,Andhra Pradesh,Thirupathi(SC) (72%); Chittoor(SC) (28%),NDA,48.27,4.07,4.02
+G_uniform50_ceil:HIN:Rajasthan:027,Rajasthan,Jalore (60%); Barmer (40%),INDIA,38.13,42.23,4.1
+G_uniform50_ceil:NOR:Punjab:003,Punjab,Amritsar (83%); Khadoor Sahib (17%),INDIA:INC,20.24,49.89,4.15
+G_uniform50_ceil:HIN:Uttar Pradesh:088,Uttar Pradesh,Gonda (58%); Shrawasti (29%); Kaiserganj (12%),NDA,49.28,45.06,4.22
+G_uniform50_ceil:WES:Dadra & Nagar :002,Dadra & Nagar Haveli and Daman & Diu,Daman & Diu (95%); Dadar & Nagar Haveli (5%),NDA,43.11,16.34,4.27
+G_uniform50_ceil:NOR:Jammu & Kashmi:005,Jammu & Kashmir,Udhampur (75%); ANANTNAG-RAJOURI (25%),INDIA,38.96,49.12,4.3
+G_uniform50_ceil:EAS:West Bengal:018,West Bengal,Ranaghat (51%); Krishnanagar (49%),NDA,45.86,51.87,4.33
+G_uniform50_ceil:HIN:Uttar Pradesh:035,Uttar Pradesh,Aonla (64%); Pilibhit (24%); Badaun (12%),INDIA,42.42,46.77,4.35
+G_uniform50_ceil:NOR:Assam:013,Assam,Nagaon (74%); Silchar (26%),INDIA,43.47,47.84,4.37
+G_uniform50_ceil:WES:Maharashtra:072,Maharashtra,Sangli (92%); Hatkanangale (8%),IND:44:VISHAL (DADA) PRAKASHBAPU PATIL,40.56,8.11,4.48
+G_uniform50_ceil:WES:Gujarat:002,Gujarat,Banaskantha (77%); Kachchh (23%),INDIA,46.35,50.86,4.51
+G_uniform50_ceil:HIN:Uttar Pradesh:068,Uttar Pradesh,Jhansi (53%); Hamirpur (47%),NDA,48.12,43.44,4.68
+G_uniform50_ceil:SOU:Karnataka:040,Karnataka,Mysore (54%); Chamarajanagar (28%); Mandya (18%),NDA,51.17,46.43,4.74
+G_uniform50_ceil:HIN:Jharkhand:004,Jharkhand,Godda (77%); Dumka (23%),NDA,48.45,43.63,4.82
+G_uniform50_ceil:HIN:Rajasthan:009,Rajasthan,Jaipur Rural (78%); Ajmer (18%); Sikar (4%),NDA,51.53,46.68,4.85
+G_uniform50_ceil:SOU:Karnataka:006,Karnataka,Bijapur (85%); Gulbarga (15%),NDA,51.71,46.78,4.93
+G_uniform50_ceil:HIN:Uttar Pradesh:005,Uttar Pradesh,Nagina (58%); Bijnor (24%); Muzaffarnagar (10%); Moradabad (8%),NDA,36.37,23.13,4.95
+G_uniform50_ceil:HIN:Rajasthan:002,Rajasthan,Ganganagar (61%); Churu (30%); BIKANER (9%),INDIA,46.24,51.26,5.02
+G_uniform50_ceil:EAS:Odisha:032,Odisha,Koraput (59%); Nabarangpur (41%),INDIA,29.21,35.79,5.06
+G_uniform50_ceil:SOU:Telangana:005,Telangana,Peddapalle (79%); Karimnagar (21%),INDIA,34.61,39.95,5.35
+G_uniform50_ceil:HIN:Chhattisgarh:004,Chhattisgarh,Korba (57%); Raigarh (43%),NDA,48.93,43.57,5.37
+G_uniform50_ceil:HIN:Bihar:015,Bihar,Purnia (85%); Katihar (15%),NDA,46.18,10.26,5.42
+G_uniform50_ceil:SOU:Kerala:016,Kerala,Chalakudy (83%); Thrissur (17%),INDIA:UDF,15.9,74.15,5.44
+G_uniform50_ceil:HIN:Rajasthan:001,Rajasthan,Ganganagar (91%); BIKANER (9%),INDIA,46.01,51.45,5.44
+G_uniform50_ceil:WES:Maharashtra:009,Maharashtra,Yavatmal- Washim (53%); Wardha (25%); Akola (18%); Amravati (3%),INDIA,40.91,46.38,5.47
+G_uniform50_ceil:EAS:West Bengal:010,West Bengal,Maldaha Uttar (100%); Maldaha Dakshin (0%),NDA,37.35,59.16,5.53
+G_uniform50_ceil:EAS:West Bengal:011,West Bengal,Maldaha Dakshin (80%); Maldaha Uttar (20%),INDIA:Left-INC,33.45,62.96,5.55
+G_uniform50_ceil:HIN:Uttar Pradesh:066,Uttar Pradesh,Jalaun (56%); Jhansi (44%),NDA,48.88,43.28,5.6
+G_uniform50_ceil:SOU:Karnataka:041,Karnataka,Mysore (84%); Chamarajanagar (16%),NDA,51.75,46.09,5.66
+G_uniform50_ceil:SOU:Karnataka:038,Karnataka,Dakshina Kannada (63%); Hassan (37%),NDA,51.97,46.27,5.7
+G_uniform50_ceil:HIN:Chhattisgarh:005,Chhattisgarh,Bilaspur (62%); Korba (38%),NDA,49.29,43.46,5.82
+G_uniform50_ceil:HIN:Uttar Pradesh:051,Uttar Pradesh,Lucknow (77%); Mohanlalganj (23%),NDA,50.62,44.78,5.84
+G_uniform50_ceil:WES:Maharashtra:026,Maharashtra,Jalna (90%); Aurangabad (10%),INDIA,36.63,42.54,5.91
+G_uniform50_ceil:HIN:Bihar:057,Bihar,Gaya (75%); Aurangabad (25%),NDA,49.75,43.71,6.04
+G_uniform50_ceil:HIN:Uttar Pradesh:101,Uttar Pradesh,Deoria (92%); Bansgaon (6%); Salempur (2%),NDA,50.18,44.04,6.15
+G_uniform50_ceil:HIN:Uttar Pradesh:102,Uttar Pradesh,Salempur (54%); Bansgaon (26%); Lalganj (20%),NDA,47.2,40.9,6.29
+G_uniform50_ceil:EAS:West Bengal:056,West Bengal,Bardhaman Purba (40%); Bishnupur (37%); Bardhaman-Durgapur (23%),INDIA:AITC,41.07,57.07,6.29
+G_uniform50_ceil:HIN:Jharkhand:016,Jharkhand,Khunti (61%); Ranchi (39%),INDIA,42.33,48.64,6.31
+G_uniform50_ceil:HIN:Rajasthan:030,Rajasthan,Udaipur (43%); Chittorgarh (39%); Banswara (18%),NDA,50.74,44.41,6.34
+G_uniform50_ceil:NOR:Punjab:012,Punjab,Ludhiana (66%); Fatehgarh Sahib (31%); Faridkot (2%),INDIA:INC,23.35,56.65,6.34
+G_uniform50_ceil:HIN:Uttar Pradesh:058,Uttar Pradesh,Farrukhabad (59%); Kannauj (41%),NDA,50.24,43.88,6.37
+G_uniform50_ceil:SOU:Karnataka:002,Karnataka,Belgaum (69%); Chikkodi (31%),NDA,51.82,45.31,6.51
+G_uniform50_ceil:HIN:Uttar Pradesh:011,Uttar Pradesh,Rampur (75%); Amroha (25%),INDIA,41.13,47.86,6.73
+G_uniform50_ceil:WES:Maharashtra:033,Maharashtra,Palghar (65%); Bhiwandi (35%),NDA,41.37,34.4,6.98
+G_uniform50_ceil:WES:Maharashtra:032,Maharashtra,Palghar (76%); Nashik (24%),NDA,42.78,35.77,7.01
+G_uniform50_ceil:SOU:Telangana:019,Telangana,Nagarkurnool (94%); Mahbubnagar (6%),INDIA,31.26,38.56,7.29
+G_uniform50_ceil:HIN:Haryana:005,Haryana,Karnal (55%); Sonipat (45%),NDA,51.48,43.93,7.54
+G_uniform50_ceil:SOU:Andhra Pradesh:035,Andhra Pradesh,Hindupur (88%); Rajampet (12%),NDA,50.92,4.13,7.81
+G_uniform50_ceil:HIN:Haryana:010,Haryana,Bhiwani-Mahendragarh (52%); Rohtak (32%); Hisar (17%),INDIA,44.18,52.05,7.87
+G_uniform50_ceil:EAS:West Bengal:051,West Bengal,Jhargram (45%); Medinipur (24%); Ghatal (21%); Purulia (10%),INDIA:AITC,41.14,54.55,8.14
+G_uniform50_ceil:SOU:Telangana:017,Telangana,Mahbubnagar (42%); Malkajgiri (22%); Secunderabad (22%); Hyderabad (15%),NDA,42.77,34.58,8.19
+G_uniform50_ceil:WES:Maharashtra:027,Maharashtra,Aurangabad (75%); Jalna (25%),NDA,36.7,28.16,8.54
+G_uniform50_ceil:WES:Maharashtra:049,Maharashtra,Shirur (87%); Raigad (13%),INDIA,42.01,50.61,8.6
+G_uniform50_ceil:HIN:Uttar Pradesh:045,Uttar Pradesh,Sitapur (35%); Misrikh (29%); Mohanlalganj (28%); Hardoi (9%),INDIA,40.25,48.9,8.66
+G_uniform50_ceil:HIN:Uttar Pradesh:037,Uttar Pradesh,Bareilly (54%); Aonla (46%),NDA,51.89,43.13,8.76
+G_uniform50_ceil:SOU:Telangana:015,Telangana,Secunderabad (81%); Hyderabad (19%),NDA,42.2,33.4,8.8
+G_uniform50_ceil:SOU:Telangana:004,Telangana,Nizamabad (100%); Peddapalle (0%),NDA,48.13,39.32,8.8
+G_uniform50_ceil:NOR:Jammu & Kashmi:002,Jammu & Kashmir,Baramulla (61%); Srinagar (39%),INDIA,0.0,48.32,8.94
+G_uniform50_ceil:HIN:Uttar Pradesh:087,Uttar Pradesh,Shrawasti (65%); Gonda (35%),INDIA,41.63,50.68,9.05
+G_uniform50_ceil:HIN:Uttar Pradesh:094,Uttar Pradesh,Maharajganj (63%); Sant Kabir Nagar (37%),INDIA,40.94,50.14,9.21
+G_uniform50_ceil:SOU:Telangana:011,Telangana,Malkajgiri (79%); Bhongir (21%),NDA,45.15,35.8,9.35
+G_uniform50_ceil:HIN:Uttar Pradesh:052,Uttar Pradesh,Lucknow (86%); Mohanlalganj (14%),NDA,52.6,43.21,9.39
+G_uniform50_ceil:WES:Maharashtra:040,Maharashtra,Mumbai North West (51%); Mumbai North (28%); Mumbai North East (21%),NDA,53.19,43.49,9.69
+G_uniform50_ceil:HIN:Rajasthan:026,Rajasthan,Barmer (92%); Jodhpur (8%),INDIA,19.67,42.37,9.7
+G_uniform50_ceil:HIN:Rajasthan:022,Rajasthan,Nagaur (51%); Pali (27%); Rajsamand (22%),NDA,52.39,42.53,9.86
+G_uniform50_ceil:SOU:Telangana:014,Telangana,Secunderabad (65%); Hyderabad (22%); CHEVELLA (12%),NDA,42.34,32.28,10.06
+G_uniform50_ceil:EAS:Odisha:031,Odisha,Koraput (81%); Nabarangpur (19%),INDIA,24.85,39.96,10.09
+G_uniform50_ceil:NOR:Assam:014,Assam,Nagaon (88%); Kaziranga (12%),INDIA,39.64,50.01,10.37
+G_uniform50_ceil:HIN:Rajasthan:021,Rajasthan,Nagaur (61%); Rajsamand (39%),NDA,52.83,42.3,10.53
+G_uniform50_ceil:WES:Goa:002,Goa,South Goa (54%); North Goa (46%),NDA,51.24,40.6,10.64
+G_uniform50_ceil:WES:Maharashtra:003,Maharashtra,Raver (68%); Nandurbar (26%); Dhule (6%),NDA,50.42,38.94,11.48
+G_uniform50_ceil:HIN:Uttar Pradesh:061,Uttar Pradesh,Etawah (47%); Kannauj (26%); Akbarpur (26%),INDIA,39.26,51.16,11.89
+G_uniform50_ceil:HIN:Uttar Pradesh:006,Uttar Pradesh,Nagina (49%); Bijnor (30%); Moradabad (21%),NDA,39.12,27.15,11.96
+G_uniform50_ceil:HIN:Uttar Pradesh:031,Uttar Pradesh,Etah (72%); Farrukhabad (28%),INDIA,39.83,52.17,12.34
+G_uniform50_ceil:HIN:Uttar Pradesh:116,Uttar Pradesh,Varanasi (98%); Chandauli (2%),NDA,54.13,41.33,12.79
+G_uniform50_ceil:HIN:Uttar Pradesh:078,Uttar Pradesh,Phulpur (64%); Allahabad (36%),NDA,52.49,39.26,13.24
+G_uniform50_ceil:HIN:Rajasthan:011,Rajasthan,Jaipur (78%); Dausa (22%),NDA,56.41,42.77,13.64
+G_uniform50_ceil:HIN:Bihar:014,Bihar,Kishanganj (61%); Purnia (39%),NDA,37.0,22.97,14.02
+G_uniform50_ceil:EAS:Odisha:030,Odisha,Berhampur (94%); Koraput (6%),NDA,48.16,14.77,14.6
+G_uniform50_ceil:SOU:Karnataka:023,Karnataka,Udupi Chikmagalur (50%); Tumkur (32%); Hassan (17%),NDA,56.41,41.76,14.65
+G_uniform50_ceil:SOU:Andhra Pradesh:007,Andhra Pradesh,Anakapalle (70%); Araku (ST) (30%),NDA,52.79,4.77,14.94
+G_uniform50_ceil:WES:Maharashtra:071,Maharashtra,Sangli (54%); Hatkanangale (46%),NDA,40.44,21.78,15.14
+G_uniform50_ceil:HIN:Rajasthan:031,Rajasthan,Banswara (80%); Udaipur (20%),INDIA,38.01,53.29,15.28
+G_uniform50_ceil:WES:Maharashtra:039,Maharashtra,Mumbai North East (52%); Mumbai North (48%),NDA,56.16,40.63,15.53
+G_uniform50_ceil:WES:Maharashtra:035,Maharashtra,Kalyan (86%); Bhiwandi (14%),NDA,52.94,37.41,15.53
+G_uniform50_ceil:HIN:Jharkhand:018,Jharkhand,Lohardaga (92%); Khunti (5%); Ranchi (3%),INDIA,36.44,52.06,15.63
+G_uniform50_ceil:HIN:Uttar Pradesh:038,Uttar Pradesh,Pilibhit (69%); Aonla (25%); Bareilly (6%),NDA,54.02,37.66,16.35
+G_uniform50_ceil:SOU:Andhra Pradesh:012,Andhra Pradesh,Rajahmundry (38%); Narsapuram (38%); Araku (ST) (16%); Kakinada (9%),NDA,53.99,3.93,16.54
+G_uniform50_ceil:HIN:Bihar:017,Bihar,Madhepura (54%); Purnia (21%); Katihar (20%); Supaul (4%),NDA,50.3,33.38,16.93
+G_uniform50_ceil:HIN:Rajasthan:020,Rajasthan,Ajmer (44%); Nagaur (36%); Rajsamand (20%),NDA,56.68,39.56,17.12
+G_uniform50_ceil:NOR:Assam:020,Assam,Dibrugarh (54%); Jorhat (46%),NDA,50.36,31.1,19.26
+G_uniform50_ceil:NOR:Assam:002,Assam,Dhubri (70%); Kokrajhar (30%),INDIA,24.51,45.67,21.16
+G_uniform50_ceil:SOU:Andhra Pradesh:002,Andhra Pradesh,Srikakulam (49%); Vizianagaram (44%); Araku (ST) (7%),NDA,58.81,1.5,21.5
+G_uniform50_ceil:HIN:Rajasthan:019,Rajasthan,Ajmer (85%); Tonk-Sawai Madhopur (15%),NDA,60.31,37.49,22.82
+G_uniform50_ceil:NOR:Meghalaya:002,Meghalaya,Shillong (88%); Tura (12%),OTH:Voice of the People Party,20.27,25.36,22.93
+G_uniform50_ceil:SOU:Andhra Pradesh:006,Andhra Pradesh,Visakhapatnam (45%); Anakapalle (39%); Araku (ST) (15%),NDA,58.56,3.57,24.52
+G_uniform50_ceil:HIN:Haryana:011,Haryana,Rohtak (93%); Bhiwani-Mahendragarh (7%),INDIA,36.25,61.68,25.43
+G_uniform50_ceil:SOU:Telangana:020,Telangana,Nalgonda (68%); Nagarkurnool (20%); Mahbubnagar (12%),INDIA,22.77,54.27,31.5
+G_uniform50_ceil:NOR:Assam:004,Assam,Dhubri (87%); Barpeta (13%),INDIA,22.39,58.34,35.95

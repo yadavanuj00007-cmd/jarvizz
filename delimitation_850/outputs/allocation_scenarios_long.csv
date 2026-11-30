@@ -1,0 +1,325 @@
+state,region,scenario,scenario_label,current_seats,seats,change,pct_change,pop2011_per_mp,share_pct,share_change_pp,house_size
+Uttar Pradesh,Hindi heartland,current_543,"Current (1971-based, 543)",80,80,0,0.0,2497654,14.733,0.0,543
+Bihar,Hindi heartland,current_543,"Current (1971-based, 543)",40,40,0,0.0,2602486,7.366,0.0,543
+Madhya Pradesh,Hindi heartland,current_543,"Current (1971-based, 543)",29,29,0,0.0,2504373,5.341,0.0,543
+Rajasthan,Hindi heartland,current_543,"Current (1971-based, 543)",25,25,0,0.0,2741937,4.604,0.0,543
+Chhattisgarh,Hindi heartland,current_543,"Current (1971-based, 543)",11,11,0,0.0,2322291,2.026,0.0,543
+Jharkhand,Hindi heartland,current_543,"Current (1971-based, 543)",14,14,0,0.0,2356295,2.578,0.0,543
+Haryana,Hindi heartland,current_543,"Current (1971-based, 543)",10,10,0,0.0,2535146,1.842,0.0,543
+Uttarakhand,Hindi heartland,current_543,"Current (1971-based, 543)",5,5,0,0.0,2017258,0.921,0.0,543
+Himachal Pradesh,North,current_543,"Current (1971-based, 543)",4,4,0,0.0,1716150,0.737,0.0,543
+Delhi,North,current_543,"Current (1971-based, 543)",7,7,0,0.0,2398277,1.289,0.0,543
+Punjab,North,current_543,"Current (1971-based, 543)",13,13,0,0.0,2134103,2.394,0.0,543
+Jammu & Kashmir,North,current_543,"Current (1971-based, 543)",5,5,0,0.0,2453403,0.921,0.0,543
+Ladakh,North,current_543,"Current (1971-based, 543)",1,1,0,0.0,274289,0.184,0.0,543
+Chandigarh,North,current_543,"Current (1971-based, 543)",1,1,0,0.0,1055450,0.184,0.0,543
+Maharashtra,West,current_543,"Current (1971-based, 543)",48,48,0,0.0,2341132,8.84,0.0,543
+Gujarat,West,current_543,"Current (1971-based, 543)",26,26,0,0.0,2324604,4.788,0.0,543
+Goa,West,current_543,"Current (1971-based, 543)",2,2,0,0.0,729272,0.368,0.0,543
+Dadra & Nagar Haveli and Daman & Diu,West,current_543,"Current (1971-based, 543)",2,2,0,0.0,293478,0.368,0.0,543
+West Bengal,East,current_543,"Current (1971-based, 543)",42,42,0,0.0,2173241,7.735,0.0,543
+Odisha,East,current_543,"Current (1971-based, 543)",21,21,0,0.0,1998772,3.867,0.0,543
+Assam,Northeast,current_543,"Current (1971-based, 543)",14,14,0,0.0,2228970,2.578,0.0,543
+Arunachal Pradesh,Northeast,current_543,"Current (1971-based, 543)",2,2,0,0.0,691864,0.368,0.0,543
+Manipur,Northeast,current_543,"Current (1971-based, 543)",2,2,0,0.0,1427897,0.368,0.0,543
+Meghalaya,Northeast,current_543,"Current (1971-based, 543)",2,2,0,0.0,1483444,0.368,0.0,543
+Mizoram,Northeast,current_543,"Current (1971-based, 543)",1,1,0,0.0,1097206,0.184,0.0,543
+Nagaland,Northeast,current_543,"Current (1971-based, 543)",1,1,0,0.0,1978502,0.184,0.0,543
+Sikkim,Northeast,current_543,"Current (1971-based, 543)",1,1,0,0.0,610577,0.184,0.0,543
+Tripura,Northeast,current_543,"Current (1971-based, 543)",2,2,0,0.0,1836958,0.368,0.0,543
+Tamil Nadu,South,current_543,"Current (1971-based, 543)",39,39,0,0.0,1849924,7.182,0.0,543
+Kerala,South,current_543,"Current (1971-based, 543)",20,20,0,0.0,1670303,3.683,0.0,543
+Karnataka,South,current_543,"Current (1971-based, 543)",28,28,0,0.0,2181975,5.157,0.0,543
+Andhra Pradesh,South,current_543,"Current (1971-based, 543)",25,25,0,0.0,1983084,4.604,0.0,543
+Telangana,South,current_543,"Current (1971-based, 543)",17,17,0,0.0,2059040,3.131,0.0,543
+Puducherry,South,current_543,"Current (1971-based, 543)",1,1,0,0.0,1247953,0.184,0.0,543
+Andaman & Nicobar Islands,Islands,current_543,"Current (1971-based, 543)",1,1,0,0.0,380581,0.184,0.0,543
+Lakshadweep,Islands,current_543,"Current (1971-based, 543)",1,1,0,0.0,64473,0.184,0.0,543
+Uttar Pradesh,Hindi heartland,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",80,120,40,50.0,1665103,14.563,-0.17,824
+Bihar,Hindi heartland,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",40,60,20,50.0,1734991,7.282,-0.085,824
+Madhya Pradesh,Hindi heartland,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",29,44,15,51.7,1650609,5.34,-0.001,824
+Rajasthan,Hindi heartland,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",25,38,13,52.0,1803906,4.612,0.008,824
+Chhattisgarh,Hindi heartland,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",11,17,6,54.5,1502659,2.063,0.037,824
+Jharkhand,Hindi heartland,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",14,21,7,50.0,1570864,2.549,-0.03,824
+Haryana,Hindi heartland,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",10,15,5,50.0,1690097,1.82,-0.021,824
+Uttarakhand,Hindi heartland,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",5,8,3,60.0,1260786,0.971,0.05,824
+Himachal Pradesh,North,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",4,6,2,50.0,1144100,0.728,-0.008,824
+Delhi,North,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",7,11,4,57.1,1526176,1.335,0.046,824
+Punjab,North,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",13,20,7,53.8,1387167,2.427,0.033,824
+Jammu & Kashmir,North,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",5,8,3,60.0,1533377,0.971,0.05,824
+Ladakh,North,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",1,2,1,100.0,137144,0.243,0.059,824
+Chandigarh,North,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",1,2,1,100.0,527725,0.243,0.059,824
+Maharashtra,West,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",48,72,24,50.0,1560755,8.738,-0.102,824
+Gujarat,West,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",26,39,13,50.0,1549736,4.733,-0.055,824
+Goa,West,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",2,3,1,50.0,486182,0.364,-0.004,824
+Dadra & Nagar Haveli and Daman & Diu,West,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",2,3,1,50.0,195652,0.364,-0.004,824
+West Bengal,East,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",42,63,21,50.0,1448827,7.646,-0.089,824
+Odisha,East,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",21,32,11,52.4,1311694,3.883,0.016,824
+Assam,Northeast,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",14,21,7,50.0,1485980,2.549,-0.03,824
+Arunachal Pradesh,Northeast,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",2,3,1,50.0,461242,0.364,-0.004,824
+Manipur,Northeast,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",2,3,1,50.0,951931,0.364,-0.004,824
+Meghalaya,Northeast,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",2,3,1,50.0,988963,0.364,-0.004,824
+Mizoram,Northeast,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",1,2,1,100.0,548603,0.243,0.059,824
+Nagaland,Northeast,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",1,2,1,100.0,989251,0.243,0.059,824
+Sikkim,Northeast,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",1,2,1,100.0,305288,0.243,0.059,824
+Tripura,Northeast,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",2,3,1,50.0,1224639,0.364,-0.004,824
+Tamil Nadu,South,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",39,59,20,51.3,1222831,7.16,-0.022,824
+Kerala,South,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",20,30,10,50.0,1113535,3.641,-0.042,824
+Karnataka,South,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",28,42,14,50.0,1454650,5.097,-0.059,824
+Andhra Pradesh,South,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",25,38,13,52.0,1304661,4.612,0.008,824
+Telangana,South,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",17,26,9,52.9,1346295,3.155,0.025,824
+Puducherry,South,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",1,2,1,100.0,623976,0.243,0.059,824
+Andaman & Nicobar Islands,Islands,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",1,2,1,100.0,190290,0.243,0.059,824
+Lakshadweep,Islands,G_uniform50_ceil,"Govt Nov-2026 design: +50% each State/UT, rounded up (824)",1,2,1,100.0,32236,0.243,0.059,824
+Uttar Pradesh,Hindi heartland,G_uniform50_floor,"Govt design, rounded down (805)",80,120,40,50.0,1665103,14.907,0.174,805
+Bihar,Hindi heartland,G_uniform50_floor,"Govt design, rounded down (805)",40,60,20,50.0,1734991,7.453,0.087,805
+Madhya Pradesh,Hindi heartland,G_uniform50_floor,"Govt design, rounded down (805)",29,43,14,48.3,1688996,5.342,0.001,805
+Rajasthan,Hindi heartland,G_uniform50_floor,"Govt design, rounded down (805)",25,37,12,48.0,1852660,4.596,-0.008,805
+Chhattisgarh,Hindi heartland,G_uniform50_floor,"Govt design, rounded down (805)",11,16,5,45.5,1596575,1.988,-0.038,805
+Jharkhand,Hindi heartland,G_uniform50_floor,"Govt design, rounded down (805)",14,21,7,50.0,1570864,2.609,0.03,805
+Haryana,Hindi heartland,G_uniform50_floor,"Govt design, rounded down (805)",10,15,5,50.0,1690097,1.863,0.022,805
+Uttarakhand,Hindi heartland,G_uniform50_floor,"Govt design, rounded down (805)",5,7,2,40.0,1440899,0.87,-0.051,805
+Himachal Pradesh,North,G_uniform50_floor,"Govt design, rounded down (805)",4,6,2,50.0,1144100,0.745,0.009,805
+Delhi,North,G_uniform50_floor,"Govt design, rounded down (805)",7,10,3,42.9,1678794,1.242,-0.047,805
+Punjab,North,G_uniform50_floor,"Govt design, rounded down (805)",13,19,6,46.2,1460176,2.36,-0.034,805
+Jammu & Kashmir,North,G_uniform50_floor,"Govt design, rounded down (805)",5,7,2,40.0,1752430,0.87,-0.051,805
+Ladakh,North,G_uniform50_floor,"Govt design, rounded down (805)",1,1,0,0.0,274289,0.124,-0.06,805
+Chandigarh,North,G_uniform50_floor,"Govt design, rounded down (805)",1,1,0,0.0,1055450,0.124,-0.06,805
+Maharashtra,West,G_uniform50_floor,"Govt design, rounded down (805)",48,72,24,50.0,1560755,8.944,0.104,805
+Gujarat,West,G_uniform50_floor,"Govt design, rounded down (805)",26,39,13,50.0,1549736,4.845,0.057,805
+Goa,West,G_uniform50_floor,"Govt design, rounded down (805)",2,3,1,50.0,486182,0.373,0.004,805
+Dadra & Nagar Haveli and Daman & Diu,West,G_uniform50_floor,"Govt design, rounded down (805)",2,3,1,50.0,195652,0.373,0.004,805
+West Bengal,East,G_uniform50_floor,"Govt design, rounded down (805)",42,63,21,50.0,1448827,7.826,0.091,805
+Odisha,East,G_uniform50_floor,"Govt design, rounded down (805)",21,31,10,47.6,1354007,3.851,-0.016,805
+Assam,Northeast,G_uniform50_floor,"Govt design, rounded down (805)",14,21,7,50.0,1485980,2.609,0.03,805
+Arunachal Pradesh,Northeast,G_uniform50_floor,"Govt design, rounded down (805)",2,3,1,50.0,461242,0.373,0.004,805
+Manipur,Northeast,G_uniform50_floor,"Govt design, rounded down (805)",2,3,1,50.0,951931,0.373,0.004,805
+Meghalaya,Northeast,G_uniform50_floor,"Govt design, rounded down (805)",2,3,1,50.0,988963,0.373,0.004,805
+Mizoram,Northeast,G_uniform50_floor,"Govt design, rounded down (805)",1,1,0,0.0,1097206,0.124,-0.06,805
+Nagaland,Northeast,G_uniform50_floor,"Govt design, rounded down (805)",1,1,0,0.0,1978502,0.124,-0.06,805
+Sikkim,Northeast,G_uniform50_floor,"Govt design, rounded down (805)",1,1,0,0.0,610577,0.124,-0.06,805
+Tripura,Northeast,G_uniform50_floor,"Govt design, rounded down (805)",2,3,1,50.0,1224639,0.373,0.004,805
+Tamil Nadu,South,G_uniform50_floor,"Govt design, rounded down (805)",39,58,19,48.7,1243914,7.205,0.023,805
+Kerala,South,G_uniform50_floor,"Govt design, rounded down (805)",20,30,10,50.0,1113535,3.727,0.043,805
+Karnataka,South,G_uniform50_floor,"Govt design, rounded down (805)",28,42,14,50.0,1454650,5.217,0.061,805
+Andhra Pradesh,South,G_uniform50_floor,"Govt design, rounded down (805)",25,37,12,48.0,1339922,4.596,-0.008,805
+Telangana,South,G_uniform50_floor,"Govt design, rounded down (805)",17,25,8,47.1,1400147,3.106,-0.025,805
+Puducherry,South,G_uniform50_floor,"Govt design, rounded down (805)",1,1,0,0.0,1247953,0.124,-0.06,805
+Andaman & Nicobar Islands,Islands,G_uniform50_floor,"Govt design, rounded down (805)",1,1,0,0.0,380581,0.124,-0.06,805
+Lakshadweep,Islands,G_uniform50_floor,"Govt design, rounded down (805)",1,1,0,0.0,64473,0.124,-0.06,805
+Uttar Pradesh,Hindi heartland,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),80,125,45,56.2,1598499,14.706,-0.027,850
+Bihar,Hindi heartland,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),40,63,23,57.5,1652372,7.412,0.045,850
+Madhya Pradesh,Hindi heartland,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),29,45,16,55.2,1613929,5.294,-0.047,850
+Rajasthan,Hindi heartland,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),25,39,14,56.0,1757652,4.588,-0.016,850
+Chhattisgarh,Hindi heartland,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),11,17,6,54.5,1502659,2.0,-0.026,850
+Jharkhand,Hindi heartland,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),14,22,8,57.1,1499461,2.588,0.01,850
+Haryana,Hindi heartland,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),10,16,6,60.0,1584466,1.882,0.041,850
+Uttarakhand,Hindi heartland,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),5,8,3,60.0,1260786,0.941,0.02,850
+Himachal Pradesh,North,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),4,6,2,50.0,1144100,0.706,-0.031,850
+Delhi,North,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),7,11,4,57.1,1526176,1.294,0.005,850
+Punjab,North,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),13,20,7,53.8,1387167,2.353,-0.041,850
+Jammu & Kashmir,North,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),5,8,3,60.0,1533377,0.941,0.02,850
+Ladakh,North,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),1,1,0,0.0,274289,0.118,-0.067,850
+Chandigarh,North,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),1,2,1,100.0,527725,0.235,0.051,850
+Maharashtra,West,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),48,75,27,56.2,1498324,8.824,-0.016,850
+Gujarat,West,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),26,41,15,57.7,1474139,4.824,0.035,850
+Goa,West,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),2,3,1,50.0,486182,0.353,-0.015,850
+Dadra & Nagar Haveli and Daman & Diu,West,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),2,3,1,50.0,195652,0.353,-0.015,850
+West Bengal,East,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),42,66,24,57.1,1382971,7.765,0.03,850
+Odisha,East,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),21,33,12,57.1,1271946,3.882,0.015,850
+Assam,Northeast,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),14,22,8,57.1,1418435,2.588,0.01,850
+Arunachal Pradesh,Northeast,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),2,3,1,50.0,461242,0.353,-0.015,850
+Manipur,Northeast,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),2,3,1,50.0,951931,0.353,-0.015,850
+Meghalaya,Northeast,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),2,3,1,50.0,988963,0.353,-0.015,850
+Mizoram,Northeast,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),1,2,1,100.0,548603,0.235,0.051,850
+Nagaland,Northeast,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),1,2,1,100.0,989251,0.235,0.051,850
+Sikkim,Northeast,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),1,2,1,100.0,305288,0.235,0.051,850
+Tripura,Northeast,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),2,3,1,50.0,1224639,0.353,-0.015,850
+Tamil Nadu,South,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),39,61,22,56.4,1182738,7.176,-0.006,850
+Kerala,South,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),20,31,11,55.0,1077615,3.647,-0.036,850
+Karnataka,South,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),28,44,16,57.1,1388529,5.176,0.02,850
+Andhra Pradesh,South,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),25,39,14,56.0,1271208,4.588,-0.016,850
+Telangana,South,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),17,27,10,58.8,1296432,3.176,0.046,850
+Puducherry,South,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),1,1,0,0.0,1247953,0.118,-0.067,850
+Andaman & Nicobar Islands,Islands,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),1,1,0,0.0,380581,0.118,-0.067,850
+Lakshadweep,Islands,P_prorata_850,Pure pro-rata to exactly 850 (shares frozen),1,2,1,100.0,32236,0.235,0.051,850
+Uttar Pradesh,Hindi heartland,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",80,139,59,73.8,1437499,16.353,1.62,850
+Bihar,Hindi heartland,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",40,73,33,82.5,1426020,8.588,1.222,850
+Madhya Pradesh,Hindi heartland,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",29,51,22,75.9,1424055,6.0,0.659,850
+Rajasthan,Hindi heartland,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",25,48,23,92.0,1428092,5.647,1.043,850
+Chhattisgarh,Hindi heartland,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",11,18,7,63.6,1419178,2.118,0.092,850
+Jharkhand,Hindi heartland,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",14,23,9,64.3,1434267,2.706,0.128,850
+Haryana,Hindi heartland,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",10,18,8,80.0,1408415,2.118,0.276,850
+Uttarakhand,Hindi heartland,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",5,7,2,40.0,1440899,0.824,-0.097,850
+Himachal Pradesh,North,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",4,5,1,25.0,1372920,0.588,-0.148,850
+Delhi,North,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",7,12,5,71.4,1398995,1.412,0.123,850
+Punjab,North,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",13,19,6,46.2,1460176,2.235,-0.159,850
+Jammu & Kashmir,North,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",5,9,4,80.0,1363001,1.059,0.138,850
+Ladakh,North,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",1,1,0,0.0,274289,0.118,-0.067,850
+Chandigarh,North,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",1,1,0,0.0,1055450,0.118,-0.067,850
+Maharashtra,West,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",48,78,30,62.5,1440697,9.176,0.337,850
+Gujarat,West,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",26,42,16,61.5,1439040,4.941,0.153,850
+Goa,West,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",2,1,-1,-50.0,1458545,0.118,-0.251,850
+Dadra & Nagar Haveli and Daman & Diu,West,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",2,1,-1,-50.0,586956,0.118,-0.251,850
+West Bengal,East,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",42,64,22,52.4,1426189,7.529,-0.205,850
+Odisha,East,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",21,29,8,38.1,1447387,3.412,-0.456,850
+Assam,Northeast,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",14,22,8,57.1,1418435,2.588,0.01,850
+Arunachal Pradesh,Northeast,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",2,1,-1,-50.0,1383727,0.118,-0.251,850
+Manipur,Northeast,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",2,2,0,0.0,1427897,0.235,-0.133,850
+Meghalaya,Northeast,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",2,2,0,0.0,1483444,0.235,-0.133,850
+Mizoram,Northeast,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",1,1,0,0.0,1097206,0.118,-0.067,850
+Nagaland,Northeast,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",1,1,0,0.0,1978502,0.118,-0.067,850
+Sikkim,Northeast,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",1,1,0,0.0,610577,0.118,-0.067,850
+Tripura,Northeast,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",2,3,1,50.0,1224639,0.353,-0.015,850
+Tamil Nadu,South,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",39,50,11,28.2,1442941,5.882,-1.3,850
+Kerala,South,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",20,23,3,15.0,1452437,2.706,-0.977,850
+Karnataka,South,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",28,43,15,53.6,1420821,5.059,-0.098,850
+Andhra Pradesh,South,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",25,35,10,40.0,1416489,4.118,-0.486,850
+Telangana,South,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",17,24,7,41.2,1458486,2.824,-0.307,850
+Puducherry,South,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",1,1,0,0.0,1247953,0.118,-0.067,850
+Andaman & Nicobar Islands,Islands,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",1,1,0,0.0,380581,0.118,-0.067,850
+Lakshadweep,Islands,A_pop2011_850,"Scenario A: strict population (Census 2011), 850",1,1,0,0.0,64473,0.118,-0.067,850
+Uttar Pradesh,Hindi heartland,A_pop2011_543,"Strict population (Census 2011), fixed 543",80,89,9,11.3,2245082,16.39,1.657,543
+Bihar,Hindi heartland,A_pop2011_543,"Strict population (Census 2011), fixed 543",40,46,6,15.0,2263032,8.471,1.105,543
+Madhya Pradesh,Hindi heartland,A_pop2011_543,"Strict population (Census 2011), fixed 543",29,32,3,10.3,2269588,5.893,0.552,543
+Rajasthan,Hindi heartland,A_pop2011_543,"Strict population (Census 2011), fixed 543",25,30,5,20.0,2284948,5.525,0.921,543
+Chhattisgarh,Hindi heartland,A_pop2011_543,"Strict population (Census 2011), fixed 543",11,11,0,0.0,2322291,2.026,0.0,543
+Jharkhand,Hindi heartland,A_pop2011_543,"Strict population (Census 2011), fixed 543",14,15,1,7.1,2199209,2.762,0.184,543
+Haryana,Hindi heartland,A_pop2011_543,"Strict population (Census 2011), fixed 543",10,11,1,10.0,2304678,2.026,0.184,543
+Uttarakhand,Hindi heartland,A_pop2011_543,"Strict population (Census 2011), fixed 543",5,5,0,0.0,2017258,0.921,0.0,543
+Himachal Pradesh,North,A_pop2011_543,"Strict population (Census 2011), fixed 543",4,3,-1,-25.0,2288201,0.552,-0.184,543
+Delhi,North,A_pop2011_543,"Strict population (Census 2011), fixed 543",7,7,0,0.0,2398277,1.289,0.0,543
+Punjab,North,A_pop2011_543,"Strict population (Census 2011), fixed 543",13,12,-1,-7.7,2311945,2.21,-0.184,543
+Jammu & Kashmir,North,A_pop2011_543,"Strict population (Census 2011), fixed 543",5,5,0,0.0,2453403,0.921,0.0,543
+Ladakh,North,A_pop2011_543,"Strict population (Census 2011), fixed 543",1,1,0,0.0,274289,0.184,0.0,543
+Chandigarh,North,A_pop2011_543,"Strict population (Census 2011), fixed 543",1,1,0,0.0,1055450,0.184,0.0,543
+Maharashtra,West,A_pop2011_543,"Strict population (Census 2011), fixed 543",48,50,2,4.2,2247487,9.208,0.368,543
+Gujarat,West,A_pop2011_543,"Strict population (Census 2011), fixed 543",26,27,1,3.8,2238507,4.972,0.184,543
+Goa,West,A_pop2011_543,"Strict population (Census 2011), fixed 543",2,1,-1,-50.0,1458545,0.184,-0.184,543
+Dadra & Nagar Haveli and Daman & Diu,West,A_pop2011_543,"Strict population (Census 2011), fixed 543",2,1,-1,-50.0,586956,0.184,-0.184,543
+West Bengal,East,A_pop2011_543,"Strict population (Census 2011), fixed 543",42,40,-2,-4.8,2281903,7.366,-0.368,543
+Odisha,East,A_pop2011_543,"Strict population (Census 2011), fixed 543",21,19,-2,-9.5,2209169,3.499,-0.368,543
+Assam,Northeast,A_pop2011_543,"Strict population (Census 2011), fixed 543",14,14,0,0.0,2228970,2.578,0.0,543
+Arunachal Pradesh,Northeast,A_pop2011_543,"Strict population (Census 2011), fixed 543",2,1,-1,-50.0,1383727,0.184,-0.184,543
+Manipur,Northeast,A_pop2011_543,"Strict population (Census 2011), fixed 543",2,1,-1,-50.0,2855794,0.184,-0.184,543
+Meghalaya,Northeast,A_pop2011_543,"Strict population (Census 2011), fixed 543",2,1,-1,-50.0,2966889,0.184,-0.184,543
+Mizoram,Northeast,A_pop2011_543,"Strict population (Census 2011), fixed 543",1,1,0,0.0,1097206,0.184,0.0,543
+Nagaland,Northeast,A_pop2011_543,"Strict population (Census 2011), fixed 543",1,1,0,0.0,1978502,0.184,0.0,543
+Sikkim,Northeast,A_pop2011_543,"Strict population (Census 2011), fixed 543",1,1,0,0.0,610577,0.184,0.0,543
+Tripura,Northeast,A_pop2011_543,"Strict population (Census 2011), fixed 543",2,2,0,0.0,1836958,0.368,0.0,543
+Tamil Nadu,South,A_pop2011_543,"Strict population (Census 2011), fixed 543",39,32,-7,-17.9,2254595,5.893,-1.289,543
+Kerala,South,A_pop2011_543,"Strict population (Census 2011), fixed 543",20,15,-5,-25.0,2227071,2.762,-0.921,543
+Karnataka,South,A_pop2011_543,"Strict population (Census 2011), fixed 543",28,27,-1,-3.6,2262789,4.972,-0.184,543
+Andhra Pradesh,South,A_pop2011_543,"Strict population (Census 2011), fixed 543",25,22,-3,-12.0,2253505,4.052,-0.552,543
+Telangana,South,A_pop2011_543,"Strict population (Census 2011), fixed 543",17,16,-1,-5.9,2187730,2.947,-0.184,543
+Puducherry,South,A_pop2011_543,"Strict population (Census 2011), fixed 543",1,1,0,0.0,1247953,0.184,0.0,543
+Andaman & Nicobar Islands,Islands,A_pop2011_543,"Strict population (Census 2011), fixed 543",1,1,0,0.0,380581,0.184,0.0,543
+Lakshadweep,Islands,A_pop2011_543,"Strict population (Census 2011), fixed 543",1,1,0,0.0,64473,0.184,0.0,543
+Uttar Pradesh,Hindi heartland,A_noloss_850,"Strict population with no-loss floor, 850",80,139,59,73.8,1437499,16.353,1.62,850
+Bihar,Hindi heartland,A_noloss_850,"Strict population with no-loss floor, 850",40,72,32,80.0,1445826,8.471,1.104,850
+Madhya Pradesh,Hindi heartland,A_noloss_850,"Strict population with no-loss floor, 850",29,51,22,75.9,1424055,6.0,0.659,850
+Rajasthan,Hindi heartland,A_noloss_850,"Strict population with no-loss floor, 850",25,48,23,92.0,1428092,5.647,1.043,850
+Chhattisgarh,Hindi heartland,A_noloss_850,"Strict population with no-loss floor, 850",11,18,7,63.6,1419178,2.118,0.092,850
+Jharkhand,Hindi heartland,A_noloss_850,"Strict population with no-loss floor, 850",14,23,9,64.3,1434267,2.706,0.128,850
+Haryana,Hindi heartland,A_noloss_850,"Strict population with no-loss floor, 850",10,18,8,80.0,1408415,2.118,0.276,850
+Uttarakhand,Hindi heartland,A_noloss_850,"Strict population with no-loss floor, 850",5,7,2,40.0,1440899,0.824,-0.097,850
+Himachal Pradesh,North,A_noloss_850,"Strict population with no-loss floor, 850",4,5,1,25.0,1372920,0.588,-0.148,850
+Delhi,North,A_noloss_850,"Strict population with no-loss floor, 850",7,12,5,71.4,1398995,1.412,0.123,850
+Punjab,North,A_noloss_850,"Strict population with no-loss floor, 850",13,19,6,46.2,1460176,2.235,-0.159,850
+Jammu & Kashmir,North,A_noloss_850,"Strict population with no-loss floor, 850",5,9,4,80.0,1363001,1.059,0.138,850
+Ladakh,North,A_noloss_850,"Strict population with no-loss floor, 850",1,1,0,0.0,274289,0.118,-0.067,850
+Chandigarh,North,A_noloss_850,"Strict population with no-loss floor, 850",1,1,0,0.0,1055450,0.118,-0.067,850
+Maharashtra,West,A_noloss_850,"Strict population with no-loss floor, 850",48,78,30,62.5,1440697,9.176,0.337,850
+Gujarat,West,A_noloss_850,"Strict population with no-loss floor, 850",26,42,16,61.5,1439040,4.941,0.153,850
+Goa,West,A_noloss_850,"Strict population with no-loss floor, 850",2,2,0,0.0,729272,0.235,-0.133,850
+Dadra & Nagar Haveli and Daman & Diu,West,A_noloss_850,"Strict population with no-loss floor, 850",2,2,0,0.0,293478,0.235,-0.133,850
+West Bengal,East,A_noloss_850,"Strict population with no-loss floor, 850",42,64,22,52.4,1426189,7.529,-0.205,850
+Odisha,East,A_noloss_850,"Strict population with no-loss floor, 850",21,29,8,38.1,1447387,3.412,-0.456,850
+Assam,Northeast,A_noloss_850,"Strict population with no-loss floor, 850",14,22,8,57.1,1418435,2.588,0.01,850
+Arunachal Pradesh,Northeast,A_noloss_850,"Strict population with no-loss floor, 850",2,2,0,0.0,691864,0.235,-0.133,850
+Manipur,Northeast,A_noloss_850,"Strict population with no-loss floor, 850",2,2,0,0.0,1427897,0.235,-0.133,850
+Meghalaya,Northeast,A_noloss_850,"Strict population with no-loss floor, 850",2,2,0,0.0,1483444,0.235,-0.133,850
+Mizoram,Northeast,A_noloss_850,"Strict population with no-loss floor, 850",1,1,0,0.0,1097206,0.118,-0.067,850
+Nagaland,Northeast,A_noloss_850,"Strict population with no-loss floor, 850",1,1,0,0.0,1978502,0.118,-0.067,850
+Sikkim,Northeast,A_noloss_850,"Strict population with no-loss floor, 850",1,1,0,0.0,610577,0.118,-0.067,850
+Tripura,Northeast,A_noloss_850,"Strict population with no-loss floor, 850",2,3,1,50.0,1224639,0.353,-0.015,850
+Tamil Nadu,South,A_noloss_850,"Strict population with no-loss floor, 850",39,50,11,28.2,1442941,5.882,-1.3,850
+Kerala,South,A_noloss_850,"Strict population with no-loss floor, 850",20,23,3,15.0,1452437,2.706,-0.977,850
+Karnataka,South,A_noloss_850,"Strict population with no-loss floor, 850",28,42,14,50.0,1454650,4.941,-0.215,850
+Andhra Pradesh,South,A_noloss_850,"Strict population with no-loss floor, 850",25,34,9,36.0,1458150,4.0,-0.604,850
+Telangana,South,A_noloss_850,"Strict population with no-loss floor, 850",17,24,7,41.2,1458486,2.824,-0.307,850
+Puducherry,South,A_noloss_850,"Strict population with no-loss floor, 850",1,1,0,0.0,1247953,0.118,-0.067,850
+Andaman & Nicobar Islands,Islands,A_noloss_850,"Strict population with no-loss floor, 850",1,1,0,0.0,380581,0.118,-0.067,850
+Lakshadweep,Islands,A_noloss_850,"Strict population with no-loss floor, 850",1,1,0,0.0,64473,0.118,-0.067,850
+Uttar Pradesh,Hindi heartland,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,80,131,51,63.7,1525285,15.412,0.679,850
+Bihar,Hindi heartland,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,40,66,26,65.0,1577264,7.765,0.398,850
+Madhya Pradesh,Hindi heartland,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,29,47,18,62.1,1545251,5.529,0.189,850
+Rajasthan,Hindi heartland,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,25,42,17,68.0,1632106,4.941,0.337,850
+Chhattisgarh,Hindi heartland,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,11,18,7,63.6,1419178,2.118,0.092,850
+Jharkhand,Hindi heartland,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,14,22,8,57.1,1499461,2.588,0.01,850
+Haryana,Hindi heartland,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,10,16,6,60.0,1584466,1.882,0.041,850
+Uttarakhand,Hindi heartland,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,5,8,3,60.0,1260786,0.941,0.02,850
+Himachal Pradesh,North,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,4,6,2,50.0,1144100,0.706,-0.031,850
+Delhi,North,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,7,11,4,57.1,1526176,1.294,0.005,850
+Punjab,North,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,13,20,7,53.8,1387167,2.353,-0.041,850
+Jammu & Kashmir,North,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,5,8,3,60.0,1533377,0.941,0.02,850
+Ladakh,North,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,1,1,0,0.0,274289,0.118,-0.067,850
+Chandigarh,North,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,1,1,0,0.0,1055450,0.118,-0.067,850
+Maharashtra,West,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,48,77,29,60.4,1459407,9.059,0.219,850
+Gujarat,West,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,26,41,15,57.7,1474139,4.824,0.035,850
+Goa,West,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,2,2,0,0.0,729272,0.235,-0.133,850
+Dadra & Nagar Haveli and Daman & Diu,West,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,2,2,0,0.0,293478,0.235,-0.133,850
+West Bengal,East,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,42,65,23,54.8,1404248,7.647,-0.088,850
+Odisha,East,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,21,32,11,52.4,1311694,3.765,-0.103,850
+Assam,Northeast,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,14,22,8,57.1,1418435,2.588,0.01,850
+Arunachal Pradesh,Northeast,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,2,2,0,0.0,691864,0.235,-0.133,850
+Manipur,Northeast,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,2,3,1,50.0,951931,0.353,-0.015,850
+Meghalaya,Northeast,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,2,3,1,50.0,988963,0.353,-0.015,850
+Mizoram,Northeast,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,1,1,0,0.0,1097206,0.118,-0.067,850
+Nagaland,Northeast,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,1,2,1,100.0,989251,0.235,0.051,850
+Sikkim,Northeast,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,1,1,0,0.0,610577,0.118,-0.067,850
+Tripura,Northeast,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,2,3,1,50.0,1224639,0.353,-0.015,850
+Tamil Nadu,South,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,39,57,18,46.2,1265737,6.706,-0.476,850
+Kerala,South,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,20,29,9,45.0,1151933,3.412,-0.271,850
+Karnataka,South,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,28,44,16,57.1,1388529,5.176,0.02,850
+Andhra Pradesh,South,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,25,38,13,52.0,1304661,4.471,-0.133,850
+Telangana,South,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,17,26,9,52.9,1346295,3.059,-0.072,850
+Puducherry,South,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,1,1,0,0.0,1247953,0.118,-0.067,850
+Andaman & Nicobar Islands,Islands,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,1,1,0,0.0,380581,0.118,-0.067,850
+Lakshadweep,Islands,B_base_plus_pop,Scenario B: 543 base + 307 new seats by population,1,1,0,0.0,64473,0.118,-0.067,850
+Uttar Pradesh,Hindi heartland,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",80,135,55,68.8,1480091,15.882,1.149,850
+Bihar,Hindi heartland,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",40,70,30,75.0,1487135,8.235,0.869,850
+Madhya Pradesh,Hindi heartland,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",29,49,20,69.0,1482180,5.765,0.424,850
+Rajasthan,Hindi heartland,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",25,43,18,72.0,1594150,5.059,0.455,850
+Chhattisgarh,Hindi heartland,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",11,17,6,54.5,1502659,2.0,-0.026,850
+Jharkhand,Hindi heartland,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",14,22,8,57.1,1499461,2.588,0.01,850
+Haryana,Hindi heartland,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",10,17,7,70.0,1491262,2.0,0.158,850
+Uttarakhand,Hindi heartland,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",5,7,2,40.0,1440899,0.824,-0.097,850
+Himachal Pradesh,North,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",4,6,2,50.0,1144100,0.706,-0.031,850
+Delhi,North,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",7,11,4,57.1,1526176,1.294,0.005,850
+Punjab,North,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",13,19,6,46.2,1460176,2.235,-0.159,850
+Jammu & Kashmir,North,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",5,8,3,60.0,1533377,0.941,0.02,850
+Ladakh,North,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",1,2,1,100.0,137144,0.235,0.051,850
+Chandigarh,North,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",1,2,1,100.0,527725,0.235,0.051,850
+Maharashtra,West,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",48,76,28,58.3,1478610,8.941,0.101,850
+Gujarat,West,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",26,41,15,57.7,1474139,4.824,0.035,850
+Goa,West,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",2,3,1,50.0,486182,0.353,-0.015,850
+Dadra & Nagar Haveli and Daman & Diu,West,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",2,3,1,50.0,195652,0.353,-0.015,850
+West Bengal,East,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",42,61,19,45.2,1496330,7.176,-0.558,850
+Odisha,East,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",21,30,9,42.9,1399141,3.529,-0.338,850
+Assam,Northeast,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",14,21,7,50.0,1485980,2.471,-0.108,850
+Arunachal Pradesh,Northeast,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",2,3,1,50.0,461242,0.353,-0.015,850
+Manipur,Northeast,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",2,3,1,50.0,951931,0.353,-0.015,850
+Meghalaya,Northeast,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",2,3,1,50.0,988963,0.353,-0.015,850
+Mizoram,Northeast,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",1,2,1,100.0,548603,0.235,0.051,850
+Nagaland,Northeast,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",1,2,1,100.0,989251,0.235,0.051,850
+Sikkim,Northeast,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",1,2,1,100.0,305288,0.235,0.051,850
+Tripura,Northeast,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",2,3,1,50.0,1224639,0.353,-0.015,850
+Tamil Nadu,South,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",39,55,16,41.0,1311764,6.471,-0.712,850
+Kerala,South,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",20,28,8,40.0,1193074,3.294,-0.389,850
+Karnataka,South,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",28,41,13,46.4,1490129,4.824,-0.333,850
+Andhra Pradesh,South,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",25,35,10,40.0,1416489,4.118,-0.486,850
+Telangana,South,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",17,24,7,41.2,1458486,2.824,-0.307,850
+Puducherry,South,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",1,2,1,100.0,623976,0.235,0.051,850
+Andaman & Nicobar Islands,Islands,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",1,2,1,100.0,190290,0.235,0.051,850
+Lakshadweep,Islands,C_bounded_850,"Scenario C: bounded proportionality [1.40x-1.75x], 850",1,2,1,100.0,32236,0.235,0.051,850

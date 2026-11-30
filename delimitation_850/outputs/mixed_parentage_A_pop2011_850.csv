@@ -1,0 +1,180 @@
+new_pc_id,state,parent_pcs,winner_front,nda_pct,india_pct,margin_pct
+A_pop2011_850:WES:Maharashtra:045,Maharashtra,Mumbai North West (99%); Mumbai North central (1%),INDIA,48.16,48.17,0.01
+A_pop2011_850:HIN:Jharkhand:019,Jharkhand,Ranchi (65%); Lohardaga (35%),INDIA,42.7,42.74,0.04
+A_pop2011_850:NOR:Punjab:013,Punjab,Firozpur (75%); Khadoor Sahib (17%); Faridkot (8%),INDIA:INC,19.68,45.45,0.1
+A_pop2011_850:HIN:Uttar Pradesh:089,Uttar Pradesh,Bhadohi (63%); Allahabad (37%),INDIA,43.09,43.19,0.11
+A_pop2011_850:SOU:Telangana:003,Telangana,Zahirabad (68%); Nizamabad (32%),NDA,41.95,41.82,0.12
+A_pop2011_850:SOU:Andhra Pradesh:025,Andhra Pradesh,Kadapa (46%); Rajampet (26%); Nellore (22%); Thirupathi(SC) (7%),NDA,45.39,7.33,0.13
+A_pop2011_850:WES:Maharashtra:016,Maharashtra,Ramtek (59%); Nagpur (37%); Bhandara Gondiya (5%),INDIA,46.93,47.08,0.15
+A_pop2011_850:WES:Maharashtra:071,Maharashtra,Satara (78%); Madha (22%),INDIA,45.93,46.1,0.17
+A_pop2011_850:EAS:West Bengal:018,West Bengal,Krishnanagar (76%); Ranaghat (24%),INDIA:AITC,42.87,54.65,0.17
+A_pop2011_850:HIN:Uttar Pradesh:006,Uttar Pradesh,Nagina (67%); Moradabad (30%); Bijnor (3%),NDA,35.82,23.79,0.17
+A_pop2011_850:HIN:Haryana:014,Haryana,Bhiwani-Mahendragarh (66%); Gurgaon (21%); Rohtak (13%),INDIA,48.22,48.46,0.23
+A_pop2011_850:HIN:Uttar Pradesh:041,Uttar Pradesh,Bareilly (40%); Pilibhit (33%); Aonla (27%),NDA,46.73,46.46,0.27
+A_pop2011_850:HIN:Jharkhand:003,Jharkhand,Dumka (73%); Godda (27%),INDIA,45.82,46.12,0.3
+A_pop2011_850:HIN:Bihar:070,Bihar,Gaya (54%); Jahanabad (31%); Aurangabad (15%),INDIA,44.66,44.99,0.33
+A_pop2011_850:HIN:Haryana:011,Haryana,Bhiwani-Mahendragarh (55%); Hisar (45%),INDIA,47.06,47.44,0.38
+A_pop2011_850:HIN:Rajasthan:038,Rajasthan,Udaipur (62%); Banswara (22%); Chittorgarh (15%),NDA,47.76,47.34,0.42
+A_pop2011_850:HIN:Uttar Pradesh:042,Uttar Pradesh,Bareilly (58%); Aonla (42%),NDA,47.82,47.39,0.43
+A_pop2011_850:NOR:Assam:015,Assam,Nagaon (54%); Kaziranga (46%),INDIA,45.85,46.32,0.47
+A_pop2011_850:HIN:Uttar Pradesh:076,Uttar Pradesh,Jalaun (94%); Jhansi (6%),INDIA,44.99,45.64,0.65
+A_pop2011_850:HIN:Uttar Pradesh:087,Uttar Pradesh,Kaushambi (87%); Phulpur (13%),INDIA,45.74,46.42,0.68
+A_pop2011_850:SOU:Kerala:011,Kerala,Thrissur (73%); Alathur (27%),INDIA:LDF,33.07,66.34,0.69
+A_pop2011_850:EAS:West Bengal:001,West Bengal,Coochbehar (80%); Jalpaiguri (20%),INDIA:AITC,47.1,50.94,0.86
+A_pop2011_850:NOR:Punjab:012,Punjab,Faridkot (62%); Ludhiana (23%); Fatehgarh Sahib (14%),INDIA:AAP,16.15,46.65,0.87
+A_pop2011_850:HIN:Bihar:015,Bihar,Araria (88%); Kishanganj (12%),NDA,46.4,45.52,0.88
+A_pop2011_850:WES:Maharashtra:059,Maharashtra,Shirdi (61%); Pune (39%),NDA,45.0,44.11,0.89
+A_pop2011_850:SOU:Telangana:007,Telangana,Zahirabad (58%); Medak (42%),INDIA,36.9,37.86,0.95
+A_pop2011_850:HIN:Chhattisgarh:001,Chhattisgarh,SURGUJA (56%); Korba (44%),NDA,47.15,46.11,1.03
+A_pop2011_850:EAS:West Bengal:045,West Bengal,Tamluk (76%); Ghatal (24%),NDA,47.03,51.21,1.09
+A_pop2011_850:WES:Maharashtra:014,Maharashtra,Ramtek (55%); Nagpur (45%),NDA,47.74,46.64,1.1
+A_pop2011_850:NOR:Punjab:014,Punjab,Firozpur (70%); Bathinda (15%); Faridkot (15%),INDIA:AAP,19.3,46.13,1.2
+A_pop2011_850:EAS:West Bengal:002,West Bengal,Coochbehar (84%); Alipurduars (16%),INDIA:AITC,47.07,50.91,1.26
+A_pop2011_850:WES:Maharashtra:056,Maharashtra,Maval (60%); Shirur (32%); Pune (8%),NDA,46.82,45.54,1.28
+A_pop2011_850:HIN:Bihar:019,Bihar,Katihar (93%); Purnia (7%),INDIA,45.12,46.47,1.35
+A_pop2011_850:EAS:West Bengal:044,West Bengal,Arambagh (67%); Tamluk (33%),NDA,46.83,51.24,1.4
+A_pop2011_850:HIN:Rajasthan:016,Rajasthan,Alwar (67%); Dausa (20%); Jaipur Rural (14%),INDIA,48.21,49.63,1.42
+A_pop2011_850:WES:Maharashtra:031,Maharashtra,Dhule (64%); Dindori (27%); Aurangabad (9%),INDIA,43.72,45.2,1.48
+A_pop2011_850:WES:Maharashtra:043,Maharashtra,Mumbai North West (52%); Mumbai North East (48%),INDIA,47.23,48.71,1.48
+A_pop2011_850:EAS:West Bengal:054,West Bengal,Bankura (79%); Purulia (21%),INDIA:AITC,42.41,51.96,1.54
+A_pop2011_850:EAS:West Bengal:055,West Bengal,Bankura (75%); Bishnupur (25%),INDIA:AITC,43.55,52.46,1.6
+A_pop2011_850:SOU:Telangana:001,Telangana,Adilabad (50%); Peddapalle (50%),INDIA,39.5,41.18,1.69
+A_pop2011_850:HIN:Uttar Pradesh:079,Uttar Pradesh,Hamirpur (78%); Jhansi (22%),NDA,45.88,44.13,1.75
+A_pop2011_850:HIN:Uttar Pradesh:072,Uttar Pradesh,Misrikh (38%); Akbarpur (35%); Jalaun (27%),NDA,45.93,44.15,1.77
+A_pop2011_850:HIN:Chhattisgarh:005,Chhattisgarh,Korba (64%); Bilaspur (36%),NDA,46.68,44.88,1.8
+A_pop2011_850:HIN:Haryana:015,Haryana,Gurgaon (79%); Rohtak (21%),INDIA,47.54,49.4,1.86
+A_pop2011_850:HIN:Bihar:068,Bihar,Aurangabad (66%); Gaya (34%),INDIA,45.47,47.35,1.88
+A_pop2011_850:HIN:Uttar Pradesh:004,Uttar Pradesh,Muzaffarnagar (66%); Kairana (18%); Bijnor (16%),NDA,43.66,41.73,1.93
+A_pop2011_850:HIN:Rajasthan:034,Rajasthan,Jalore (66%); Barmer (34%),INDIA,40.28,42.23,1.94
+A_pop2011_850:WES:Maharashtra:036,Maharashtra,Bhiwandi (63%); Palghar (37%),NDA,38.71,36.74,1.97
+A_pop2011_850:WES:Maharashtra:009,Maharashtra,Akola (87%); Yavatmal- Washim (13%),NDA,39.42,37.44,1.98
+A_pop2011_850:HIN:Rajasthan:017,Rajasthan,Bharatpur (72%); Alwar (28%),INDIA,48.01,49.99,1.99
+A_pop2011_850:HIN:Rajasthan:010,Rajasthan,Jaipur Rural (62%); Sikar (38%),INDIA,47.78,49.82,2.04
+A_pop2011_850:HIN:Rajasthan:003,Rajasthan,Churu (52%); BIKANER (33%); Ganganagar (15%),INDIA,47.64,49.89,2.25
+A_pop2011_850:NOR:Punjab:016,Punjab,Bathinda (94%); Sangrur (6%),OTH:Shiromani Akali Dal,9.84,46.65,2.41
+A_pop2011_850:EAS:West Bengal:011,West Bengal,Maldaha Dakshin (64%); Maldaha Uttar (36%),INDIA:Left-INC,34.21,62.21,2.49
+A_pop2011_850:HIN:Rajasthan:015,Rajasthan,Alwar (87%); Jaipur Rural (8%); Dausa (4%),NDA,50.04,47.53,2.51
+A_pop2011_850:HIN:Uttar Pradesh:005,Uttar Pradesh,Muzaffarnagar (61%); Bijnor (39%),NDA,42.36,39.81,2.55
+A_pop2011_850:SOU:Karnataka:019,Karnataka,Chitradurga (83%); Davanagere (17%),NDA,49.5,46.93,2.57
+A_pop2011_850:WES:Maharashtra:058,Maharashtra,Pune (43%); Shirur (36%); Baramati (21%),INDIA,45.51,48.15,2.65
+A_pop2011_850:HIN:Rajasthan:026,Rajasthan,Nagaur (98%); Rajsamand (2%),INDIA,45.54,48.2,2.65
+A_pop2011_850:HIN:Uttar Pradesh:112,Uttar Pradesh,Gorakhpur (73%); Sant Kabir Nagar (27%),INDIA,43.8,46.47,2.67
+A_pop2011_850:SOU:Telangana:004,Telangana,Nizamabad (69%); Peddapalle (31%),NDA,43.27,40.59,2.68
+A_pop2011_850:SOU:Andhra Pradesh:033,Andhra Pradesh,Rajampet (83%); Hindupur (13%); Chittoor(SC) (4%),OTH:Yuvajana Sramika Rythu Congress Party,44.79,4.31,2.73
+A_pop2011_850:WES:Maharashtra:070,Maharashtra,Satara (58%); Madha (42%),INDIA,44.2,46.95,2.75
+A_pop2011_850:HIN:Uttar Pradesh:078,Uttar Pradesh,Jhansi (66%); Jalaun (34%),NDA,47.59,44.84,2.75
+A_pop2011_850:HIN:Uttar Pradesh:015,Uttar Pradesh,Muzaffarnagar (33%); Bijnor (33%); Meerut (31%); Baghpat (2%),INDIA,40.58,43.47,2.89
+A_pop2011_850:HIN:Rajasthan:023,Rajasthan,Tonk-Sawai Madhopur (92%); Ajmer (8%),INDIA,47.15,50.08,2.92
+A_pop2011_850:HIN:Haryana:002,Haryana,Ambala (89%); Kurukshetra (11%),INDIA,45.77,48.76,2.99
+A_pop2011_850:SOU:Kerala:012,Kerala,Chalakudy (52%); Thrissur (48%),INDIA:UDF,24.34,69.27,3.03
+A_pop2011_850:SOU:Karnataka:012,Karnataka,Koppal (94%); Haveri (6%),INDIA,46.86,49.91,3.05
+A_pop2011_850:HIN:Uttar Pradesh:037,Uttar Pradesh,Mainpuri (60%); Agra (28%); Etah (11%),NDA,46.61,43.53,3.08
+A_pop2011_850:NOR:Punjab:015,Punjab,Faridkot (57%); Bathinda (39%); Firozpur (3%),INDIA:AAP,11.52,42.73,3.17
+A_pop2011_850:HIN:Rajasthan:005,Rajasthan,Churu (79%); BIKANER (21%),INDIA,47.18,50.38,3.21
+A_pop2011_850:HIN:Bihar:056,Bihar,Patliputra (79%); Patna Sahib (21%),INDIA,45.25,48.48,3.23
+A_pop2011_850:HIN:Uttar Pradesh:008,Uttar Pradesh,Moradabad (41%); Nagina (30%); Bijnor (29%),NDA,38.75,35.49,3.26
+A_pop2011_850:HIN:Uttar Pradesh:138,Uttar Pradesh,Mirzapur (74%); Robertsganj (26%),INDIA,40.07,43.45,3.38
+A_pop2011_850:WES:Gujarat:004,Gujarat,Patan (83%); Banaskantha (17%),NDA,50.74,47.31,3.43
+A_pop2011_850:SOU:Karnataka:018,Karnataka,Bellary (63%); Chitradurga (37%),INDIA,47.26,50.77,3.51
+A_pop2011_850:SOU:Karnataka:041,Karnataka,Mysore (49%); Chamarajanagar (33%); Mandya (18%),NDA,50.51,46.99,3.52
+A_pop2011_850:EAS:West Bengal:021,West Bengal,Bangaon (95%); Basirhat (5%),NDA,47.5,48.36,3.56
+A_pop2011_850:SOU:Andhra Pradesh:024,Andhra Pradesh,Thirupathi(SC) (75%); Nellore (25%),NDA,47.92,4.75,3.61
+A_pop2011_850:HIN:Uttar Pradesh:058,Uttar Pradesh,Mohanlalganj (98%); Unnao (2%),NDA,48.4,44.78,3.62
+A_pop2011_850:WES:Maharashtra:055,Maharashtra,Baramati (56%); Maval (44%),INDIA,44.48,48.17,3.69
+A_pop2011_850:WES:Maharashtra:076,Maharashtra,Hatkanangale (91%); Sangli (9%),NDA,40.32,36.63,3.69
+A_pop2011_850:WES:Gujarat:002,Gujarat,Banaskantha (68%); Kachchh (32%),NDA,50.54,46.84,3.69
+A_pop2011_850:SOU:Andhra Pradesh:027,Andhra Pradesh,Nandyal (58%); Kadapa (34%); Kurnoolu (7%),NDA,47.36,6.46,3.78
+A_pop2011_850:WES:Maharashtra:051,Maharashtra,Maval (72%); Mumbai South (28%),NDA,48.48,44.66,3.82
+A_pop2011_850:EAS:Odisha:029,Odisha,Koraput (53%); Nabarangpur (47%),INDIA,30.28,34.76,3.83
+A_pop2011_850:HIN:Uttar Pradesh:066,Uttar Pradesh,Farrukhabad (60%); Sultanpur (40%),INDIA,42.83,46.73,3.9
+A_pop2011_850:HIN:Uttar Pradesh:013,Uttar Pradesh,Amroha (55%); Rampur (45%),NDA,45.68,41.76,3.91
+A_pop2011_850:HIN:Uttar Pradesh:113,Uttar Pradesh,Bansgaon (92%); Sant Kabir Nagar (8%),INDIA,43.2,47.13,3.93
+A_pop2011_850:HIN:Rajasthan:002,Rajasthan,Ganganagar (77%); BIKANER (23%),INDIA,46.73,50.73,3.99
+A_pop2011_850:NOR:Assam:005,Assam,Barpeta (95%); Dhubri (5%),NDA,49.77,45.77,4.0
+A_pop2011_850:HIN:Uttar Pradesh:090,Uttar Pradesh,Phulpur (74%); Allahabad (26%),NDA,47.42,43.34,4.07
+A_pop2011_850:NOR:Punjab:003,Punjab,Amritsar (83%); Khadoor Sahib (17%),INDIA:INC,20.38,50.01,4.18
+A_pop2011_850:HIN:Uttar Pradesh:033,Uttar Pradesh,Fatehpur Sikri (53%); Firozabad (47%),INDIA,40.65,44.94,4.29
+A_pop2011_850:HIN:Jharkhand:004,Jharkhand,Godda (73%); Dumka (27%),NDA,48.26,43.81,4.45
+A_pop2011_850:WES:Gujarat:003,Gujarat,Banaskantha (74%); Patan (26%),INDIA,46.41,51.06,4.64
+A_pop2011_850:HIN:Uttar Pradesh:047,Uttar Pradesh,Shahjahanpur (58%); Kheri (42%),NDA,47.73,43.07,4.65
+A_pop2011_850:SOU:Telangana:017,Telangana,Nagarkurnool (63%); Mahbubnagar (37%),INDIA,34.87,39.55,4.68
+A_pop2011_850:HIN:Uttar Pradesh:075,Uttar Pradesh,Akbarpur (69%); Jalaun (31%),NDA,48.27,43.3,4.97
+A_pop2011_850:SOU:Andhra Pradesh:034,Andhra Pradesh,Thirupathi(SC) (66%); Chittoor(SC) (34%),NDA,48.86,3.92,5.0
+A_pop2011_850:WES:Maharashtra:037,Maharashtra,Bhiwandi (99%); Kalyan (1%),INDIA,35.06,40.11,5.05
+A_pop2011_850:HIN:Uttar Pradesh:059,Uttar Pradesh,Lucknow (82%); Mohanlalganj (18%),NDA,50.38,45.18,5.2
+A_pop2011_850:NOR:Punjab:005,Punjab,Khadoor Sahib (39%); Jalandhar (32%); Hoshiarpur (29%),INDIA:INC,16.24,52.01,5.28
+A_pop2011_850:HIN:Uttar Pradesh:117,Uttar Pradesh,Deoria (97%); Salempur (3%),NDA,49.82,44.46,5.35
+A_pop2011_850:HIN:Rajasthan:011,Rajasthan,Jaipur Rural (62%); Ajmer (23%); Sikar (15%),NDA,51.72,46.23,5.49
+A_pop2011_850:SOU:Telangana:005,Telangana,Karimnagar (58%); Peddapalle (42%),NDA,39.54,33.91,5.63
+A_pop2011_850:EAS:West Bengal:052,West Bengal,Jhargram (46%); Purulia (29%); Medinipur (24%); Ghatal (1%),INDIA:AITC,41.06,53.06,5.69
+A_pop2011_850:NOR:Jammu & Kashmi:002,Jammu & Kashmir,Baramulla (81%); Srinagar (19%),IND:1:ABDUL RASHID SHEIKH,0.0,38.35,5.72
+A_pop2011_850:HIN:Uttar Pradesh:109,Uttar Pradesh,Maharajganj (85%); Sant Kabir Nagar (15%),INDIA,43.91,49.68,5.77
+A_pop2011_850:HIN:Uttar Pradesh:102,Uttar Pradesh,Gonda (67%); Kaiserganj (21%); Shrawasti (12%),NDA,50.41,44.55,5.86
+A_pop2011_850:SOU:Karnataka:002,Karnataka,Belgaum (66%); Chikkodi (34%),NDA,51.48,45.6,5.88
+A_pop2011_850:SOU:Karnataka:017,Karnataka,Bellary (77%); Koppal (17%); Haveri (6%),INDIA,46.15,52.15,6.0
+A_pop2011_850:HIN:Haryana:006,Haryana,Sonipat (54%); Karnal (46%),NDA,50.75,44.73,6.02
+A_pop2011_850:SOU:Karnataka:006,Karnataka,Bijapur (99%); Gulbarga (1%),NDA,52.3,46.26,6.03
+A_pop2011_850:SOU:Karnataka:042,Karnataka,Mysore (86%); Chamarajanagar (14%),NDA,52.0,45.87,6.13
+A_pop2011_850:HIN:Jharkhand:018,Jharkhand,Ranchi (91%); Khunti (9%),NDA,45.62,39.36,6.26
+A_pop2011_850:HIN:Rajasthan:014,Rajasthan,Jaipur (62%); Dausa (38%),NDA,52.84,46.29,6.55
+A_pop2011_850:WES:Maharashtra:029,Maharashtra,Aurangabad (67%); Jalna (33%),NDA,36.69,29.93,6.76
+A_pop2011_850:HIN:Jharkhand:021,Jharkhand,Chatra (67%); Lohardaga (24%); Khunti (9%),NDA,47.62,40.8,6.82
+A_pop2011_850:HIN:Uttar Pradesh:101,Uttar Pradesh,Shrawasti (60%); Gonda (40%),INDIA,42.93,49.76,6.83
+A_pop2011_850:WES:Maharashtra:057,Maharashtra,Pune (84%); Baramati (16%),NDA,50.92,44.02,6.89
+A_pop2011_850:WES:Maharashtra:003,Maharashtra,Raver (49%); Nandurbar (28%); Dhule (23%),NDA,49.11,42.21,6.91
+A_pop2011_850:EAS:West Bengal:048,West Bengal,Jhargram (53%); Medinipur (46%); Kanthi (1%),INDIA:AITC,42.11,53.77,7.06
+A_pop2011_850:SOU:Karnataka:039,Karnataka,Dakshina Kannada (74%); Hassan (26%),NDA,52.85,45.64,7.21
+A_pop2011_850:EAS:West Bengal:057,West Bengal,Bardhaman Purba (45%); Bardhaman-Durgapur (30%); Bishnupur (25%),INDIA:AITC,40.23,58.0,7.58
+A_pop2011_850:HIN:Bihar:069,Bihar,Gaya (84%); Aurangabad (16%),NDA,50.7,42.91,7.79
+A_pop2011_850:HIN:Uttar Pradesh:106,Uttar Pradesh,Basti (84%); Domariyaganj (16%),INDIA,40.26,48.36,8.11
+A_pop2011_850:HIN:Bihar:020,Bihar,Katihar (71%); Purnia (26%); Madhepura (3%),NDA,45.59,37.45,8.14
+A_pop2011_850:HIN:Uttar Pradesh:097,Uttar Pradesh,Ambedkar Nagar (52%); Baharaich (48%),INDIA,39.01,47.23,8.21
+A_pop2011_850:EAS:Odisha:028,Odisha,Koraput (78%); Berhampur (14%); Nabarangpur (8%),INDIA,26.22,38.27,8.24
+A_pop2011_850:WES:Maharashtra:053,Maharashtra,Shirur (86%); Raigad (14%),INDIA,42.11,50.53,8.42
+A_pop2011_850:WES:Maharashtra:030,Maharashtra,Aurangabad (75%); Jalna (25%),NDA,36.7,28.15,8.54
+A_pop2011_850:WES:Maharashtra:034,Maharashtra,Nashik (84%); Palghar (16%),INDIA,38.23,46.95,8.72
+A_pop2011_850:SOU:Andhra Pradesh:003,Andhra Pradesh,Vizianagaram (55%); Araku (ST) (45%),NDA,49.43,5.66,8.91
+A_pop2011_850:WES:Maharashtra:075,Maharashtra,Kolhapur (82%); Hatkanangale (18%),INDIA,42.7,51.74,9.04
+A_pop2011_850:HIN:Uttar Pradesh:043,Uttar Pradesh,Bareilly (69%); Aonla (31%),NDA,52.7,43.57,9.13
+A_pop2011_850:HIN:Uttar Pradesh:118,Uttar Pradesh,Salempur (62%); Bansgaon (30%); Lalganj (8%),NDA,49.44,40.26,9.18
+A_pop2011_850:NOR:Punjab:004,Punjab,Khadoor Sahib (79%); Amritsar (21%),IND:3:AMRITPAL SINGH,11.14,41.53,9.35
+A_pop2011_850:HIN:Uttar Pradesh:067,Uttar Pradesh,Farrukhabad (71%); Kannauj (29%),NDA,51.94,42.56,9.38
+A_pop2011_850:HIN:Chhattisgarh:004,Chhattisgarh,Raigarh (63%); Korba (37%),NDA,51.55,42.1,9.45
+A_pop2011_850:WES:Maharashtra:074,Maharashtra,Kolhapur (88%); Ratnagiri- Sindhudurg (12%),INDIA,43.88,53.36,9.48
+A_pop2011_850:SOU:Telangana:013,Telangana,Secunderabad (68%); Hyderabad (20%); CHEVELLA (11%),NDA,42.56,32.88,9.68
+A_pop2011_850:HIN:Uttar Pradesh:099,Uttar Pradesh,Kaiserganj (72%); Baharaich (17%); Shrawasti (11%),NDA,51.96,42.21,9.75
+A_pop2011_850:HIN:Rajasthan:032,Rajasthan,Barmer (54%); Pali (27%); Jodhpur (20%),INDIA,32.07,41.93,9.86
+A_pop2011_850:HIN:Uttar Pradesh:036,Uttar Pradesh,Etah (67%); Farrukhabad (33%),INDIA,41.18,51.15,9.97
+A_pop2011_850:SOU:Telangana:010,Telangana,Malkajgiri (80%); Bhongir (20%),NDA,45.6,35.48,10.12
+A_pop2011_850:HIN:Haryana:012,Haryana,Bhiwani-Mahendragarh (42%); Rohtak (38%); Hisar (20%),INDIA,43.01,53.18,10.17
+A_pop2011_850:HIN:Uttar Pradesh:007,Uttar Pradesh,Nagina (57%); Bijnor (39%); Moradabad (4%),NDA,38.14,22.68,10.6
+A_pop2011_850:HIN:Uttar Pradesh:134,Uttar Pradesh,Varanasi (77%); Chandauli (23%),NDA,52.1,41.14,10.95
+A_pop2011_850:SOU:Karnataka:024,Karnataka,Tumkur (62%); Hassan (18%); Bangalore Rural (17%); Udupi Chikmagalur (4%),NDA,54.39,43.38,11.02
+A_pop2011_850:WES:Goa:001,Goa,South Goa (51%); North Goa (49%),NDA,51.56,40.11,11.45
+A_pop2011_850:HIN:Uttar Pradesh:052,Uttar Pradesh,Sitapur (37%); Mohanlalganj (32%); Misrikh (31%),INDIA,38.79,50.4,11.61
+A_pop2011_850:SOU:Telangana:014,Telangana,Secunderabad (67%); Hyderabad (33%),NDA,39.96,28.33,11.63
+A_pop2011_850:SOU:Andhra Pradesh:006,Andhra Pradesh,Anakapalle (56%); Araku (ST) (42%); Visakhapatnam (2%),NDA,50.56,5.9,12.04
+A_pop2011_850:HIN:Rajasthan:040,Rajasthan,Banswara (81%); Chittorgarh (19%),INDIA,39.47,51.56,12.09
+A_pop2011_850:SOU:Karnataka:021,Karnataka,Shimoga (72%); Davanagere (28%),NDA,53.81,41.46,12.35
+A_pop2011_850:SOU:Telangana:018,Telangana,Nagarkurnool (66%); Nalgonda (17%); Mahbubnagar (17%),INDIA,30.15,42.87,12.72
+A_pop2011_850:HIN:Rajasthan:027,Rajasthan,Nagaur (52%); Rajsamand (48%),NDA,54.45,40.99,13.46
+A_pop2011_850:HIN:Jharkhand:015,Jharkhand,Jamshedpur (68%); Ranchi (25%); Singhbhum (7%),NDA,52.63,38.39,14.24
+A_pop2011_850:HIN:Uttar Pradesh:071,Uttar Pradesh,Etawah (33%); Kannauj (31%); Akbarpur (31%); Jalaun (6%),INDIA,37.86,52.49,14.63
+A_pop2011_850:HIN:Uttar Pradesh:061,Uttar Pradesh,Mohanlalganj (34%); Rae Bareli (31%); Amethi (28%); Lucknow (7%),INDIA,39.6,54.4,14.79
+A_pop2011_850:NOR:Assam:021,Assam,Jorhat (53%); Dibrugarh (47%),NDA,49.56,34.12,15.44
+A_pop2011_850:HIN:Rajasthan:039,Rajasthan,Banswara (86%); Udaipur (14%),INDIA,37.31,53.65,16.34
+A_pop2011_850:SOU:Andhra Pradesh:011,Andhra Pradesh,Rajahmundry (37%); Narsapuram (29%); Kakinada (19%); Araku (ST) (15%),NDA,54.01,3.72,16.37
+A_pop2011_850:HIN:Bihar:017,Bihar,Kishanganj (55%); Purnia (45%),NDA,37.8,21.27,16.43
+A_pop2011_850:NOR:Assam:002,Assam,Dhubri (64%); Kokrajhar (36%),INDIA,25.86,42.64,16.78
+A_pop2011_850:NOR:Assam:013,Assam,Silchar (84%); Nagaon (16%),NDA,56.96,40.04,16.92
+A_pop2011_850:SOU:Andhra Pradesh:002,Andhra Pradesh,Vizianagaram (40%); Srikakulam (38%); Araku (ST) (22%),NDA,55.33,3.16,16.99
+A_pop2011_850:WES:Maharashtra:077,Maharashtra,Hatkanangale (50%); Sangli (50%),NDA,40.43,23.19,17.16
+A_pop2011_850:HIN:Rajasthan:028,Rajasthan,Pali (55%); Rajsamand (27%); Nagaur (17%),NDA,56.79,38.83,17.96
+A_pop2011_850:HIN:Uttar Pradesh:044,Uttar Pradesh,Pilibhit (79%); Aonla (21%),NDA,54.72,36.66,18.06
+A_pop2011_850:SOU:Karnataka:037,Karnataka,Mandya (97%); Hassan (3%),NDA,58.3,39.38,18.92
+A_pop2011_850:HIN:Rajasthan:025,Rajasthan,Ajmer (55%); Rajsamand (25%); Nagaur (20%),NDA,59.79,37.15,22.65
+A_pop2011_850:WES:Maharashtra:042,Maharashtra,Mumbai North (68%); Mumbai North East (32%),NDA,60.31,37.0,23.3
+A_pop2011_850:NOR:Meghalaya:002,Meghalaya,Tura (75%); Shillong (25%),INDIA,30.43,54.03,23.61
+A_pop2011_850:SOU:Telangana:015,Telangana,Hyderabad (91%); Secunderabad (9%),OTH:All India Majlis-E-Ittehadul Muslimeen,31.38,8.9,24.8
+A_pop2011_850:WES:Dadra & Nagar :001,Dadra & Nagar Haveli and Daman & Diu,Daman & Diu (65%); Dadar & Nagar Haveli (35%),NDA,53.92,29.1,24.81
+A_pop2011_850:NOR:Jammu & Kashmi:005,Jammu & Kashmir,ANANTNAG-RAJOURI (78%); Udhampur (22%),INDIA,11.41,67.31,30.6

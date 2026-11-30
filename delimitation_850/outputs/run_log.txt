@@ -1,0 +1,14 @@
+Actual 2024 (front model): {'NDA': 293, 'INDIA': 234, 'OTH': 16}
+current_543          543
+G_uniform50_ceil     824
+G_uniform50_floor    805
+P_prorata_850        850
+A_pop2011_850        850
+A_pop2011_543        543
+A_noloss_850         850
+B_base_plus_pop      850
+C_bounded_850        850
+dtype: int64
+Rebuilt-543 validation: {'NDA': 299, 'INDIA': 234, 'OTH': 10}
+2014 front model: {'NDA': 337, 'OTH': 145, 'UPA': 61}
+{"2024": {"INDIA": 41.8, "NDA": 44.28, "OTH": 13.92}, "2014": {"NDA": 38.84, "OTH": 37.64, "UPA": 23.53}}

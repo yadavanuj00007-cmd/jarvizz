@@ -1,0 +1,68 @@
+new_pc_id,state,parent_pcs,majority_parent_2024_winner,winner_front,winner_party_attributed,nda_pct,india_pct,margin_pct,reserved
+G_uniform50_ceil:HIN:Bihar:046,Bihar,Patliputra (62%); Patna Sahib (38%),INDIA,NDA,Bharatiya Janata Party,47.05,47.02,0.03,GEN
+G_uniform50_ceil:HIN:Rajasthan:012,Rajasthan,Alwar (69%); Jaipur Rural (17%); Dausa (14%),NDA,INDIA,Indian National Congress,48.86,48.92,0.06,GEN
+G_uniform50_ceil:WES:Maharashtra:051,Maharashtra,Maval (64%); Baramati (36%),NDA,INDIA,Shiv Sena (Uddhav Balasaheb Thackrey),46.16,46.27,0.12,GEN
+G_uniform50_ceil:SOU:Karnataka:019,Karnataka,Davanagere (60%); Chitradurga (40%),INDIA,NDA,Bharatiya Janata Party,47.67,47.54,0.13,GEN
+G_uniform50_ceil:HIN:Uttar Pradesh:071,Uttar Pradesh,Fatehpur (52%); Banda (48%),INDIA,NDA,Bharatiya Janata Party,40.62,40.45,0.17,GEN
+G_uniform50_ceil:SOU:Karnataka:016,Karnataka,Haveri (68%); Bellary (32%),NDA,INDIA,Indian National Congress,49.25,49.44,0.19,SC
+G_uniform50_ceil:HIN:Uttar Pradesh:003,Uttar Pradesh,Kairana (74%); Muzaffarnagar (26%),INDIA,NDA,Bharatiya Janata Party,45.45,45.16,0.3,GEN
+G_uniform50_ceil:HIN:Rajasthan:013,Rajasthan,Alwar (75%); Dausa (14%); Bharatpur (11%),NDA,INDIA,Indian National Congress,48.68,49.04,0.36,GEN
+G_uniform50_ceil:NOR:Punjab:016,Punjab,Bathinda (62%); Faridkot (38%),OTH:Shiromani Akali Dal,INDIA:AAP,Aam Aadmi Party,10.58,43.92,0.38,SC
+G_uniform50_ceil:SOU:Andhra Pradesh:029,Andhra Pradesh,Kadapa (60%); Nandyal (40%),OTH:Yuvajana Sramika Rythu Congress Party,NDA,Telugu Desam,45.14,8.11,0.45,GEN
+G_uniform50_ceil:HIN:Uttar Pradesh:119,Uttar Pradesh,Mirzapur (91%); Robertsganj (9%),NDA,INDIA,Samajwadi Party,41.45,41.96,0.51,GEN
+G_uniform50_ceil:HIN:Uttar Pradesh:036,Uttar Pradesh,Bareilly (84%); Aonla (10%); Pilibhit (5%),NDA,INDIA,Samajwadi Party,48.4,48.98,0.58,GEN
+G_uniform50_ceil:SOU:Andhra Pradesh:027,Andhra Pradesh,Kadapa (41%); Nellore (23%); Rajampet (22%); Thirupathi(SC) (14%),OTH:Yuvajana Sramika Rythu Congress Party,NDA,Telugu Desam,45.83,7.08,0.82,GEN
+G_uniform50_ceil:WES:Maharashtra:042,Maharashtra,Mumbai North West (53%); Mumbai North central (47%),NDA,INDIA,Shiv Sena (Uddhav Balasaheb Thackrey),47.92,48.76,0.84,GEN
+G_uniform50_ceil:HIN:Uttar Pradesh:047,Uttar Pradesh,Misrikh (56%); Hardoi (44%),NDA,INDIA,Samajwadi Party,42.89,43.85,0.96,SC
+G_uniform50_ceil:NOR:Punjab:013,Punjab,Faridkot (71%); Khadoor Sahib (18%); Firozpur (11%),IND:9:SARABJEET SINGH KHALSA,INDIA:AAP,Aam Aadmi Party,12.71,40.57,0.99,GEN
+G_uniform50_ceil:WES:Maharashtra:065,Maharashtra,Satara (71%); Madha (29%),NDA,INDIA,Nationalist Congress Party – Sharadchandra Pawar,45.35,46.39,1.04,GEN
+G_uniform50_ceil:HIN:Uttar Pradesh:048,Uttar Pradesh,Unnao (67%); Misrikh (33%),NDA,INDIA,Samajwadi Party,44.71,45.81,1.1,SC
+G_uniform50_ceil:SOU:Kerala:014,Kerala,Thrissur (60%); Alathur (40%),NDA,INDIA:LDF,Communist Party of India,30.73,68.69,1.33,GEN
+G_uniform50_ceil:HIN:Uttar Pradesh:013,Uttar Pradesh,Meerut (32%); Muzaffarnagar (29%); Bijnor (29%); Baghpat (11%),NDA,INDIA,Samajwadi Party,41.68,43.01,1.33,GEN
+G_uniform50_ceil:HIN:Uttar Pradesh:082,Uttar Pradesh,Faizabad (56%); Ambedkar Nagar (44%),INDIA,NDA,Bharatiya Janata Party,45.48,44.11,1.37,GEN
+G_uniform50_ceil:HIN:Jharkhand:019,Jharkhand,Chatra (44%); Khunti (34%); Lohardaga (22%),NDA,INDIA,Indian National Congress,44.56,46.02,1.47,ST
+G_uniform50_ceil:HIN:Uttar Pradesh:007,Uttar Pradesh,Moradabad (44%); Bijnor (29%); Nagina (26%),INDIA,NDA,Bharatiya Janata Party,38.75,37.19,1.56,GEN
+G_uniform50_ceil:SOU:Telangana:018,Telangana,Mahbubnagar (74%); Nagarkurnool (26%),NDA,INDIA,Indian National Congress,38.96,40.69,1.72,GEN
+G_uniform50_ceil:WES:Maharashtra:013,Maharashtra,Ramtek (51%); Nagpur (49%),INDIA,NDA,Shiv Sena,48.21,46.38,1.83,GEN
+G_uniform50_ceil:SOU:Karnataka:020,Karnataka,Davanagere (81%); Shimoga (19%),INDIA,NDA,Bharatiya Janata Party,48.17,46.28,1.89,SC
+G_uniform50_ceil:HIN:Jharkhand:003,Jharkhand,Dumka (51%); Godda (49%),INDIA,NDA,Bharatiya Janata Party,46.99,45.02,1.97,ST
+G_uniform50_ceil:HIN:Uttar Pradesh:065,Uttar Pradesh,Jalaun (52%); Akbarpur (48%),INDIA,NDA,Bharatiya Janata Party,46.54,44.57,1.97,GEN
+G_uniform50_ceil:HIN:Uttar Pradesh:086,Uttar Pradesh,Shrawasti (63%); Kaiserganj (37%),INDIA,NDA,Bharatiya Janata Party,47.35,45.37,1.98,GEN
+G_uniform50_ceil:HIN:Haryana:012,Haryana,Bhiwani-Mahendragarh (48%); Gurgaon (33%); Rohtak (19%),NDA,INDIA,Indian National Congress,47.41,49.4,2.0,GEN
+G_uniform50_ceil:HIN:Uttar Pradesh:050,Uttar Pradesh,Mohanlalganj (78%); Unnao (22%),INDIA,NDA,Bharatiya Janata Party,47.51,45.45,2.06,GEN
+G_uniform50_ceil:HIN:Uttar Pradesh:097,Uttar Pradesh,Gorakhpur (46%); Sant Kabir Nagar (31%); Bansgaon (24%),NDA,INDIA,Samajwadi Party,43.78,45.93,2.15,GEN
+G_uniform50_ceil:HIN:Uttar Pradesh:012,Uttar Pradesh,Amroha (84%); Baghpat (16%),NDA,INDIA,Indian National Congress,40.52,42.7,2.18,GEN
+G_uniform50_ceil:HIN:Uttar Pradesh:091,Uttar Pradesh,Domariyaganj (79%); Basti (21%),NDA,INDIA,Samajwadi Party,42.29,45.01,2.72,GEN
+G_uniform50_ceil:NOR:Punjab:017,Punjab,Bathinda (78%); Sangrur (22%),OTH:Shiromani Akali Dal,INDIA:AAP,Aam Aadmi Party,10.31,48.05,2.86,GEN
+G_uniform50_ceil:HIN:Uttar Pradesh:077,Uttar Pradesh,Bhadohi (52%); Allahabad (48%),NDA,INDIA,All India Trinamool Congress,42.11,45.13,3.01,GEN
+G_uniform50_ceil:EAS:West Bengal:021,West Bengal,Bangaon (62%); Basirhat (21%); Barasat (16%),NDA,INDIA:AITC,All India Trinamool Congress,42.87,50.82,3.02,SC
+G_uniform50_ceil:WES:Gujarat:003,Gujarat,Banaskantha (70%); Patan (30%),INDIA,NDA,Bharatiya Janata Party,50.53,47.17,3.35,GEN
+G_uniform50_ceil:SOU:Andhra Pradesh:026,Andhra Pradesh,Thirupathi(SC) (76%); Nellore (24%),OTH:Yuvajana Sramika Rythu Congress Party,NDA,Bharatiya Janata Party,47.84,4.76,3.48,SC
+G_uniform50_ceil:HIN:Uttar Pradesh:098,Uttar Pradesh,Bansgaon (72%); Kushi Nagar (28%),NDA,INDIA,Indian National Congress,43.23,46.73,3.5,GEN
+G_uniform50_ceil:HIN:Uttar Pradesh:032,Uttar Pradesh,Mainpuri (58%); Agra (25%); Etah (18%),INDIA,NDA,Bharatiya Janata Party,47.1,43.49,3.61,GEN
+G_uniform50_ceil:HIN:Uttar Pradesh:115,Uttar Pradesh,Chandauli (55%); Machhlishahr (30%); Robertsganj (16%),INDIA,NDA,Bharatiya Janata Party,44.31,40.48,3.83,SC
+G_uniform50_ceil:SOU:Andhra Pradesh:003,Andhra Pradesh,Araku (ST) (66%); Vizianagaram (34%),OTH:Yuvajana Sramika Rythu Congress Party,NDA,Bharatiya Janata Party,45.22,7.93,3.83,ST
+G_uniform50_ceil:HIN:Uttar Pradesh:057,Uttar Pradesh,Farrukhabad (54%); Sultanpur (46%),NDA,INDIA,Samajwadi Party,42.51,46.35,3.84,SC
+G_uniform50_ceil:SOU:Andhra Pradesh:037,Andhra Pradesh,Thirupathi(SC) (72%); Chittoor(SC) (28%),OTH:Yuvajana Sramika Rythu Congress Party,NDA,Bharatiya Janata Party,48.27,4.07,4.02,GEN
+G_uniform50_ceil:HIN:Uttar Pradesh:084,Uttar Pradesh,Baharaich (67%); Ambedkar Nagar (33%),NDA,INDIA,Samajwadi Party,42.36,46.38,4.02,GEN
+G_uniform50_ceil:HIN:Uttar Pradesh:074,Uttar Pradesh,Pratapgarh (100%),INDIA,NDA,Bharatiya Janata Party,45.99,41.97,4.03,GEN
+G_uniform50_ceil:HIN:Rajasthan:027,Rajasthan,Jalore (60%); Barmer (40%),NDA,INDIA,Indian National Congress,38.13,42.23,4.1,SC
+G_uniform50_ceil:HIN:Uttar Pradesh:076,Uttar Pradesh,Phulpur (90%); Bhadohi (10%),NDA,INDIA,Samajwadi Party,41.92,46.16,4.25,GEN
+G_uniform50_ceil:WES:Dadra & Nagar :002,Dadra & Nagar Haveli and Daman & Diu,Daman & Diu (95%); Dadar & Nagar Haveli (5%),IND:1:PATEL UMESHBHAI BABUBHAI,NDA,Bharatiya Janata Party,43.11,16.34,4.27,GEN
+G_uniform50_ceil:NOR:Jammu & Kashmi:005,Jammu & Kashmir,Udhampur (75%); ANANTNAG-RAJOURI (25%),NDA,INDIA,Indian National Congress,38.96,49.12,4.3,GEN
+G_uniform50_ceil:HIN:Uttar Pradesh:005,Uttar Pradesh,Nagina (58%); Bijnor (24%); Muzaffarnagar (10%); Moradabad (8%),OTH:Aazad Samaj Party (Kanshi Ram),NDA,Bharatiya Janata Party,36.37,23.13,4.95,GEN
+G_uniform50_ceil:HIN:Chhattisgarh:004,Chhattisgarh,Korba (57%); Raigarh (43%),INDIA,NDA,Bharatiya Janata Party,48.93,43.57,5.37,GEN
+G_uniform50_ceil:HIN:Bihar:015,Bihar,Purnia (85%); Katihar (15%),IND:12:RAJESH RANJAN ALIAS PAPPU YADAV,NDA,Janata Dal  (United),46.18,10.26,5.42,GEN
+G_uniform50_ceil:HIN:Uttar Pradesh:066,Uttar Pradesh,Jalaun (56%); Jhansi (44%),INDIA,NDA,Bharatiya Janata Party,48.88,43.28,5.6,SC
+G_uniform50_ceil:HIN:Uttar Pradesh:102,Uttar Pradesh,Salempur (54%); Bansgaon (26%); Lalganj (20%),INDIA,NDA,Bharatiya Janata Party,47.2,40.9,6.29,GEN
+G_uniform50_ceil:HIN:Uttar Pradesh:108,Uttar Pradesh,Ballia (67%); Salempur (31%); Jaunpur (2%),INDIA,NDA,Bharatiya Janata Party,48.26,41.66,6.59,GEN
+G_uniform50_ceil:HIN:Haryana:010,Haryana,Bhiwani-Mahendragarh (52%); Rohtak (32%); Hisar (17%),NDA,INDIA,Indian National Congress,44.18,52.05,7.87,GEN
+G_uniform50_ceil:NOR:Jammu & Kashmi:002,Jammu & Kashmir,Baramulla (61%); Srinagar (39%),IND:1:ABDUL RASHID SHEIKH,INDIA,Jammu & Kashmir National Conference,0.0,48.32,8.94,GEN
+G_uniform50_ceil:HIN:Uttar Pradesh:094,Uttar Pradesh,Maharajganj (63%); Sant Kabir Nagar (37%),NDA,INDIA,Indian National Congress,40.94,50.14,9.21,GEN
+G_uniform50_ceil:HIN:Rajasthan:022,Rajasthan,Nagaur (51%); Pali (27%); Rajsamand (22%),INDIA,NDA,Bharatiya Janata Party,52.39,42.53,9.86,GEN
+G_uniform50_ceil:HIN:Rajasthan:021,Rajasthan,Nagaur (61%); Rajsamand (39%),INDIA,NDA,Bharatiya Janata Party,52.83,42.3,10.53,SC
+G_uniform50_ceil:WES:Goa:002,Goa,South Goa (54%); North Goa (46%),INDIA,NDA,Bharatiya Janata Party,51.24,40.6,10.64,GEN
+G_uniform50_ceil:HIN:Uttar Pradesh:006,Uttar Pradesh,Nagina (49%); Bijnor (30%); Moradabad (21%),OTH:Aazad Samaj Party (Kanshi Ram),NDA,Bharatiya Janata Party,39.12,27.15,11.96,GEN
+G_uniform50_ceil:HIN:Bihar:014,Bihar,Kishanganj (61%); Purnia (39%),INDIA,NDA,Janata Dal  (United),37.0,22.97,14.02,GEN
+G_uniform50_ceil:WES:Maharashtra:071,Maharashtra,Sangli (54%); Hatkanangale (46%),IND:44:VISHAL (DADA) PRAKASHBAPU PATIL,NDA,Bharatiya Janata Party,40.44,21.78,15.14,SC
+G_uniform50_ceil:WES:Maharashtra:039,Maharashtra,Mumbai North East (52%); Mumbai North (48%),INDIA,NDA,Bharatiya Janata Party,56.16,40.63,15.53,GEN

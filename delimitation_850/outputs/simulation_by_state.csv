@@ -1,0 +1,2269 @@
+scenario,simulation,state,seats,NDA,INDIA,OTH
+current_543,S1_no_change,Andaman & Nicobar Islands,1,1,0,0
+current_543,S1_no_change,Andhra Pradesh,25,22,0,3
+current_543,S1_no_change,Arunachal Pradesh,2,2,0,0
+current_543,S1_no_change,Assam,14,10,4,0
+current_543,S1_no_change,Bihar,40,32,8,0
+current_543,S1_no_change,Chandigarh,1,0,1,0
+current_543,S1_no_change,Chhattisgarh,11,11,0,0
+current_543,S1_no_change,Dadra & Nagar Haveli and Daman & Diu,2,1,0,1
+current_543,S1_no_change,Delhi,7,7,0,0
+current_543,S1_no_change,Goa,2,1,1,0
+current_543,S1_no_change,Gujarat,26,25,1,0
+current_543,S1_no_change,Haryana,10,4,6,0
+current_543,S1_no_change,Himachal Pradesh,4,4,0,0
+current_543,S1_no_change,Jammu & Kashmir,5,2,2,1
+current_543,S1_no_change,Jharkhand,14,10,4,0
+current_543,S1_no_change,Karnataka,28,18,10,0
+current_543,S1_no_change,Kerala,20,0,20,0
+current_543,S1_no_change,Ladakh,1,0,0,1
+current_543,S1_no_change,Lakshadweep,1,0,1,0
+current_543,S1_no_change,Madhya Pradesh,29,29,0,0
+current_543,S1_no_change,Maharashtra,48,19,29,0
+current_543,S1_no_change,Manipur,2,0,2,0
+current_543,S1_no_change,Meghalaya,2,0,1,1
+current_543,S1_no_change,Mizoram,1,0,0,1
+current_543,S1_no_change,Nagaland,1,0,1,0
+current_543,S1_no_change,Odisha,21,20,1,0
+current_543,S1_no_change,Puducherry,1,0,1,0
+current_543,S1_no_change,Punjab,13,0,11,2
+current_543,S1_no_change,Rajasthan,25,13,12,0
+current_543,S1_no_change,Sikkim,1,1,0,0
+current_543,S1_no_change,Tamil Nadu,39,0,39,0
+current_543,S1_no_change,Telangana,17,11,6,0
+current_543,S1_no_change,Tripura,2,2,0,0
+current_543,S1_no_change,Uttar Pradesh,80,37,43,0
+current_543,S1_no_change,Uttarakhand,5,5,0,0
+current_543,S1_no_change,West Bengal,42,12,30,0
+current_543,S2a_NDA_minus3_uniform,Andaman & Nicobar Islands,1,1,0,0
+current_543,S2a_NDA_minus3_uniform,Andhra Pradesh,25,22,0,3
+current_543,S2a_NDA_minus3_uniform,Arunachal Pradesh,2,2,0,0
+current_543,S2a_NDA_minus3_uniform,Assam,14,10,4,0
+current_543,S2a_NDA_minus3_uniform,Bihar,40,25,14,1
+current_543,S2a_NDA_minus3_uniform,Chandigarh,1,0,1,0
+current_543,S2a_NDA_minus3_uniform,Chhattisgarh,11,7,4,0
+current_543,S2a_NDA_minus3_uniform,Dadra & Nagar Haveli and Daman & Diu,2,1,0,1
+current_543,S2a_NDA_minus3_uniform,Delhi,7,7,0,0
+current_543,S2a_NDA_minus3_uniform,Goa,2,1,1,0
+current_543,S2a_NDA_minus3_uniform,Gujarat,26,25,1,0
+current_543,S2a_NDA_minus3_uniform,Haryana,10,2,8,0
+current_543,S2a_NDA_minus3_uniform,Himachal Pradesh,4,4,0,0
+current_543,S2a_NDA_minus3_uniform,Jammu & Kashmir,5,2,2,1
+current_543,S2a_NDA_minus3_uniform,Jharkhand,14,8,6,0
+current_543,S2a_NDA_minus3_uniform,Karnataka,28,15,13,0
+current_543,S2a_NDA_minus3_uniform,Kerala,20,0,20,0
+current_543,S2a_NDA_minus3_uniform,Ladakh,1,0,0,1
+current_543,S2a_NDA_minus3_uniform,Lakshadweep,1,0,1,0
+current_543,S2a_NDA_minus3_uniform,Madhya Pradesh,29,26,3,0
+current_543,S2a_NDA_minus3_uniform,Maharashtra,48,11,37,0
+current_543,S2a_NDA_minus3_uniform,Manipur,2,0,2,0
+current_543,S2a_NDA_minus3_uniform,Meghalaya,2,0,1,1
+current_543,S2a_NDA_minus3_uniform,Mizoram,1,0,0,1
+current_543,S2a_NDA_minus3_uniform,Nagaland,1,0,1,0
+current_543,S2a_NDA_minus3_uniform,Odisha,21,14,1,6
+current_543,S2a_NDA_minus3_uniform,Puducherry,1,0,1,0
+current_543,S2a_NDA_minus3_uniform,Punjab,13,0,11,2
+current_543,S2a_NDA_minus3_uniform,Rajasthan,25,8,17,0
+current_543,S2a_NDA_minus3_uniform,Sikkim,1,1,0,0
+current_543,S2a_NDA_minus3_uniform,Tamil Nadu,39,0,39,0
+current_543,S2a_NDA_minus3_uniform,Telangana,17,6,10,1
+current_543,S2a_NDA_minus3_uniform,Tripura,2,2,0,0
+current_543,S2a_NDA_minus3_uniform,Uttar Pradesh,80,19,61,0
+current_543,S2a_NDA_minus3_uniform,Uttarakhand,5,5,0,0
+current_543,S2a_NDA_minus3_uniform,West Bengal,42,3,39,0
+current_543,S2b_NDA_minus5_uniform,Andaman & Nicobar Islands,1,0,1,0
+current_543,S2b_NDA_minus5_uniform,Andhra Pradesh,25,17,0,8
+current_543,S2b_NDA_minus5_uniform,Arunachal Pradesh,2,2,0,0
+current_543,S2b_NDA_minus5_uniform,Assam,14,7,6,1
+current_543,S2b_NDA_minus5_uniform,Bihar,40,18,21,1
+current_543,S2b_NDA_minus5_uniform,Chandigarh,1,0,1,0
+current_543,S2b_NDA_minus5_uniform,Chhattisgarh,11,6,5,0
+current_543,S2b_NDA_minus5_uniform,Dadra & Nagar Haveli and Daman & Diu,2,1,0,1
+current_543,S2b_NDA_minus5_uniform,Delhi,7,4,3,0
+current_543,S2b_NDA_minus5_uniform,Goa,2,1,1,0
+current_543,S2b_NDA_minus5_uniform,Gujarat,26,25,1,0
+current_543,S2b_NDA_minus5_uniform,Haryana,10,2,8,0
+current_543,S2b_NDA_minus5_uniform,Himachal Pradesh,4,3,1,0
+current_543,S2b_NDA_minus5_uniform,Jammu & Kashmir,5,2,2,1
+current_543,S2b_NDA_minus5_uniform,Jharkhand,14,7,7,0
+current_543,S2b_NDA_minus5_uniform,Karnataka,28,11,17,0
+current_543,S2b_NDA_minus5_uniform,Kerala,20,0,20,0
+current_543,S2b_NDA_minus5_uniform,Ladakh,1,0,0,1
+current_543,S2b_NDA_minus5_uniform,Lakshadweep,1,0,1,0
+current_543,S2b_NDA_minus5_uniform,Madhya Pradesh,29,25,4,0
+current_543,S2b_NDA_minus5_uniform,Maharashtra,48,6,41,1
+current_543,S2b_NDA_minus5_uniform,Manipur,2,0,2,0
+current_543,S2b_NDA_minus5_uniform,Meghalaya,2,0,1,1
+current_543,S2b_NDA_minus5_uniform,Mizoram,1,0,0,1
+current_543,S2b_NDA_minus5_uniform,Nagaland,1,0,1,0
+current_543,S2b_NDA_minus5_uniform,Odisha,21,6,1,14
+current_543,S2b_NDA_minus5_uniform,Puducherry,1,0,1,0
+current_543,S2b_NDA_minus5_uniform,Punjab,13,0,11,2
+current_543,S2b_NDA_minus5_uniform,Rajasthan,25,7,18,0
+current_543,S2b_NDA_minus5_uniform,Sikkim,1,1,0,0
+current_543,S2b_NDA_minus5_uniform,Tamil Nadu,39,0,39,0
+current_543,S2b_NDA_minus5_uniform,Telangana,17,6,10,1
+current_543,S2b_NDA_minus5_uniform,Tripura,2,2,0,0
+current_543,S2b_NDA_minus5_uniform,Uttar Pradesh,80,12,67,1
+current_543,S2b_NDA_minus5_uniform,Uttarakhand,5,5,0,0
+current_543,S2b_NDA_minus5_uniform,West Bengal,42,2,40,0
+current_543,S2c_NDA_plus3_uniform,Andaman & Nicobar Islands,1,1,0,0
+current_543,S2c_NDA_plus3_uniform,Andhra Pradesh,25,25,0,0
+current_543,S2c_NDA_plus3_uniform,Arunachal Pradesh,2,2,0,0
+current_543,S2c_NDA_plus3_uniform,Assam,14,10,4,0
+current_543,S2c_NDA_plus3_uniform,Bihar,40,36,4,0
+current_543,S2c_NDA_plus3_uniform,Chandigarh,1,1,0,0
+current_543,S2c_NDA_plus3_uniform,Chhattisgarh,11,11,0,0
+current_543,S2c_NDA_plus3_uniform,Dadra & Nagar Haveli and Daman & Diu,2,1,0,1
+current_543,S2c_NDA_plus3_uniform,Delhi,7,7,0,0
+current_543,S2c_NDA_plus3_uniform,Goa,2,2,0,0
+current_543,S2c_NDA_plus3_uniform,Gujarat,26,26,0,0
+current_543,S2c_NDA_plus3_uniform,Haryana,10,7,3,0
+current_543,S2c_NDA_plus3_uniform,Himachal Pradesh,4,4,0,0
+current_543,S2c_NDA_plus3_uniform,Jammu & Kashmir,5,2,2,1
+current_543,S2c_NDA_plus3_uniform,Jharkhand,14,11,3,0
+current_543,S2c_NDA_plus3_uniform,Karnataka,28,25,3,0
+current_543,S2c_NDA_plus3_uniform,Kerala,20,3,17,0
+current_543,S2c_NDA_plus3_uniform,Ladakh,1,0,0,1
+current_543,S2c_NDA_plus3_uniform,Lakshadweep,1,0,1,0
+current_543,S2c_NDA_plus3_uniform,Madhya Pradesh,29,29,0,0
+current_543,S2c_NDA_plus3_uniform,Maharashtra,48,34,14,0
+current_543,S2c_NDA_plus3_uniform,Manipur,2,0,2,0
+current_543,S2c_NDA_plus3_uniform,Meghalaya,2,0,1,1
+current_543,S2c_NDA_plus3_uniform,Mizoram,1,0,0,1
+current_543,S2c_NDA_plus3_uniform,Nagaland,1,0,1,0
+current_543,S2c_NDA_plus3_uniform,Odisha,21,20,1,0
+current_543,S2c_NDA_plus3_uniform,Puducherry,1,0,1,0
+current_543,S2c_NDA_plus3_uniform,Punjab,13,1,11,1
+current_543,S2c_NDA_plus3_uniform,Rajasthan,25,21,4,0
+current_543,S2c_NDA_plus3_uniform,Sikkim,1,1,0,0
+current_543,S2c_NDA_plus3_uniform,Tamil Nadu,39,0,39,0
+current_543,S2c_NDA_plus3_uniform,Telangana,17,12,5,0
+current_543,S2c_NDA_plus3_uniform,Tripura,2,2,0,0
+current_543,S2c_NDA_plus3_uniform,Uttar Pradesh,80,56,24,0
+current_543,S2c_NDA_plus3_uniform,Uttarakhand,5,5,0,0
+current_543,S2c_NDA_plus3_uniform,West Bengal,42,17,25,0
+current_543,S2d_regional_south_anti_north_pro,Andaman & Nicobar Islands,1,1,0,0
+current_543,S2d_regional_south_anti_north_pro,Andhra Pradesh,25,21,0,4
+current_543,S2d_regional_south_anti_north_pro,Arunachal Pradesh,2,2,0,0
+current_543,S2d_regional_south_anti_north_pro,Assam,14,10,4,0
+current_543,S2d_regional_south_anti_north_pro,Bihar,40,35,5,0
+current_543,S2d_regional_south_anti_north_pro,Chandigarh,1,0,1,0
+current_543,S2d_regional_south_anti_north_pro,Chhattisgarh,11,11,0,0
+current_543,S2d_regional_south_anti_north_pro,Dadra & Nagar Haveli and Daman & Diu,2,1,0,1
+current_543,S2d_regional_south_anti_north_pro,Delhi,7,7,0,0
+current_543,S2d_regional_south_anti_north_pro,Goa,2,1,1,0
+current_543,S2d_regional_south_anti_north_pro,Gujarat,26,25,1,0
+current_543,S2d_regional_south_anti_north_pro,Haryana,10,6,4,0
+current_543,S2d_regional_south_anti_north_pro,Himachal Pradesh,4,4,0,0
+current_543,S2d_regional_south_anti_north_pro,Jammu & Kashmir,5,2,2,1
+current_543,S2d_regional_south_anti_north_pro,Jharkhand,14,11,3,0
+current_543,S2d_regional_south_anti_north_pro,Karnataka,28,12,16,0
+current_543,S2d_regional_south_anti_north_pro,Kerala,20,0,20,0
+current_543,S2d_regional_south_anti_north_pro,Ladakh,1,0,0,1
+current_543,S2d_regional_south_anti_north_pro,Lakshadweep,1,0,1,0
+current_543,S2d_regional_south_anti_north_pro,Madhya Pradesh,29,29,0,0
+current_543,S2d_regional_south_anti_north_pro,Maharashtra,48,19,29,0
+current_543,S2d_regional_south_anti_north_pro,Manipur,2,0,2,0
+current_543,S2d_regional_south_anti_north_pro,Meghalaya,2,0,1,1
+current_543,S2d_regional_south_anti_north_pro,Mizoram,1,0,0,1
+current_543,S2d_regional_south_anti_north_pro,Nagaland,1,0,1,0
+current_543,S2d_regional_south_anti_north_pro,Odisha,21,20,1,0
+current_543,S2d_regional_south_anti_north_pro,Puducherry,1,0,1,0
+current_543,S2d_regional_south_anti_north_pro,Punjab,13,0,11,2
+current_543,S2d_regional_south_anti_north_pro,Rajasthan,25,19,6,0
+current_543,S2d_regional_south_anti_north_pro,Sikkim,1,1,0,0
+current_543,S2d_regional_south_anti_north_pro,Tamil Nadu,39,0,39,0
+current_543,S2d_regional_south_anti_north_pro,Telangana,17,6,10,1
+current_543,S2d_regional_south_anti_north_pro,Tripura,2,2,0,0
+current_543,S2d_regional_south_anti_north_pro,Uttar Pradesh,80,52,28,0
+current_543,S2d_regional_south_anti_north_pro,Uttarakhand,5,5,0,0
+current_543,S2d_regional_south_anti_north_pro,West Bengal,42,12,30,0
+current_543,S2e_regional_heartland_anti,Andaman & Nicobar Islands,1,1,0,0
+current_543,S2e_regional_heartland_anti,Andhra Pradesh,25,22,0,3
+current_543,S2e_regional_heartland_anti,Arunachal Pradesh,2,2,0,0
+current_543,S2e_regional_heartland_anti,Assam,14,10,4,0
+current_543,S2e_regional_heartland_anti,Bihar,40,23,16,1
+current_543,S2e_regional_heartland_anti,Chandigarh,1,0,1,0
+current_543,S2e_regional_heartland_anti,Chhattisgarh,11,6,5,0
+current_543,S2e_regional_heartland_anti,Dadra & Nagar Haveli and Daman & Diu,2,1,0,1
+current_543,S2e_regional_heartland_anti,Delhi,7,7,0,0
+current_543,S2e_regional_heartland_anti,Goa,2,1,1,0
+current_543,S2e_regional_heartland_anti,Gujarat,26,25,1,0
+current_543,S2e_regional_heartland_anti,Haryana,10,2,8,0
+current_543,S2e_regional_heartland_anti,Himachal Pradesh,4,4,0,0
+current_543,S2e_regional_heartland_anti,Jammu & Kashmir,5,2,2,1
+current_543,S2e_regional_heartland_anti,Jharkhand,14,7,7,0
+current_543,S2e_regional_heartland_anti,Karnataka,28,18,10,0
+current_543,S2e_regional_heartland_anti,Kerala,20,0,20,0
+current_543,S2e_regional_heartland_anti,Ladakh,1,0,0,1
+current_543,S2e_regional_heartland_anti,Lakshadweep,1,0,1,0
+current_543,S2e_regional_heartland_anti,Madhya Pradesh,29,26,3,0
+current_543,S2e_regional_heartland_anti,Maharashtra,48,19,29,0
+current_543,S2e_regional_heartland_anti,Manipur,2,0,2,0
+current_543,S2e_regional_heartland_anti,Meghalaya,2,0,1,1
+current_543,S2e_regional_heartland_anti,Mizoram,1,0,0,1
+current_543,S2e_regional_heartland_anti,Nagaland,1,0,1,0
+current_543,S2e_regional_heartland_anti,Odisha,21,20,1,0
+current_543,S2e_regional_heartland_anti,Puducherry,1,0,1,0
+current_543,S2e_regional_heartland_anti,Punjab,13,0,11,2
+current_543,S2e_regional_heartland_anti,Rajasthan,25,7,18,0
+current_543,S2e_regional_heartland_anti,Sikkim,1,1,0,0
+current_543,S2e_regional_heartland_anti,Tamil Nadu,39,0,39,0
+current_543,S2e_regional_heartland_anti,Telangana,17,11,6,0
+current_543,S2e_regional_heartland_anti,Tripura,2,2,0,0
+current_543,S2e_regional_heartland_anti,Uttar Pradesh,80,16,63,1
+current_543,S2e_regional_heartland_anti,Uttarakhand,5,5,0,0
+current_543,S2e_regional_heartland_anti,West Bengal,42,12,30,0
+G_uniform50_ceil,S1_no_change,Andaman & Nicobar Islands,2,2,0,0
+G_uniform50_ceil,S1_no_change,Andhra Pradesh,38,36,0,2
+G_uniform50_ceil,S1_no_change,Arunachal Pradesh,3,3,0,0
+G_uniform50_ceil,S1_no_change,Assam,21,15,6,0
+G_uniform50_ceil,S1_no_change,Bihar,60,48,12,0
+G_uniform50_ceil,S1_no_change,Chandigarh,2,0,2,0
+G_uniform50_ceil,S1_no_change,Chhattisgarh,17,17,0,0
+G_uniform50_ceil,S1_no_change,Dadra & Nagar Haveli and Daman & Diu,3,2,0,1
+G_uniform50_ceil,S1_no_change,Delhi,11,11,0,0
+G_uniform50_ceil,S1_no_change,Goa,3,2,1,0
+G_uniform50_ceil,S1_no_change,Gujarat,39,38,1,0
+G_uniform50_ceil,S1_no_change,Haryana,15,6,9,0
+G_uniform50_ceil,S1_no_change,Himachal Pradesh,6,6,0,0
+G_uniform50_ceil,S1_no_change,Jammu & Kashmir,8,3,4,1
+G_uniform50_ceil,S1_no_change,Jharkhand,21,15,6,0
+G_uniform50_ceil,S1_no_change,Karnataka,42,31,11,0
+G_uniform50_ceil,S1_no_change,Kerala,30,1,29,0
+G_uniform50_ceil,S1_no_change,Ladakh,2,0,0,2
+G_uniform50_ceil,S1_no_change,Lakshadweep,2,0,2,0
+G_uniform50_ceil,S1_no_change,Madhya Pradesh,44,44,0,0
+G_uniform50_ceil,S1_no_change,Maharashtra,72,28,43,1
+G_uniform50_ceil,S1_no_change,Manipur,3,0,3,0
+G_uniform50_ceil,S1_no_change,Meghalaya,3,0,1,2
+G_uniform50_ceil,S1_no_change,Mizoram,2,0,0,2
+G_uniform50_ceil,S1_no_change,Nagaland,2,0,2,0
+G_uniform50_ceil,S1_no_change,Odisha,32,30,2,0
+G_uniform50_ceil,S1_no_change,Puducherry,2,0,2,0
+G_uniform50_ceil,S1_no_change,Punjab,20,0,18,2
+G_uniform50_ceil,S1_no_change,Rajasthan,38,20,18,0
+G_uniform50_ceil,S1_no_change,Sikkim,2,2,0,0
+G_uniform50_ceil,S1_no_change,Tamil Nadu,59,0,59,0
+G_uniform50_ceil,S1_no_change,Telangana,26,13,12,1
+G_uniform50_ceil,S1_no_change,Tripura,3,3,0,0
+G_uniform50_ceil,S1_no_change,Uttar Pradesh,120,57,63,0
+G_uniform50_ceil,S1_no_change,Uttarakhand,8,8,0,0
+G_uniform50_ceil,S1_no_change,West Bengal,63,16,47,0
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Andaman & Nicobar Islands,2,2,0,0
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Andhra Pradesh,38,30,0,8
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Arunachal Pradesh,3,3,0,0
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Assam,21,13,7,1
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Bihar,60,40,19,1
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Chandigarh,2,0,2,0
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Chhattisgarh,17,9,8,0
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Dadra & Nagar Haveli and Daman & Diu,3,1,0,2
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Delhi,11,11,0,0
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Goa,3,2,1,0
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Gujarat,39,35,4,0
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Haryana,15,4,11,0
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Himachal Pradesh,6,6,0,0
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Jammu & Kashmir,8,3,4,1
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Jharkhand,21,12,9,0
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Karnataka,42,19,23,0
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Kerala,30,0,30,0
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Ladakh,2,0,0,2
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Lakshadweep,2,0,2,0
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Madhya Pradesh,44,40,4,0
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Maharashtra,72,18,53,1
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Manipur,3,0,3,0
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Meghalaya,3,0,1,2
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Mizoram,2,0,0,2
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Nagaland,2,0,2,0
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Odisha,32,20,2,10
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Puducherry,2,0,2,0
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Punjab,20,0,18,2
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Rajasthan,38,15,23,0
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Sikkim,2,2,0,0
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Tamil Nadu,59,0,59,0
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Telangana,26,11,14,1
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Tripura,3,3,0,0
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Uttar Pradesh,120,33,86,1
+G_uniform50_ceil,S2a_NDA_minus3_uniform,Uttarakhand,8,8,0,0
+G_uniform50_ceil,S2a_NDA_minus3_uniform,West Bengal,63,3,60,0
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Andaman & Nicobar Islands,2,0,2,0
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Andhra Pradesh,38,25,0,13
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Arunachal Pradesh,3,2,1,0
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Assam,21,12,8,1
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Bihar,60,31,28,1
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Chandigarh,2,0,2,0
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Chhattisgarh,17,7,10,0
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Dadra & Nagar Haveli and Daman & Diu,3,1,0,2
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Delhi,11,5,6,0
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Goa,3,2,1,0
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Gujarat,39,34,5,0
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Haryana,15,2,13,0
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Himachal Pradesh,6,4,2,0
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Jammu & Kashmir,8,3,4,1
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Jharkhand,21,11,10,0
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Karnataka,42,16,26,0
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Kerala,30,0,30,0
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Ladakh,2,0,0,2
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Lakshadweep,2,0,2,0
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Madhya Pradesh,44,36,8,0
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Maharashtra,72,11,60,1
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Manipur,3,0,3,0
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Meghalaya,3,0,1,2
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Mizoram,2,0,0,2
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Nagaland,2,0,2,0
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Odisha,32,10,2,20
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Puducherry,2,0,2,0
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Punjab,20,0,18,2
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Rajasthan,38,13,25,0
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Sikkim,2,2,0,0
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Tamil Nadu,59,0,59,0
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Telangana,26,6,19,1
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Tripura,3,3,0,0
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Uttar Pradesh,120,19,100,1
+G_uniform50_ceil,S2b_NDA_minus5_uniform,Uttarakhand,8,8,0,0
+G_uniform50_ceil,S2b_NDA_minus5_uniform,West Bengal,63,2,61,0
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Andaman & Nicobar Islands,2,2,0,0
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Andhra Pradesh,38,38,0,0
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Arunachal Pradesh,3,3,0,0
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Assam,21,16,5,0
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Bihar,60,56,4,0
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Chandigarh,2,2,0,0
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Chhattisgarh,17,17,0,0
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Dadra & Nagar Haveli and Daman & Diu,3,2,0,1
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Delhi,11,11,0,0
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Goa,3,3,0,0
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Gujarat,39,39,0,0
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Haryana,15,11,4,0
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Himachal Pradesh,6,6,0,0
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Jammu & Kashmir,8,4,3,1
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Jharkhand,21,16,5,0
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Karnataka,42,37,5,0
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Kerala,30,5,25,0
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Ladakh,2,0,0,2
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Lakshadweep,2,0,2,0
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Madhya Pradesh,44,44,0,0
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Maharashtra,72,51,21,0
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Manipur,3,0,3,0
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Meghalaya,3,0,1,2
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Mizoram,2,0,0,2
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Nagaland,2,0,2,0
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Odisha,32,30,2,0
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Puducherry,2,0,2,0
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Punjab,20,3,13,4
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Rajasthan,38,33,5,0
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Sikkim,2,2,0,0
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Tamil Nadu,59,1,57,1
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Telangana,26,17,8,1
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Tripura,3,3,0,0
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Uttar Pradesh,120,81,39,0
+G_uniform50_ceil,S2c_NDA_plus3_uniform,Uttarakhand,8,8,0,0
+G_uniform50_ceil,S2c_NDA_plus3_uniform,West Bengal,63,29,34,0
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Andaman & Nicobar Islands,2,2,0,0
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Andhra Pradesh,38,29,0,9
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Arunachal Pradesh,3,3,0,0
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Assam,21,15,6,0
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Bihar,60,52,8,0
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Chandigarh,2,0,2,0
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Chhattisgarh,17,17,0,0
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Dadra & Nagar Haveli and Daman & Diu,3,2,0,1
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Delhi,11,11,0,0
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Goa,3,2,1,0
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Gujarat,39,38,1,0
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Haryana,15,11,4,0
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Himachal Pradesh,6,6,0,0
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Jammu & Kashmir,8,3,4,1
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Jharkhand,21,16,5,0
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Karnataka,42,18,24,0
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Kerala,30,0,30,0
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Ladakh,2,0,0,2
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Lakshadweep,2,0,2,0
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Madhya Pradesh,44,44,0,0
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Maharashtra,72,28,43,1
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Manipur,3,0,3,0
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Meghalaya,3,0,1,2
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Mizoram,2,0,0,2
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Nagaland,2,0,2,0
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Odisha,32,30,2,0
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Puducherry,2,0,2,0
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Punjab,20,0,18,2
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Rajasthan,38,27,11,0
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Sikkim,2,2,0,0
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Tamil Nadu,59,0,59,0
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Telangana,26,10,15,1
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Tripura,3,3,0,0
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Uttar Pradesh,120,78,42,0
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,Uttarakhand,8,8,0,0
+G_uniform50_ceil,S2d_regional_south_anti_north_pro,West Bengal,63,16,47,0
+G_uniform50_ceil,S2e_regional_heartland_anti,Andaman & Nicobar Islands,2,2,0,0
+G_uniform50_ceil,S2e_regional_heartland_anti,Andhra Pradesh,38,36,0,2
+G_uniform50_ceil,S2e_regional_heartland_anti,Arunachal Pradesh,3,3,0,0
+G_uniform50_ceil,S2e_regional_heartland_anti,Assam,21,15,6,0
+G_uniform50_ceil,S2e_regional_heartland_anti,Bihar,60,34,25,1
+G_uniform50_ceil,S2e_regional_heartland_anti,Chandigarh,2,0,2,0
+G_uniform50_ceil,S2e_regional_heartland_anti,Chhattisgarh,17,9,8,0
+G_uniform50_ceil,S2e_regional_heartland_anti,Dadra & Nagar Haveli and Daman & Diu,3,2,0,1
+G_uniform50_ceil,S2e_regional_heartland_anti,Delhi,11,11,0,0
+G_uniform50_ceil,S2e_regional_heartland_anti,Goa,3,2,1,0
+G_uniform50_ceil,S2e_regional_heartland_anti,Gujarat,39,38,1,0
+G_uniform50_ceil,S2e_regional_heartland_anti,Haryana,15,3,12,0
+G_uniform50_ceil,S2e_regional_heartland_anti,Himachal Pradesh,6,6,0,0
+G_uniform50_ceil,S2e_regional_heartland_anti,Jammu & Kashmir,8,3,4,1
+G_uniform50_ceil,S2e_regional_heartland_anti,Jharkhand,21,12,9,0
+G_uniform50_ceil,S2e_regional_heartland_anti,Karnataka,42,31,11,0
+G_uniform50_ceil,S2e_regional_heartland_anti,Kerala,30,1,29,0
+G_uniform50_ceil,S2e_regional_heartland_anti,Ladakh,2,0,0,2
+G_uniform50_ceil,S2e_regional_heartland_anti,Lakshadweep,2,0,2,0
+G_uniform50_ceil,S2e_regional_heartland_anti,Madhya Pradesh,44,39,5,0
+G_uniform50_ceil,S2e_regional_heartland_anti,Maharashtra,72,28,43,1
+G_uniform50_ceil,S2e_regional_heartland_anti,Manipur,3,0,3,0
+G_uniform50_ceil,S2e_regional_heartland_anti,Meghalaya,3,0,1,2
+G_uniform50_ceil,S2e_regional_heartland_anti,Mizoram,2,0,0,2
+G_uniform50_ceil,S2e_regional_heartland_anti,Nagaland,2,0,2,0
+G_uniform50_ceil,S2e_regional_heartland_anti,Odisha,32,30,2,0
+G_uniform50_ceil,S2e_regional_heartland_anti,Puducherry,2,0,2,0
+G_uniform50_ceil,S2e_regional_heartland_anti,Punjab,20,0,18,2
+G_uniform50_ceil,S2e_regional_heartland_anti,Rajasthan,38,14,24,0
+G_uniform50_ceil,S2e_regional_heartland_anti,Sikkim,2,2,0,0
+G_uniform50_ceil,S2e_regional_heartland_anti,Tamil Nadu,59,0,59,0
+G_uniform50_ceil,S2e_regional_heartland_anti,Telangana,26,13,12,1
+G_uniform50_ceil,S2e_regional_heartland_anti,Tripura,3,3,0,0
+G_uniform50_ceil,S2e_regional_heartland_anti,Uttar Pradesh,120,26,93,1
+G_uniform50_ceil,S2e_regional_heartland_anti,Uttarakhand,8,8,0,0
+G_uniform50_ceil,S2e_regional_heartland_anti,West Bengal,63,16,47,0
+G_uniform50_floor,S1_no_change,Andaman & Nicobar Islands,1,1,0,0
+G_uniform50_floor,S1_no_change,Andhra Pradesh,37,34,0,3
+G_uniform50_floor,S1_no_change,Arunachal Pradesh,3,3,0,0
+G_uniform50_floor,S1_no_change,Assam,21,15,6,0
+G_uniform50_floor,S1_no_change,Bihar,60,48,12,0
+G_uniform50_floor,S1_no_change,Chandigarh,1,0,1,0
+G_uniform50_floor,S1_no_change,Chhattisgarh,16,16,0,0
+G_uniform50_floor,S1_no_change,Dadra & Nagar Haveli and Daman & Diu,3,2,0,1
+G_uniform50_floor,S1_no_change,Delhi,10,10,0,0
+G_uniform50_floor,S1_no_change,Goa,3,2,1,0
+G_uniform50_floor,S1_no_change,Gujarat,39,38,1,0
+G_uniform50_floor,S1_no_change,Haryana,15,6,9,0
+G_uniform50_floor,S1_no_change,Himachal Pradesh,6,6,0,0
+G_uniform50_floor,S1_no_change,Jammu & Kashmir,7,3,3,1
+G_uniform50_floor,S1_no_change,Jharkhand,21,15,6,0
+G_uniform50_floor,S1_no_change,Karnataka,42,31,11,0
+G_uniform50_floor,S1_no_change,Kerala,30,1,29,0
+G_uniform50_floor,S1_no_change,Ladakh,1,0,0,1
+G_uniform50_floor,S1_no_change,Lakshadweep,1,0,1,0
+G_uniform50_floor,S1_no_change,Madhya Pradesh,43,43,0,0
+G_uniform50_floor,S1_no_change,Maharashtra,72,28,43,1
+G_uniform50_floor,S1_no_change,Manipur,3,0,3,0
+G_uniform50_floor,S1_no_change,Meghalaya,3,0,1,2
+G_uniform50_floor,S1_no_change,Mizoram,1,0,0,1
+G_uniform50_floor,S1_no_change,Nagaland,1,0,1,0
+G_uniform50_floor,S1_no_change,Odisha,31,29,2,0
+G_uniform50_floor,S1_no_change,Puducherry,1,0,1,0
+G_uniform50_floor,S1_no_change,Punjab,19,0,17,2
+G_uniform50_floor,S1_no_change,Rajasthan,37,21,16,0
+G_uniform50_floor,S1_no_change,Sikkim,1,1,0,0
+G_uniform50_floor,S1_no_change,Tamil Nadu,58,0,58,0
+G_uniform50_floor,S1_no_change,Telangana,25,13,11,1
+G_uniform50_floor,S1_no_change,Tripura,3,3,0,0
+G_uniform50_floor,S1_no_change,Uttar Pradesh,120,57,63,0
+G_uniform50_floor,S1_no_change,Uttarakhand,7,7,0,0
+G_uniform50_floor,S1_no_change,West Bengal,63,16,47,0
+G_uniform50_floor,S2a_NDA_minus3_uniform,Andaman & Nicobar Islands,1,1,0,0
+G_uniform50_floor,S2a_NDA_minus3_uniform,Andhra Pradesh,37,31,0,6
+G_uniform50_floor,S2a_NDA_minus3_uniform,Arunachal Pradesh,3,3,0,0
+G_uniform50_floor,S2a_NDA_minus3_uniform,Assam,21,13,7,1
+G_uniform50_floor,S2a_NDA_minus3_uniform,Bihar,60,40,19,1
+G_uniform50_floor,S2a_NDA_minus3_uniform,Chandigarh,1,0,1,0
+G_uniform50_floor,S2a_NDA_minus3_uniform,Chhattisgarh,16,10,6,0
+G_uniform50_floor,S2a_NDA_minus3_uniform,Dadra & Nagar Haveli and Daman & Diu,3,1,0,2
+G_uniform50_floor,S2a_NDA_minus3_uniform,Delhi,10,10,0,0
+G_uniform50_floor,S2a_NDA_minus3_uniform,Goa,3,2,1,0
+G_uniform50_floor,S2a_NDA_minus3_uniform,Gujarat,39,35,4,0
+G_uniform50_floor,S2a_NDA_minus3_uniform,Haryana,15,4,11,0
+G_uniform50_floor,S2a_NDA_minus3_uniform,Himachal Pradesh,6,6,0,0
+G_uniform50_floor,S2a_NDA_minus3_uniform,Jammu & Kashmir,7,3,3,1
+G_uniform50_floor,S2a_NDA_minus3_uniform,Jharkhand,21,12,9,0
+G_uniform50_floor,S2a_NDA_minus3_uniform,Karnataka,42,19,23,0
+G_uniform50_floor,S2a_NDA_minus3_uniform,Kerala,30,0,30,0
+G_uniform50_floor,S2a_NDA_minus3_uniform,Ladakh,1,0,0,1
+G_uniform50_floor,S2a_NDA_minus3_uniform,Lakshadweep,1,0,1,0
+G_uniform50_floor,S2a_NDA_minus3_uniform,Madhya Pradesh,43,39,4,0
+G_uniform50_floor,S2a_NDA_minus3_uniform,Maharashtra,72,18,53,1
+G_uniform50_floor,S2a_NDA_minus3_uniform,Manipur,3,0,3,0
+G_uniform50_floor,S2a_NDA_minus3_uniform,Meghalaya,3,0,1,2
+G_uniform50_floor,S2a_NDA_minus3_uniform,Mizoram,1,0,0,1
+G_uniform50_floor,S2a_NDA_minus3_uniform,Nagaland,1,0,1,0
+G_uniform50_floor,S2a_NDA_minus3_uniform,Odisha,31,20,2,9
+G_uniform50_floor,S2a_NDA_minus3_uniform,Puducherry,1,0,1,0
+G_uniform50_floor,S2a_NDA_minus3_uniform,Punjab,19,0,17,2
+G_uniform50_floor,S2a_NDA_minus3_uniform,Rajasthan,37,14,23,0
+G_uniform50_floor,S2a_NDA_minus3_uniform,Sikkim,1,1,0,0
+G_uniform50_floor,S2a_NDA_minus3_uniform,Tamil Nadu,58,0,58,0
+G_uniform50_floor,S2a_NDA_minus3_uniform,Telangana,25,8,15,2
+G_uniform50_floor,S2a_NDA_minus3_uniform,Tripura,3,3,0,0
+G_uniform50_floor,S2a_NDA_minus3_uniform,Uttar Pradesh,120,33,86,1
+G_uniform50_floor,S2a_NDA_minus3_uniform,Uttarakhand,7,7,0,0
+G_uniform50_floor,S2a_NDA_minus3_uniform,West Bengal,63,3,60,0
+G_uniform50_floor,S2b_NDA_minus5_uniform,Andaman & Nicobar Islands,1,0,1,0
+G_uniform50_floor,S2b_NDA_minus5_uniform,Andhra Pradesh,37,25,0,12
+G_uniform50_floor,S2b_NDA_minus5_uniform,Arunachal Pradesh,3,2,1,0
+G_uniform50_floor,S2b_NDA_minus5_uniform,Assam,21,12,8,1
+G_uniform50_floor,S2b_NDA_minus5_uniform,Bihar,60,31,28,1
+G_uniform50_floor,S2b_NDA_minus5_uniform,Chandigarh,1,0,1,0
+G_uniform50_floor,S2b_NDA_minus5_uniform,Chhattisgarh,16,6,10,0
+G_uniform50_floor,S2b_NDA_minus5_uniform,Dadra & Nagar Haveli and Daman & Diu,3,1,0,2
+G_uniform50_floor,S2b_NDA_minus5_uniform,Delhi,10,6,4,0
+G_uniform50_floor,S2b_NDA_minus5_uniform,Goa,3,2,1,0
+G_uniform50_floor,S2b_NDA_minus5_uniform,Gujarat,39,34,5,0
+G_uniform50_floor,S2b_NDA_minus5_uniform,Haryana,15,2,13,0
+G_uniform50_floor,S2b_NDA_minus5_uniform,Himachal Pradesh,6,4,2,0
+G_uniform50_floor,S2b_NDA_minus5_uniform,Jammu & Kashmir,7,3,3,1
+G_uniform50_floor,S2b_NDA_minus5_uniform,Jharkhand,21,11,10,0
+G_uniform50_floor,S2b_NDA_minus5_uniform,Karnataka,42,16,26,0
+G_uniform50_floor,S2b_NDA_minus5_uniform,Kerala,30,0,30,0
+G_uniform50_floor,S2b_NDA_minus5_uniform,Ladakh,1,0,0,1
+G_uniform50_floor,S2b_NDA_minus5_uniform,Lakshadweep,1,0,1,0
+G_uniform50_floor,S2b_NDA_minus5_uniform,Madhya Pradesh,43,35,8,0
+G_uniform50_floor,S2b_NDA_minus5_uniform,Maharashtra,72,11,60,1
+G_uniform50_floor,S2b_NDA_minus5_uniform,Manipur,3,0,3,0
+G_uniform50_floor,S2b_NDA_minus5_uniform,Meghalaya,3,0,1,2
+G_uniform50_floor,S2b_NDA_minus5_uniform,Mizoram,1,0,0,1
+G_uniform50_floor,S2b_NDA_minus5_uniform,Nagaland,1,0,1,0
+G_uniform50_floor,S2b_NDA_minus5_uniform,Odisha,31,11,2,18
+G_uniform50_floor,S2b_NDA_minus5_uniform,Puducherry,1,0,1,0
+G_uniform50_floor,S2b_NDA_minus5_uniform,Punjab,19,0,17,2
+G_uniform50_floor,S2b_NDA_minus5_uniform,Rajasthan,37,13,24,0
+G_uniform50_floor,S2b_NDA_minus5_uniform,Sikkim,1,1,0,0
+G_uniform50_floor,S2b_NDA_minus5_uniform,Tamil Nadu,58,0,58,0
+G_uniform50_floor,S2b_NDA_minus5_uniform,Telangana,25,5,18,2
+G_uniform50_floor,S2b_NDA_minus5_uniform,Tripura,3,3,0,0
+G_uniform50_floor,S2b_NDA_minus5_uniform,Uttar Pradesh,120,19,100,1
+G_uniform50_floor,S2b_NDA_minus5_uniform,Uttarakhand,7,7,0,0
+G_uniform50_floor,S2b_NDA_minus5_uniform,West Bengal,63,2,61,0
+G_uniform50_floor,S2c_NDA_plus3_uniform,Andaman & Nicobar Islands,1,1,0,0
+G_uniform50_floor,S2c_NDA_plus3_uniform,Andhra Pradesh,37,37,0,0
+G_uniform50_floor,S2c_NDA_plus3_uniform,Arunachal Pradesh,3,3,0,0
+G_uniform50_floor,S2c_NDA_plus3_uniform,Assam,21,16,5,0
+G_uniform50_floor,S2c_NDA_plus3_uniform,Bihar,60,56,4,0
+G_uniform50_floor,S2c_NDA_plus3_uniform,Chandigarh,1,1,0,0
+G_uniform50_floor,S2c_NDA_plus3_uniform,Chhattisgarh,16,16,0,0
+G_uniform50_floor,S2c_NDA_plus3_uniform,Dadra & Nagar Haveli and Daman & Diu,3,2,0,1
+G_uniform50_floor,S2c_NDA_plus3_uniform,Delhi,10,10,0,0
+G_uniform50_floor,S2c_NDA_plus3_uniform,Goa,3,3,0,0
+G_uniform50_floor,S2c_NDA_plus3_uniform,Gujarat,39,39,0,0
+G_uniform50_floor,S2c_NDA_plus3_uniform,Haryana,15,11,4,0
+G_uniform50_floor,S2c_NDA_plus3_uniform,Himachal Pradesh,6,6,0,0
+G_uniform50_floor,S2c_NDA_plus3_uniform,Jammu & Kashmir,7,3,3,1
+G_uniform50_floor,S2c_NDA_plus3_uniform,Jharkhand,21,16,5,0
+G_uniform50_floor,S2c_NDA_plus3_uniform,Karnataka,42,37,5,0
+G_uniform50_floor,S2c_NDA_plus3_uniform,Kerala,30,5,25,0
+G_uniform50_floor,S2c_NDA_plus3_uniform,Ladakh,1,0,0,1
+G_uniform50_floor,S2c_NDA_plus3_uniform,Lakshadweep,1,0,1,0
+G_uniform50_floor,S2c_NDA_plus3_uniform,Madhya Pradesh,43,43,0,0
+G_uniform50_floor,S2c_NDA_plus3_uniform,Maharashtra,72,51,21,0
+G_uniform50_floor,S2c_NDA_plus3_uniform,Manipur,3,0,3,0
+G_uniform50_floor,S2c_NDA_plus3_uniform,Meghalaya,3,0,1,2
+G_uniform50_floor,S2c_NDA_plus3_uniform,Mizoram,1,0,0,1
+G_uniform50_floor,S2c_NDA_plus3_uniform,Nagaland,1,0,1,0
+G_uniform50_floor,S2c_NDA_plus3_uniform,Odisha,31,30,1,0
+G_uniform50_floor,S2c_NDA_plus3_uniform,Puducherry,1,0,1,0
+G_uniform50_floor,S2c_NDA_plus3_uniform,Punjab,19,2,15,2
+G_uniform50_floor,S2c_NDA_plus3_uniform,Rajasthan,37,30,7,0
+G_uniform50_floor,S2c_NDA_plus3_uniform,Sikkim,1,1,0,0
+G_uniform50_floor,S2c_NDA_plus3_uniform,Tamil Nadu,58,1,57,0
+G_uniform50_floor,S2c_NDA_plus3_uniform,Telangana,25,16,8,1
+G_uniform50_floor,S2c_NDA_plus3_uniform,Tripura,3,3,0,0
+G_uniform50_floor,S2c_NDA_plus3_uniform,Uttar Pradesh,120,81,39,0
+G_uniform50_floor,S2c_NDA_plus3_uniform,Uttarakhand,7,7,0,0
+G_uniform50_floor,S2c_NDA_plus3_uniform,West Bengal,63,29,34,0
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Andaman & Nicobar Islands,1,1,0,0
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Andhra Pradesh,37,30,0,7
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Arunachal Pradesh,3,3,0,0
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Assam,21,15,6,0
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Bihar,60,52,8,0
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Chandigarh,1,0,1,0
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Chhattisgarh,16,16,0,0
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Dadra & Nagar Haveli and Daman & Diu,3,2,0,1
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Delhi,10,10,0,0
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Goa,3,2,1,0
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Gujarat,39,38,1,0
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Haryana,15,11,4,0
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Himachal Pradesh,6,6,0,0
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Jammu & Kashmir,7,3,3,1
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Jharkhand,21,16,5,0
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Karnataka,42,18,24,0
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Kerala,30,0,30,0
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Ladakh,1,0,0,1
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Lakshadweep,1,0,1,0
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Madhya Pradesh,43,43,0,0
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Maharashtra,72,28,43,1
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Manipur,3,0,3,0
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Meghalaya,3,0,1,2
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Mizoram,1,0,0,1
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Nagaland,1,0,1,0
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Odisha,31,29,2,0
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Puducherry,1,0,1,0
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Punjab,19,0,17,2
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Rajasthan,37,26,11,0
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Sikkim,1,1,0,0
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Tamil Nadu,58,0,58,0
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Telangana,25,5,18,2
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Tripura,3,3,0,0
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Uttar Pradesh,120,78,42,0
+G_uniform50_floor,S2d_regional_south_anti_north_pro,Uttarakhand,7,7,0,0
+G_uniform50_floor,S2d_regional_south_anti_north_pro,West Bengal,63,16,47,0
+G_uniform50_floor,S2e_regional_heartland_anti,Andaman & Nicobar Islands,1,1,0,0
+G_uniform50_floor,S2e_regional_heartland_anti,Andhra Pradesh,37,34,0,3
+G_uniform50_floor,S2e_regional_heartland_anti,Arunachal Pradesh,3,3,0,0
+G_uniform50_floor,S2e_regional_heartland_anti,Assam,21,15,6,0
+G_uniform50_floor,S2e_regional_heartland_anti,Bihar,60,34,25,1
+G_uniform50_floor,S2e_regional_heartland_anti,Chandigarh,1,0,1,0
+G_uniform50_floor,S2e_regional_heartland_anti,Chhattisgarh,16,8,8,0
+G_uniform50_floor,S2e_regional_heartland_anti,Dadra & Nagar Haveli and Daman & Diu,3,2,0,1
+G_uniform50_floor,S2e_regional_heartland_anti,Delhi,10,10,0,0
+G_uniform50_floor,S2e_regional_heartland_anti,Goa,3,2,1,0
+G_uniform50_floor,S2e_regional_heartland_anti,Gujarat,39,38,1,0
+G_uniform50_floor,S2e_regional_heartland_anti,Haryana,15,3,12,0
+G_uniform50_floor,S2e_regional_heartland_anti,Himachal Pradesh,6,6,0,0
+G_uniform50_floor,S2e_regional_heartland_anti,Jammu & Kashmir,7,3,3,1
+G_uniform50_floor,S2e_regional_heartland_anti,Jharkhand,21,12,9,0
+G_uniform50_floor,S2e_regional_heartland_anti,Karnataka,42,31,11,0
+G_uniform50_floor,S2e_regional_heartland_anti,Kerala,30,1,29,0
+G_uniform50_floor,S2e_regional_heartland_anti,Ladakh,1,0,0,1
+G_uniform50_floor,S2e_regional_heartland_anti,Lakshadweep,1,0,1,0
+G_uniform50_floor,S2e_regional_heartland_anti,Madhya Pradesh,43,38,5,0
+G_uniform50_floor,S2e_regional_heartland_anti,Maharashtra,72,28,43,1
+G_uniform50_floor,S2e_regional_heartland_anti,Manipur,3,0,3,0
+G_uniform50_floor,S2e_regional_heartland_anti,Meghalaya,3,0,1,2
+G_uniform50_floor,S2e_regional_heartland_anti,Mizoram,1,0,0,1
+G_uniform50_floor,S2e_regional_heartland_anti,Nagaland,1,0,1,0
+G_uniform50_floor,S2e_regional_heartland_anti,Odisha,31,29,2,0
+G_uniform50_floor,S2e_regional_heartland_anti,Puducherry,1,0,1,0
+G_uniform50_floor,S2e_regional_heartland_anti,Punjab,19,0,17,2
+G_uniform50_floor,S2e_regional_heartland_anti,Rajasthan,37,14,23,0
+G_uniform50_floor,S2e_regional_heartland_anti,Sikkim,1,1,0,0
+G_uniform50_floor,S2e_regional_heartland_anti,Tamil Nadu,58,0,58,0
+G_uniform50_floor,S2e_regional_heartland_anti,Telangana,25,13,11,1
+G_uniform50_floor,S2e_regional_heartland_anti,Tripura,3,3,0,0
+G_uniform50_floor,S2e_regional_heartland_anti,Uttar Pradesh,120,26,93,1
+G_uniform50_floor,S2e_regional_heartland_anti,Uttarakhand,7,7,0,0
+G_uniform50_floor,S2e_regional_heartland_anti,West Bengal,63,16,47,0
+P_prorata_850,S1_no_change,Andaman & Nicobar Islands,1,1,0,0
+P_prorata_850,S1_no_change,Andhra Pradesh,39,37,0,2
+P_prorata_850,S1_no_change,Arunachal Pradesh,3,3,0,0
+P_prorata_850,S1_no_change,Assam,22,16,6,0
+P_prorata_850,S1_no_change,Bihar,63,51,12,0
+P_prorata_850,S1_no_change,Chandigarh,2,0,2,0
+P_prorata_850,S1_no_change,Chhattisgarh,17,17,0,0
+P_prorata_850,S1_no_change,Dadra & Nagar Haveli and Daman & Diu,3,2,0,1
+P_prorata_850,S1_no_change,Delhi,11,11,0,0
+P_prorata_850,S1_no_change,Goa,3,2,1,0
+P_prorata_850,S1_no_change,Gujarat,41,40,1,0
+P_prorata_850,S1_no_change,Haryana,16,7,9,0
+P_prorata_850,S1_no_change,Himachal Pradesh,6,6,0,0
+P_prorata_850,S1_no_change,Jammu & Kashmir,8,3,4,1
+P_prorata_850,S1_no_change,Jharkhand,22,17,5,0
+P_prorata_850,S1_no_change,Karnataka,44,32,12,0
+P_prorata_850,S1_no_change,Kerala,31,1,30,0
+P_prorata_850,S1_no_change,Ladakh,1,0,0,1
+P_prorata_850,S1_no_change,Lakshadweep,2,0,2,0
+P_prorata_850,S1_no_change,Madhya Pradesh,45,45,0,0
+P_prorata_850,S1_no_change,Maharashtra,75,28,46,1
+P_prorata_850,S1_no_change,Manipur,3,0,3,0
+P_prorata_850,S1_no_change,Meghalaya,3,0,1,2
+P_prorata_850,S1_no_change,Mizoram,2,0,0,2
+P_prorata_850,S1_no_change,Nagaland,2,0,2,0
+P_prorata_850,S1_no_change,Odisha,33,31,2,0
+P_prorata_850,S1_no_change,Puducherry,1,0,1,0
+P_prorata_850,S1_no_change,Punjab,20,0,18,2
+P_prorata_850,S1_no_change,Rajasthan,39,22,17,0
+P_prorata_850,S1_no_change,Sikkim,2,2,0,0
+P_prorata_850,S1_no_change,Tamil Nadu,61,0,61,0
+P_prorata_850,S1_no_change,Telangana,27,13,12,2
+P_prorata_850,S1_no_change,Tripura,3,3,0,0
+P_prorata_850,S1_no_change,Uttar Pradesh,125,57,68,0
+P_prorata_850,S1_no_change,Uttarakhand,8,8,0,0
+P_prorata_850,S1_no_change,West Bengal,66,18,48,0
+P_prorata_850,S2a_NDA_minus3_uniform,Andaman & Nicobar Islands,1,1,0,0
+P_prorata_850,S2a_NDA_minus3_uniform,Andhra Pradesh,39,32,0,7
+P_prorata_850,S2a_NDA_minus3_uniform,Arunachal Pradesh,3,3,0,0
+P_prorata_850,S2a_NDA_minus3_uniform,Assam,22,14,7,1
+P_prorata_850,S2a_NDA_minus3_uniform,Bihar,63,39,24,0
+P_prorata_850,S2a_NDA_minus3_uniform,Chandigarh,2,0,2,0
+P_prorata_850,S2a_NDA_minus3_uniform,Chhattisgarh,17,9,8,0
+P_prorata_850,S2a_NDA_minus3_uniform,Dadra & Nagar Haveli and Daman & Diu,3,1,0,2
+P_prorata_850,S2a_NDA_minus3_uniform,Delhi,11,11,0,0
+P_prorata_850,S2a_NDA_minus3_uniform,Goa,3,2,1,0
+P_prorata_850,S2a_NDA_minus3_uniform,Gujarat,41,37,4,0
+P_prorata_850,S2a_NDA_minus3_uniform,Haryana,16,4,12,0
+P_prorata_850,S2a_NDA_minus3_uniform,Himachal Pradesh,6,6,0,0
+P_prorata_850,S2a_NDA_minus3_uniform,Jammu & Kashmir,8,3,4,1
+P_prorata_850,S2a_NDA_minus3_uniform,Jharkhand,22,12,10,0
+P_prorata_850,S2a_NDA_minus3_uniform,Karnataka,44,26,18,0
+P_prorata_850,S2a_NDA_minus3_uniform,Kerala,31,0,31,0
+P_prorata_850,S2a_NDA_minus3_uniform,Ladakh,1,0,0,1
+P_prorata_850,S2a_NDA_minus3_uniform,Lakshadweep,2,0,2,0
+P_prorata_850,S2a_NDA_minus3_uniform,Madhya Pradesh,45,41,4,0
+P_prorata_850,S2a_NDA_minus3_uniform,Maharashtra,75,16,58,1
+P_prorata_850,S2a_NDA_minus3_uniform,Manipur,3,0,3,0
+P_prorata_850,S2a_NDA_minus3_uniform,Meghalaya,3,0,1,2
+P_prorata_850,S2a_NDA_minus3_uniform,Mizoram,2,0,0,2
+P_prorata_850,S2a_NDA_minus3_uniform,Nagaland,2,0,2,0
+P_prorata_850,S2a_NDA_minus3_uniform,Odisha,33,21,2,10
+P_prorata_850,S2a_NDA_minus3_uniform,Puducherry,1,0,1,0
+P_prorata_850,S2a_NDA_minus3_uniform,Punjab,20,0,18,2
+P_prorata_850,S2a_NDA_minus3_uniform,Rajasthan,39,17,22,0
+P_prorata_850,S2a_NDA_minus3_uniform,Sikkim,2,2,0,0
+P_prorata_850,S2a_NDA_minus3_uniform,Tamil Nadu,61,0,61,0
+P_prorata_850,S2a_NDA_minus3_uniform,Telangana,27,11,14,2
+P_prorata_850,S2a_NDA_minus3_uniform,Tripura,3,3,0,0
+P_prorata_850,S2a_NDA_minus3_uniform,Uttar Pradesh,125,38,87,0
+P_prorata_850,S2a_NDA_minus3_uniform,Uttarakhand,8,8,0,0
+P_prorata_850,S2a_NDA_minus3_uniform,West Bengal,66,5,61,0
+P_prorata_850,S2b_NDA_minus5_uniform,Andaman & Nicobar Islands,1,0,1,0
+P_prorata_850,S2b_NDA_minus5_uniform,Andhra Pradesh,39,28,0,11
+P_prorata_850,S2b_NDA_minus5_uniform,Arunachal Pradesh,3,2,1,0
+P_prorata_850,S2b_NDA_minus5_uniform,Assam,22,12,9,1
+P_prorata_850,S2b_NDA_minus5_uniform,Bihar,63,32,30,1
+P_prorata_850,S2b_NDA_minus5_uniform,Chandigarh,2,0,2,0
+P_prorata_850,S2b_NDA_minus5_uniform,Chhattisgarh,17,7,10,0
+P_prorata_850,S2b_NDA_minus5_uniform,Dadra & Nagar Haveli and Daman & Diu,3,1,0,2
+P_prorata_850,S2b_NDA_minus5_uniform,Delhi,11,5,6,0
+P_prorata_850,S2b_NDA_minus5_uniform,Goa,3,2,1,0
+P_prorata_850,S2b_NDA_minus5_uniform,Gujarat,41,36,5,0
+P_prorata_850,S2b_NDA_minus5_uniform,Haryana,16,3,13,0
+P_prorata_850,S2b_NDA_minus5_uniform,Himachal Pradesh,6,4,2,0
+P_prorata_850,S2b_NDA_minus5_uniform,Jammu & Kashmir,8,3,4,1
+P_prorata_850,S2b_NDA_minus5_uniform,Jharkhand,22,12,10,0
+P_prorata_850,S2b_NDA_minus5_uniform,Karnataka,44,16,28,0
+P_prorata_850,S2b_NDA_minus5_uniform,Kerala,31,0,31,0
+P_prorata_850,S2b_NDA_minus5_uniform,Ladakh,1,0,0,1
+P_prorata_850,S2b_NDA_minus5_uniform,Lakshadweep,2,0,2,0
+P_prorata_850,S2b_NDA_minus5_uniform,Madhya Pradesh,45,38,7,0
+P_prorata_850,S2b_NDA_minus5_uniform,Maharashtra,75,11,63,1
+P_prorata_850,S2b_NDA_minus5_uniform,Manipur,3,0,3,0
+P_prorata_850,S2b_NDA_minus5_uniform,Meghalaya,3,0,1,2
+P_prorata_850,S2b_NDA_minus5_uniform,Mizoram,2,0,0,2
+P_prorata_850,S2b_NDA_minus5_uniform,Nagaland,2,0,2,0
+P_prorata_850,S2b_NDA_minus5_uniform,Odisha,33,12,2,19
+P_prorata_850,S2b_NDA_minus5_uniform,Puducherry,1,0,1,0
+P_prorata_850,S2b_NDA_minus5_uniform,Punjab,20,0,18,2
+P_prorata_850,S2b_NDA_minus5_uniform,Rajasthan,39,13,26,0
+P_prorata_850,S2b_NDA_minus5_uniform,Sikkim,2,2,0,0
+P_prorata_850,S2b_NDA_minus5_uniform,Tamil Nadu,61,0,61,0
+P_prorata_850,S2b_NDA_minus5_uniform,Telangana,27,6,19,2
+P_prorata_850,S2b_NDA_minus5_uniform,Tripura,3,3,0,0
+P_prorata_850,S2b_NDA_minus5_uniform,Uttar Pradesh,125,20,104,1
+P_prorata_850,S2b_NDA_minus5_uniform,Uttarakhand,8,8,0,0
+P_prorata_850,S2b_NDA_minus5_uniform,West Bengal,66,2,64,0
+P_prorata_850,S2c_NDA_plus3_uniform,Andaman & Nicobar Islands,1,1,0,0
+P_prorata_850,S2c_NDA_plus3_uniform,Andhra Pradesh,39,39,0,0
+P_prorata_850,S2c_NDA_plus3_uniform,Arunachal Pradesh,3,3,0,0
+P_prorata_850,S2c_NDA_plus3_uniform,Assam,22,17,5,0
+P_prorata_850,S2c_NDA_plus3_uniform,Bihar,63,57,6,0
+P_prorata_850,S2c_NDA_plus3_uniform,Chandigarh,2,2,0,0
+P_prorata_850,S2c_NDA_plus3_uniform,Chhattisgarh,17,17,0,0
+P_prorata_850,S2c_NDA_plus3_uniform,Dadra & Nagar Haveli and Daman & Diu,3,2,0,1
+P_prorata_850,S2c_NDA_plus3_uniform,Delhi,11,11,0,0
+P_prorata_850,S2c_NDA_plus3_uniform,Goa,3,3,0,0
+P_prorata_850,S2c_NDA_plus3_uniform,Gujarat,41,41,0,0
+P_prorata_850,S2c_NDA_plus3_uniform,Haryana,16,11,5,0
+P_prorata_850,S2c_NDA_plus3_uniform,Himachal Pradesh,6,6,0,0
+P_prorata_850,S2c_NDA_plus3_uniform,Jammu & Kashmir,8,4,3,1
+P_prorata_850,S2c_NDA_plus3_uniform,Jharkhand,22,17,5,0
+P_prorata_850,S2c_NDA_plus3_uniform,Karnataka,44,40,4,0
+P_prorata_850,S2c_NDA_plus3_uniform,Kerala,31,4,27,0
+P_prorata_850,S2c_NDA_plus3_uniform,Ladakh,1,0,0,1
+P_prorata_850,S2c_NDA_plus3_uniform,Lakshadweep,2,0,2,0
+P_prorata_850,S2c_NDA_plus3_uniform,Madhya Pradesh,45,45,0,0
+P_prorata_850,S2c_NDA_plus3_uniform,Maharashtra,75,50,24,1
+P_prorata_850,S2c_NDA_plus3_uniform,Manipur,3,0,3,0
+P_prorata_850,S2c_NDA_plus3_uniform,Meghalaya,3,0,1,2
+P_prorata_850,S2c_NDA_plus3_uniform,Mizoram,2,0,0,2
+P_prorata_850,S2c_NDA_plus3_uniform,Nagaland,2,0,2,0
+P_prorata_850,S2c_NDA_plus3_uniform,Odisha,33,31,2,0
+P_prorata_850,S2c_NDA_plus3_uniform,Puducherry,1,0,1,0
+P_prorata_850,S2c_NDA_plus3_uniform,Punjab,20,3,13,4
+P_prorata_850,S2c_NDA_plus3_uniform,Rajasthan,39,33,6,0
+P_prorata_850,S2c_NDA_plus3_uniform,Sikkim,2,2,0,0
+P_prorata_850,S2c_NDA_plus3_uniform,Tamil Nadu,61,0,61,0
+P_prorata_850,S2c_NDA_plus3_uniform,Telangana,27,17,9,1
+P_prorata_850,S2c_NDA_plus3_uniform,Tripura,3,3,0,0
+P_prorata_850,S2c_NDA_plus3_uniform,Uttar Pradesh,125,84,41,0
+P_prorata_850,S2c_NDA_plus3_uniform,Uttarakhand,8,8,0,0
+P_prorata_850,S2c_NDA_plus3_uniform,West Bengal,66,31,35,0
+P_prorata_850,S2d_regional_south_anti_north_pro,Andaman & Nicobar Islands,1,1,0,0
+P_prorata_850,S2d_regional_south_anti_north_pro,Andhra Pradesh,39,30,0,9
+P_prorata_850,S2d_regional_south_anti_north_pro,Arunachal Pradesh,3,3,0,0
+P_prorata_850,S2d_regional_south_anti_north_pro,Assam,22,16,6,0
+P_prorata_850,S2d_regional_south_anti_north_pro,Bihar,63,54,9,0
+P_prorata_850,S2d_regional_south_anti_north_pro,Chandigarh,2,0,2,0
+P_prorata_850,S2d_regional_south_anti_north_pro,Chhattisgarh,17,17,0,0
+P_prorata_850,S2d_regional_south_anti_north_pro,Dadra & Nagar Haveli and Daman & Diu,3,2,0,1
+P_prorata_850,S2d_regional_south_anti_north_pro,Delhi,11,11,0,0
+P_prorata_850,S2d_regional_south_anti_north_pro,Goa,3,2,1,0
+P_prorata_850,S2d_regional_south_anti_north_pro,Gujarat,41,40,1,0
+P_prorata_850,S2d_regional_south_anti_north_pro,Haryana,16,11,5,0
+P_prorata_850,S2d_regional_south_anti_north_pro,Himachal Pradesh,6,6,0,0
+P_prorata_850,S2d_regional_south_anti_north_pro,Jammu & Kashmir,8,3,4,1
+P_prorata_850,S2d_regional_south_anti_north_pro,Jharkhand,22,17,5,0
+P_prorata_850,S2d_regional_south_anti_north_pro,Karnataka,44,19,25,0
+P_prorata_850,S2d_regional_south_anti_north_pro,Kerala,31,0,31,0
+P_prorata_850,S2d_regional_south_anti_north_pro,Ladakh,1,0,0,1
+P_prorata_850,S2d_regional_south_anti_north_pro,Lakshadweep,2,0,2,0
+P_prorata_850,S2d_regional_south_anti_north_pro,Madhya Pradesh,45,45,0,0
+P_prorata_850,S2d_regional_south_anti_north_pro,Maharashtra,75,28,46,1
+P_prorata_850,S2d_regional_south_anti_north_pro,Manipur,3,0,3,0
+P_prorata_850,S2d_regional_south_anti_north_pro,Meghalaya,3,0,1,2
+P_prorata_850,S2d_regional_south_anti_north_pro,Mizoram,2,0,0,2
+P_prorata_850,S2d_regional_south_anti_north_pro,Nagaland,2,0,2,0
+P_prorata_850,S2d_regional_south_anti_north_pro,Odisha,33,31,2,0
+P_prorata_850,S2d_regional_south_anti_north_pro,Puducherry,1,0,1,0
+P_prorata_850,S2d_regional_south_anti_north_pro,Punjab,20,0,18,2
+P_prorata_850,S2d_regional_south_anti_north_pro,Rajasthan,39,29,10,0
+P_prorata_850,S2d_regional_south_anti_north_pro,Sikkim,2,2,0,0
+P_prorata_850,S2d_regional_south_anti_north_pro,Tamil Nadu,61,0,61,0
+P_prorata_850,S2d_regional_south_anti_north_pro,Telangana,27,8,17,2
+P_prorata_850,S2d_regional_south_anti_north_pro,Tripura,3,3,0,0
+P_prorata_850,S2d_regional_south_anti_north_pro,Uttar Pradesh,125,76,49,0
+P_prorata_850,S2d_regional_south_anti_north_pro,Uttarakhand,8,8,0,0
+P_prorata_850,S2d_regional_south_anti_north_pro,West Bengal,66,18,48,0
+P_prorata_850,S2e_regional_heartland_anti,Andaman & Nicobar Islands,1,1,0,0
+P_prorata_850,S2e_regional_heartland_anti,Andhra Pradesh,39,37,0,2
+P_prorata_850,S2e_regional_heartland_anti,Arunachal Pradesh,3,3,0,0
+P_prorata_850,S2e_regional_heartland_anti,Assam,22,16,6,0
+P_prorata_850,S2e_regional_heartland_anti,Bihar,63,36,26,1
+P_prorata_850,S2e_regional_heartland_anti,Chandigarh,2,0,2,0
+P_prorata_850,S2e_regional_heartland_anti,Chhattisgarh,17,9,8,0
+P_prorata_850,S2e_regional_heartland_anti,Dadra & Nagar Haveli and Daman & Diu,3,2,0,1
+P_prorata_850,S2e_regional_heartland_anti,Delhi,11,11,0,0
+P_prorata_850,S2e_regional_heartland_anti,Goa,3,2,1,0
+P_prorata_850,S2e_regional_heartland_anti,Gujarat,41,40,1,0
+P_prorata_850,S2e_regional_heartland_anti,Haryana,16,4,12,0
+P_prorata_850,S2e_regional_heartland_anti,Himachal Pradesh,6,6,0,0
+P_prorata_850,S2e_regional_heartland_anti,Jammu & Kashmir,8,3,4,1
+P_prorata_850,S2e_regional_heartland_anti,Jharkhand,22,12,10,0
+P_prorata_850,S2e_regional_heartland_anti,Karnataka,44,32,12,0
+P_prorata_850,S2e_regional_heartland_anti,Kerala,31,1,30,0
+P_prorata_850,S2e_regional_heartland_anti,Ladakh,1,0,0,1
+P_prorata_850,S2e_regional_heartland_anti,Lakshadweep,2,0,2,0
+P_prorata_850,S2e_regional_heartland_anti,Madhya Pradesh,45,40,5,0
+P_prorata_850,S2e_regional_heartland_anti,Maharashtra,75,28,46,1
+P_prorata_850,S2e_regional_heartland_anti,Manipur,3,0,3,0
+P_prorata_850,S2e_regional_heartland_anti,Meghalaya,3,0,1,2
+P_prorata_850,S2e_regional_heartland_anti,Mizoram,2,0,0,2
+P_prorata_850,S2e_regional_heartland_anti,Nagaland,2,0,2,0
+P_prorata_850,S2e_regional_heartland_anti,Odisha,33,31,2,0
+P_prorata_850,S2e_regional_heartland_anti,Puducherry,1,0,1,0
+P_prorata_850,S2e_regional_heartland_anti,Punjab,20,0,18,2
+P_prorata_850,S2e_regional_heartland_anti,Rajasthan,39,14,25,0
+P_prorata_850,S2e_regional_heartland_anti,Sikkim,2,2,0,0
+P_prorata_850,S2e_regional_heartland_anti,Tamil Nadu,61,0,61,0
+P_prorata_850,S2e_regional_heartland_anti,Telangana,27,13,12,2
+P_prorata_850,S2e_regional_heartland_anti,Tripura,3,3,0,0
+P_prorata_850,S2e_regional_heartland_anti,Uttar Pradesh,125,31,94,0
+P_prorata_850,S2e_regional_heartland_anti,Uttarakhand,8,8,0,0
+P_prorata_850,S2e_regional_heartland_anti,West Bengal,66,18,48,0
+A_pop2011_850,S1_no_change,Andaman & Nicobar Islands,1,1,0,0
+A_pop2011_850,S1_no_change,Andhra Pradesh,35,33,0,2
+A_pop2011_850,S1_no_change,Arunachal Pradesh,1,1,0,0
+A_pop2011_850,S1_no_change,Assam,22,16,6,0
+A_pop2011_850,S1_no_change,Bihar,73,56,16,1
+A_pop2011_850,S1_no_change,Chandigarh,1,0,1,0
+A_pop2011_850,S1_no_change,Chhattisgarh,18,18,0,0
+A_pop2011_850,S1_no_change,Dadra & Nagar Haveli and Daman & Diu,1,1,0,0
+A_pop2011_850,S1_no_change,Delhi,12,12,0,0
+A_pop2011_850,S1_no_change,Goa,1,1,0,0
+A_pop2011_850,S1_no_change,Gujarat,42,41,1,0
+A_pop2011_850,S1_no_change,Haryana,18,7,11,0
+A_pop2011_850,S1_no_change,Himachal Pradesh,5,5,0,0
+A_pop2011_850,S1_no_change,Jammu & Kashmir,9,4,3,2
+A_pop2011_850,S1_no_change,Jharkhand,23,16,7,0
+A_pop2011_850,S1_no_change,Karnataka,43,31,12,0
+A_pop2011_850,S1_no_change,Kerala,23,0,23,0
+A_pop2011_850,S1_no_change,Ladakh,1,0,0,1
+A_pop2011_850,S1_no_change,Lakshadweep,1,0,1,0
+A_pop2011_850,S1_no_change,Madhya Pradesh,51,51,0,0
+A_pop2011_850,S1_no_change,Maharashtra,78,28,49,1
+A_pop2011_850,S1_no_change,Manipur,2,0,2,0
+A_pop2011_850,S1_no_change,Meghalaya,2,0,1,1
+A_pop2011_850,S1_no_change,Mizoram,1,0,0,1
+A_pop2011_850,S1_no_change,Nagaland,1,0,1,0
+A_pop2011_850,S1_no_change,Odisha,29,27,2,0
+A_pop2011_850,S1_no_change,Puducherry,1,0,1,0
+A_pop2011_850,S1_no_change,Punjab,19,0,17,2
+A_pop2011_850,S1_no_change,Rajasthan,48,25,23,0
+A_pop2011_850,S1_no_change,Sikkim,1,1,0,0
+A_pop2011_850,S1_no_change,Tamil Nadu,50,0,50,0
+A_pop2011_850,S1_no_change,Telangana,24,13,10,1
+A_pop2011_850,S1_no_change,Tripura,3,3,0,0
+A_pop2011_850,S1_no_change,Uttar Pradesh,139,66,73,0
+A_pop2011_850,S1_no_change,Uttarakhand,7,7,0,0
+A_pop2011_850,S1_no_change,West Bengal,64,17,47,0
+A_pop2011_850,S2a_NDA_minus3_uniform,Andaman & Nicobar Islands,1,1,0,0
+A_pop2011_850,S2a_NDA_minus3_uniform,Andhra Pradesh,35,29,0,6
+A_pop2011_850,S2a_NDA_minus3_uniform,Arunachal Pradesh,1,1,0,0
+A_pop2011_850,S2a_NDA_minus3_uniform,Assam,22,14,7,1
+A_pop2011_850,S2a_NDA_minus3_uniform,Bihar,73,49,23,1
+A_pop2011_850,S2a_NDA_minus3_uniform,Chandigarh,1,0,1,0
+A_pop2011_850,S2a_NDA_minus3_uniform,Chhattisgarh,18,12,6,0
+A_pop2011_850,S2a_NDA_minus3_uniform,Dadra & Nagar Haveli and Daman & Diu,1,1,0,0
+A_pop2011_850,S2a_NDA_minus3_uniform,Delhi,12,12,0,0
+A_pop2011_850,S2a_NDA_minus3_uniform,Goa,1,1,0,0
+A_pop2011_850,S2a_NDA_minus3_uniform,Gujarat,42,36,6,0
+A_pop2011_850,S2a_NDA_minus3_uniform,Haryana,18,5,13,0
+A_pop2011_850,S2a_NDA_minus3_uniform,Himachal Pradesh,5,5,0,0
+A_pop2011_850,S2a_NDA_minus3_uniform,Jammu & Kashmir,9,4,3,2
+A_pop2011_850,S2a_NDA_minus3_uniform,Jharkhand,23,15,8,0
+A_pop2011_850,S2a_NDA_minus3_uniform,Karnataka,43,23,20,0
+A_pop2011_850,S2a_NDA_minus3_uniform,Kerala,23,0,23,0
+A_pop2011_850,S2a_NDA_minus3_uniform,Ladakh,1,0,0,1
+A_pop2011_850,S2a_NDA_minus3_uniform,Lakshadweep,1,0,1,0
+A_pop2011_850,S2a_NDA_minus3_uniform,Madhya Pradesh,51,47,4,0
+A_pop2011_850,S2a_NDA_minus3_uniform,Maharashtra,78,17,60,1
+A_pop2011_850,S2a_NDA_minus3_uniform,Manipur,2,0,2,0
+A_pop2011_850,S2a_NDA_minus3_uniform,Meghalaya,2,0,1,1
+A_pop2011_850,S2a_NDA_minus3_uniform,Mizoram,1,0,0,1
+A_pop2011_850,S2a_NDA_minus3_uniform,Nagaland,1,0,1,0
+A_pop2011_850,S2a_NDA_minus3_uniform,Odisha,29,18,2,9
+A_pop2011_850,S2a_NDA_minus3_uniform,Puducherry,1,0,1,0
+A_pop2011_850,S2a_NDA_minus3_uniform,Punjab,19,0,17,2
+A_pop2011_850,S2a_NDA_minus3_uniform,Rajasthan,48,20,28,0
+A_pop2011_850,S2a_NDA_minus3_uniform,Sikkim,1,1,0,0
+A_pop2011_850,S2a_NDA_minus3_uniform,Tamil Nadu,50,0,50,0
+A_pop2011_850,S2a_NDA_minus3_uniform,Telangana,24,9,14,1
+A_pop2011_850,S2a_NDA_minus3_uniform,Tripura,3,3,0,0
+A_pop2011_850,S2a_NDA_minus3_uniform,Uttar Pradesh,139,36,102,1
+A_pop2011_850,S2a_NDA_minus3_uniform,Uttarakhand,7,7,0,0
+A_pop2011_850,S2a_NDA_minus3_uniform,West Bengal,64,5,59,0
+A_pop2011_850,S2b_NDA_minus5_uniform,Andaman & Nicobar Islands,1,0,1,0
+A_pop2011_850,S2b_NDA_minus5_uniform,Andhra Pradesh,35,23,0,12
+A_pop2011_850,S2b_NDA_minus5_uniform,Arunachal Pradesh,1,1,0,0
+A_pop2011_850,S2b_NDA_minus5_uniform,Assam,22,12,9,1
+A_pop2011_850,S2b_NDA_minus5_uniform,Bihar,73,34,37,2
+A_pop2011_850,S2b_NDA_minus5_uniform,Chandigarh,1,0,1,0
+A_pop2011_850,S2b_NDA_minus5_uniform,Chhattisgarh,18,7,11,0
+A_pop2011_850,S2b_NDA_minus5_uniform,Dadra & Nagar Haveli and Daman & Diu,1,1,0,0
+A_pop2011_850,S2b_NDA_minus5_uniform,Delhi,12,6,6,0
+A_pop2011_850,S2b_NDA_minus5_uniform,Goa,1,1,0,0
+A_pop2011_850,S2b_NDA_minus5_uniform,Gujarat,42,36,6,0
+A_pop2011_850,S2b_NDA_minus5_uniform,Haryana,18,3,15,0
+A_pop2011_850,S2b_NDA_minus5_uniform,Himachal Pradesh,5,4,1,0
+A_pop2011_850,S2b_NDA_minus5_uniform,Jammu & Kashmir,9,4,3,2
+A_pop2011_850,S2b_NDA_minus5_uniform,Jharkhand,23,12,11,0
+A_pop2011_850,S2b_NDA_minus5_uniform,Karnataka,43,17,26,0
+A_pop2011_850,S2b_NDA_minus5_uniform,Kerala,23,0,23,0
+A_pop2011_850,S2b_NDA_minus5_uniform,Ladakh,1,0,0,1
+A_pop2011_850,S2b_NDA_minus5_uniform,Lakshadweep,1,0,1,0
+A_pop2011_850,S2b_NDA_minus5_uniform,Madhya Pradesh,51,43,8,0
+A_pop2011_850,S2b_NDA_minus5_uniform,Maharashtra,78,12,65,1
+A_pop2011_850,S2b_NDA_minus5_uniform,Manipur,2,0,2,0
+A_pop2011_850,S2b_NDA_minus5_uniform,Meghalaya,2,0,1,1
+A_pop2011_850,S2b_NDA_minus5_uniform,Mizoram,1,0,0,1
+A_pop2011_850,S2b_NDA_minus5_uniform,Nagaland,1,0,1,0
+A_pop2011_850,S2b_NDA_minus5_uniform,Odisha,29,9,2,18
+A_pop2011_850,S2b_NDA_minus5_uniform,Puducherry,1,0,1,0
+A_pop2011_850,S2b_NDA_minus5_uniform,Punjab,19,0,17,2
+A_pop2011_850,S2b_NDA_minus5_uniform,Rajasthan,48,16,32,0
+A_pop2011_850,S2b_NDA_minus5_uniform,Sikkim,1,1,0,0
+A_pop2011_850,S2b_NDA_minus5_uniform,Tamil Nadu,50,0,50,0
+A_pop2011_850,S2b_NDA_minus5_uniform,Telangana,24,6,17,1
+A_pop2011_850,S2b_NDA_minus5_uniform,Tripura,3,3,0,0
+A_pop2011_850,S2b_NDA_minus5_uniform,Uttar Pradesh,139,20,118,1
+A_pop2011_850,S2b_NDA_minus5_uniform,Uttarakhand,7,7,0,0
+A_pop2011_850,S2b_NDA_minus5_uniform,West Bengal,64,2,62,0
+A_pop2011_850,S2c_NDA_plus3_uniform,Andaman & Nicobar Islands,1,1,0,0
+A_pop2011_850,S2c_NDA_plus3_uniform,Andhra Pradesh,35,35,0,0
+A_pop2011_850,S2c_NDA_plus3_uniform,Arunachal Pradesh,1,1,0,0
+A_pop2011_850,S2c_NDA_plus3_uniform,Assam,22,17,5,0
+A_pop2011_850,S2c_NDA_plus3_uniform,Bihar,73,68,5,0
+A_pop2011_850,S2c_NDA_plus3_uniform,Chandigarh,1,1,0,0
+A_pop2011_850,S2c_NDA_plus3_uniform,Chhattisgarh,18,18,0,0
+A_pop2011_850,S2c_NDA_plus3_uniform,Dadra & Nagar Haveli and Daman & Diu,1,1,0,0
+A_pop2011_850,S2c_NDA_plus3_uniform,Delhi,12,12,0,0
+A_pop2011_850,S2c_NDA_plus3_uniform,Goa,1,1,0,0
+A_pop2011_850,S2c_NDA_plus3_uniform,Gujarat,42,42,0,0
+A_pop2011_850,S2c_NDA_plus3_uniform,Haryana,18,13,5,0
+A_pop2011_850,S2c_NDA_plus3_uniform,Himachal Pradesh,5,5,0,0
+A_pop2011_850,S2c_NDA_plus3_uniform,Jammu & Kashmir,9,4,3,2
+A_pop2011_850,S2c_NDA_plus3_uniform,Jharkhand,23,18,5,0
+A_pop2011_850,S2c_NDA_plus3_uniform,Karnataka,43,39,4,0
+A_pop2011_850,S2c_NDA_plus3_uniform,Kerala,23,3,20,0
+A_pop2011_850,S2c_NDA_plus3_uniform,Ladakh,1,0,0,1
+A_pop2011_850,S2c_NDA_plus3_uniform,Lakshadweep,1,0,1,0
+A_pop2011_850,S2c_NDA_plus3_uniform,Madhya Pradesh,51,51,0,0
+A_pop2011_850,S2c_NDA_plus3_uniform,Maharashtra,78,51,26,1
+A_pop2011_850,S2c_NDA_plus3_uniform,Manipur,2,0,2,0
+A_pop2011_850,S2c_NDA_plus3_uniform,Meghalaya,2,0,1,1
+A_pop2011_850,S2c_NDA_plus3_uniform,Mizoram,1,0,0,1
+A_pop2011_850,S2c_NDA_plus3_uniform,Nagaland,1,0,1,0
+A_pop2011_850,S2c_NDA_plus3_uniform,Odisha,29,28,1,0
+A_pop2011_850,S2c_NDA_plus3_uniform,Puducherry,1,0,1,0
+A_pop2011_850,S2c_NDA_plus3_uniform,Punjab,19,2,15,2
+A_pop2011_850,S2c_NDA_plus3_uniform,Rajasthan,48,40,8,0
+A_pop2011_850,S2c_NDA_plus3_uniform,Sikkim,1,1,0,0
+A_pop2011_850,S2c_NDA_plus3_uniform,Tamil Nadu,50,0,50,0
+A_pop2011_850,S2c_NDA_plus3_uniform,Telangana,24,16,7,1
+A_pop2011_850,S2c_NDA_plus3_uniform,Tripura,3,3,0,0
+A_pop2011_850,S2c_NDA_plus3_uniform,Uttar Pradesh,139,93,46,0
+A_pop2011_850,S2c_NDA_plus3_uniform,Uttarakhand,7,7,0,0
+A_pop2011_850,S2c_NDA_plus3_uniform,West Bengal,64,29,35,0
+A_pop2011_850,S2d_regional_south_anti_north_pro,Andaman & Nicobar Islands,1,1,0,0
+A_pop2011_850,S2d_regional_south_anti_north_pro,Andhra Pradesh,35,28,0,7
+A_pop2011_850,S2d_regional_south_anti_north_pro,Arunachal Pradesh,1,1,0,0
+A_pop2011_850,S2d_regional_south_anti_north_pro,Assam,22,16,6,0
+A_pop2011_850,S2d_regional_south_anti_north_pro,Bihar,73,65,8,0
+A_pop2011_850,S2d_regional_south_anti_north_pro,Chandigarh,1,0,1,0
+A_pop2011_850,S2d_regional_south_anti_north_pro,Chhattisgarh,18,18,0,0
+A_pop2011_850,S2d_regional_south_anti_north_pro,Dadra & Nagar Haveli and Daman & Diu,1,1,0,0
+A_pop2011_850,S2d_regional_south_anti_north_pro,Delhi,12,12,0,0
+A_pop2011_850,S2d_regional_south_anti_north_pro,Goa,1,1,0,0
+A_pop2011_850,S2d_regional_south_anti_north_pro,Gujarat,42,41,1,0
+A_pop2011_850,S2d_regional_south_anti_north_pro,Haryana,18,13,5,0
+A_pop2011_850,S2d_regional_south_anti_north_pro,Himachal Pradesh,5,5,0,0
+A_pop2011_850,S2d_regional_south_anti_north_pro,Jammu & Kashmir,9,4,3,2
+A_pop2011_850,S2d_regional_south_anti_north_pro,Jharkhand,23,18,5,0
+A_pop2011_850,S2d_regional_south_anti_north_pro,Karnataka,43,18,25,0
+A_pop2011_850,S2d_regional_south_anti_north_pro,Kerala,23,0,23,0
+A_pop2011_850,S2d_regional_south_anti_north_pro,Ladakh,1,0,0,1
+A_pop2011_850,S2d_regional_south_anti_north_pro,Lakshadweep,1,0,1,0
+A_pop2011_850,S2d_regional_south_anti_north_pro,Madhya Pradesh,51,51,0,0
+A_pop2011_850,S2d_regional_south_anti_north_pro,Maharashtra,78,28,49,1
+A_pop2011_850,S2d_regional_south_anti_north_pro,Manipur,2,0,2,0
+A_pop2011_850,S2d_regional_south_anti_north_pro,Meghalaya,2,0,1,1
+A_pop2011_850,S2d_regional_south_anti_north_pro,Mizoram,1,0,0,1
+A_pop2011_850,S2d_regional_south_anti_north_pro,Nagaland,1,0,1,0
+A_pop2011_850,S2d_regional_south_anti_north_pro,Odisha,29,27,2,0
+A_pop2011_850,S2d_regional_south_anti_north_pro,Puducherry,1,0,1,0
+A_pop2011_850,S2d_regional_south_anti_north_pro,Punjab,19,0,17,2
+A_pop2011_850,S2d_regional_south_anti_north_pro,Rajasthan,48,36,12,0
+A_pop2011_850,S2d_regional_south_anti_north_pro,Sikkim,1,1,0,0
+A_pop2011_850,S2d_regional_south_anti_north_pro,Tamil Nadu,50,0,50,0
+A_pop2011_850,S2d_regional_south_anti_north_pro,Telangana,24,7,16,1
+A_pop2011_850,S2d_regional_south_anti_north_pro,Tripura,3,3,0,0
+A_pop2011_850,S2d_regional_south_anti_north_pro,Uttar Pradesh,139,86,53,0
+A_pop2011_850,S2d_regional_south_anti_north_pro,Uttarakhand,7,7,0,0
+A_pop2011_850,S2d_regional_south_anti_north_pro,West Bengal,64,17,47,0
+A_pop2011_850,S2e_regional_heartland_anti,Andaman & Nicobar Islands,1,1,0,0
+A_pop2011_850,S2e_regional_heartland_anti,Andhra Pradesh,35,33,0,2
+A_pop2011_850,S2e_regional_heartland_anti,Arunachal Pradesh,1,1,0,0
+A_pop2011_850,S2e_regional_heartland_anti,Assam,22,16,6,0
+A_pop2011_850,S2e_regional_heartland_anti,Bihar,73,46,26,1
+A_pop2011_850,S2e_regional_heartland_anti,Chandigarh,1,0,1,0
+A_pop2011_850,S2e_regional_heartland_anti,Chhattisgarh,18,9,9,0
+A_pop2011_850,S2e_regional_heartland_anti,Dadra & Nagar Haveli and Daman & Diu,1,1,0,0
+A_pop2011_850,S2e_regional_heartland_anti,Delhi,12,12,0,0
+A_pop2011_850,S2e_regional_heartland_anti,Goa,1,1,0,0
+A_pop2011_850,S2e_regional_heartland_anti,Gujarat,42,41,1,0
+A_pop2011_850,S2e_regional_heartland_anti,Haryana,18,3,15,0
+A_pop2011_850,S2e_regional_heartland_anti,Himachal Pradesh,5,5,0,0
+A_pop2011_850,S2e_regional_heartland_anti,Jammu & Kashmir,9,4,3,2
+A_pop2011_850,S2e_regional_heartland_anti,Jharkhand,23,13,10,0
+A_pop2011_850,S2e_regional_heartland_anti,Karnataka,43,31,12,0
+A_pop2011_850,S2e_regional_heartland_anti,Kerala,23,0,23,0
+A_pop2011_850,S2e_regional_heartland_anti,Ladakh,1,0,0,1
+A_pop2011_850,S2e_regional_heartland_anti,Lakshadweep,1,0,1,0
+A_pop2011_850,S2e_regional_heartland_anti,Madhya Pradesh,51,46,5,0
+A_pop2011_850,S2e_regional_heartland_anti,Maharashtra,78,28,49,1
+A_pop2011_850,S2e_regional_heartland_anti,Manipur,2,0,2,0
+A_pop2011_850,S2e_regional_heartland_anti,Meghalaya,2,0,1,1
+A_pop2011_850,S2e_regional_heartland_anti,Mizoram,1,0,0,1
+A_pop2011_850,S2e_regional_heartland_anti,Nagaland,1,0,1,0
+A_pop2011_850,S2e_regional_heartland_anti,Odisha,29,27,2,0
+A_pop2011_850,S2e_regional_heartland_anti,Puducherry,1,0,1,0
+A_pop2011_850,S2e_regional_heartland_anti,Punjab,19,0,17,2
+A_pop2011_850,S2e_regional_heartland_anti,Rajasthan,48,17,31,0
+A_pop2011_850,S2e_regional_heartland_anti,Sikkim,1,1,0,0
+A_pop2011_850,S2e_regional_heartland_anti,Tamil Nadu,50,0,50,0
+A_pop2011_850,S2e_regional_heartland_anti,Telangana,24,13,10,1
+A_pop2011_850,S2e_regional_heartland_anti,Tripura,3,3,0,0
+A_pop2011_850,S2e_regional_heartland_anti,Uttar Pradesh,139,31,107,1
+A_pop2011_850,S2e_regional_heartland_anti,Uttarakhand,7,7,0,0
+A_pop2011_850,S2e_regional_heartland_anti,West Bengal,64,17,47,0
+A_pop2011_543,S1_no_change,Andaman & Nicobar Islands,1,1,0,0
+A_pop2011_543,S1_no_change,Andhra Pradesh,22,21,0,1
+A_pop2011_543,S1_no_change,Arunachal Pradesh,1,1,0,0
+A_pop2011_543,S1_no_change,Assam,14,10,4,0
+A_pop2011_543,S1_no_change,Bihar,46,37,9,0
+A_pop2011_543,S1_no_change,Chandigarh,1,0,1,0
+A_pop2011_543,S1_no_change,Chhattisgarh,11,11,0,0
+A_pop2011_543,S1_no_change,Dadra & Nagar Haveli and Daman & Diu,1,1,0,0
+A_pop2011_543,S1_no_change,Delhi,7,7,0,0
+A_pop2011_543,S1_no_change,Goa,1,1,0,0
+A_pop2011_543,S1_no_change,Gujarat,27,26,1,0
+A_pop2011_543,S1_no_change,Haryana,11,5,6,0
+A_pop2011_543,S1_no_change,Himachal Pradesh,3,3,0,0
+A_pop2011_543,S1_no_change,Jammu & Kashmir,5,2,2,1
+A_pop2011_543,S1_no_change,Jharkhand,15,11,4,0
+A_pop2011_543,S1_no_change,Karnataka,27,21,6,0
+A_pop2011_543,S1_no_change,Kerala,15,0,15,0
+A_pop2011_543,S1_no_change,Ladakh,1,0,0,1
+A_pop2011_543,S1_no_change,Lakshadweep,1,0,1,0
+A_pop2011_543,S1_no_change,Madhya Pradesh,32,32,0,0
+A_pop2011_543,S1_no_change,Maharashtra,50,21,29,0
+A_pop2011_543,S1_no_change,Manipur,1,0,1,0
+A_pop2011_543,S1_no_change,Meghalaya,1,0,1,0
+A_pop2011_543,S1_no_change,Mizoram,1,0,0,1
+A_pop2011_543,S1_no_change,Nagaland,1,0,1,0
+A_pop2011_543,S1_no_change,Odisha,19,18,1,0
+A_pop2011_543,S1_no_change,Puducherry,1,0,1,0
+A_pop2011_543,S1_no_change,Punjab,12,0,10,2
+A_pop2011_543,S1_no_change,Rajasthan,30,17,13,0
+A_pop2011_543,S1_no_change,Sikkim,1,1,0,0
+A_pop2011_543,S1_no_change,Tamil Nadu,32,0,32,0
+A_pop2011_543,S1_no_change,Telangana,16,9,6,1
+A_pop2011_543,S1_no_change,Tripura,2,2,0,0
+A_pop2011_543,S1_no_change,Uttar Pradesh,89,42,47,0
+A_pop2011_543,S1_no_change,Uttarakhand,5,5,0,0
+A_pop2011_543,S1_no_change,West Bengal,40,9,31,0
+A_pop2011_543,S2a_NDA_minus3_uniform,Andaman & Nicobar Islands,1,1,0,0
+A_pop2011_543,S2a_NDA_minus3_uniform,Andhra Pradesh,22,19,0,3
+A_pop2011_543,S2a_NDA_minus3_uniform,Arunachal Pradesh,1,1,0,0
+A_pop2011_543,S2a_NDA_minus3_uniform,Assam,14,10,4,0
+A_pop2011_543,S2a_NDA_minus3_uniform,Bihar,46,33,13,0
+A_pop2011_543,S2a_NDA_minus3_uniform,Chandigarh,1,0,1,0
+A_pop2011_543,S2a_NDA_minus3_uniform,Chhattisgarh,11,7,4,0
+A_pop2011_543,S2a_NDA_minus3_uniform,Dadra & Nagar Haveli and Daman & Diu,1,1,0,0
+A_pop2011_543,S2a_NDA_minus3_uniform,Delhi,7,7,0,0
+A_pop2011_543,S2a_NDA_minus3_uniform,Goa,1,1,0,0
+A_pop2011_543,S2a_NDA_minus3_uniform,Gujarat,27,26,1,0
+A_pop2011_543,S2a_NDA_minus3_uniform,Haryana,11,2,9,0
+A_pop2011_543,S2a_NDA_minus3_uniform,Himachal Pradesh,3,3,0,0
+A_pop2011_543,S2a_NDA_minus3_uniform,Jammu & Kashmir,5,2,2,1
+A_pop2011_543,S2a_NDA_minus3_uniform,Jharkhand,15,9,6,0
+A_pop2011_543,S2a_NDA_minus3_uniform,Karnataka,27,14,13,0
+A_pop2011_543,S2a_NDA_minus3_uniform,Kerala,15,0,15,0
+A_pop2011_543,S2a_NDA_minus3_uniform,Ladakh,1,0,0,1
+A_pop2011_543,S2a_NDA_minus3_uniform,Lakshadweep,1,0,1,0
+A_pop2011_543,S2a_NDA_minus3_uniform,Madhya Pradesh,32,29,3,0
+A_pop2011_543,S2a_NDA_minus3_uniform,Maharashtra,50,12,38,0
+A_pop2011_543,S2a_NDA_minus3_uniform,Manipur,1,0,1,0
+A_pop2011_543,S2a_NDA_minus3_uniform,Meghalaya,1,0,1,0
+A_pop2011_543,S2a_NDA_minus3_uniform,Mizoram,1,0,0,1
+A_pop2011_543,S2a_NDA_minus3_uniform,Nagaland,1,0,1,0
+A_pop2011_543,S2a_NDA_minus3_uniform,Odisha,19,12,1,6
+A_pop2011_543,S2a_NDA_minus3_uniform,Puducherry,1,0,1,0
+A_pop2011_543,S2a_NDA_minus3_uniform,Punjab,12,0,10,2
+A_pop2011_543,S2a_NDA_minus3_uniform,Rajasthan,30,14,16,0
+A_pop2011_543,S2a_NDA_minus3_uniform,Sikkim,1,1,0,0
+A_pop2011_543,S2a_NDA_minus3_uniform,Tamil Nadu,32,0,32,0
+A_pop2011_543,S2a_NDA_minus3_uniform,Telangana,16,5,10,1
+A_pop2011_543,S2a_NDA_minus3_uniform,Tripura,2,2,0,0
+A_pop2011_543,S2a_NDA_minus3_uniform,Uttar Pradesh,89,23,66,0
+A_pop2011_543,S2a_NDA_minus3_uniform,Uttarakhand,5,5,0,0
+A_pop2011_543,S2a_NDA_minus3_uniform,West Bengal,40,2,38,0
+A_pop2011_543,S2b_NDA_minus5_uniform,Andaman & Nicobar Islands,1,0,1,0
+A_pop2011_543,S2b_NDA_minus5_uniform,Andhra Pradesh,22,16,0,6
+A_pop2011_543,S2b_NDA_minus5_uniform,Arunachal Pradesh,1,1,0,0
+A_pop2011_543,S2b_NDA_minus5_uniform,Assam,14,7,6,1
+A_pop2011_543,S2b_NDA_minus5_uniform,Bihar,46,24,22,0
+A_pop2011_543,S2b_NDA_minus5_uniform,Chandigarh,1,0,1,0
+A_pop2011_543,S2b_NDA_minus5_uniform,Chhattisgarh,11,6,5,0
+A_pop2011_543,S2b_NDA_minus5_uniform,Dadra & Nagar Haveli and Daman & Diu,1,1,0,0
+A_pop2011_543,S2b_NDA_minus5_uniform,Delhi,7,4,3,0
+A_pop2011_543,S2b_NDA_minus5_uniform,Goa,1,1,0,0
+A_pop2011_543,S2b_NDA_minus5_uniform,Gujarat,27,24,3,0
+A_pop2011_543,S2b_NDA_minus5_uniform,Haryana,11,2,9,0
+A_pop2011_543,S2b_NDA_minus5_uniform,Himachal Pradesh,3,3,0,0
+A_pop2011_543,S2b_NDA_minus5_uniform,Jammu & Kashmir,5,2,2,1
+A_pop2011_543,S2b_NDA_minus5_uniform,Jharkhand,15,7,8,0
+A_pop2011_543,S2b_NDA_minus5_uniform,Karnataka,27,12,15,0
+A_pop2011_543,S2b_NDA_minus5_uniform,Kerala,15,0,15,0
+A_pop2011_543,S2b_NDA_minus5_uniform,Ladakh,1,0,0,1
+A_pop2011_543,S2b_NDA_minus5_uniform,Lakshadweep,1,0,1,0
+A_pop2011_543,S2b_NDA_minus5_uniform,Madhya Pradesh,32,26,6,0
+A_pop2011_543,S2b_NDA_minus5_uniform,Maharashtra,50,7,42,1
+A_pop2011_543,S2b_NDA_minus5_uniform,Manipur,1,0,1,0
+A_pop2011_543,S2b_NDA_minus5_uniform,Meghalaya,1,0,1,0
+A_pop2011_543,S2b_NDA_minus5_uniform,Mizoram,1,0,0,1
+A_pop2011_543,S2b_NDA_minus5_uniform,Nagaland,1,0,1,0
+A_pop2011_543,S2b_NDA_minus5_uniform,Odisha,19,6,1,12
+A_pop2011_543,S2b_NDA_minus5_uniform,Puducherry,1,0,1,0
+A_pop2011_543,S2b_NDA_minus5_uniform,Punjab,12,0,10,2
+A_pop2011_543,S2b_NDA_minus5_uniform,Rajasthan,30,10,20,0
+A_pop2011_543,S2b_NDA_minus5_uniform,Sikkim,1,1,0,0
+A_pop2011_543,S2b_NDA_minus5_uniform,Tamil Nadu,32,0,32,0
+A_pop2011_543,S2b_NDA_minus5_uniform,Telangana,16,4,11,1
+A_pop2011_543,S2b_NDA_minus5_uniform,Tripura,2,2,0,0
+A_pop2011_543,S2b_NDA_minus5_uniform,Uttar Pradesh,89,13,75,1
+A_pop2011_543,S2b_NDA_minus5_uniform,Uttarakhand,5,5,0,0
+A_pop2011_543,S2b_NDA_minus5_uniform,West Bengal,40,2,38,0
+A_pop2011_543,S2c_NDA_plus3_uniform,Andaman & Nicobar Islands,1,1,0,0
+A_pop2011_543,S2c_NDA_plus3_uniform,Andhra Pradesh,22,22,0,0
+A_pop2011_543,S2c_NDA_plus3_uniform,Arunachal Pradesh,1,1,0,0
+A_pop2011_543,S2c_NDA_plus3_uniform,Assam,14,10,4,0
+A_pop2011_543,S2c_NDA_plus3_uniform,Bihar,46,43,3,0
+A_pop2011_543,S2c_NDA_plus3_uniform,Chandigarh,1,1,0,0
+A_pop2011_543,S2c_NDA_plus3_uniform,Chhattisgarh,11,11,0,0
+A_pop2011_543,S2c_NDA_plus3_uniform,Dadra & Nagar Haveli and Daman & Diu,1,1,0,0
+A_pop2011_543,S2c_NDA_plus3_uniform,Delhi,7,7,0,0
+A_pop2011_543,S2c_NDA_plus3_uniform,Goa,1,1,0,0
+A_pop2011_543,S2c_NDA_plus3_uniform,Gujarat,27,27,0,0
+A_pop2011_543,S2c_NDA_plus3_uniform,Haryana,11,8,3,0
+A_pop2011_543,S2c_NDA_plus3_uniform,Himachal Pradesh,3,3,0,0
+A_pop2011_543,S2c_NDA_plus3_uniform,Jammu & Kashmir,5,2,2,1
+A_pop2011_543,S2c_NDA_plus3_uniform,Jharkhand,15,12,3,0
+A_pop2011_543,S2c_NDA_plus3_uniform,Karnataka,27,25,2,0
+A_pop2011_543,S2c_NDA_plus3_uniform,Kerala,15,1,14,0
+A_pop2011_543,S2c_NDA_plus3_uniform,Ladakh,1,0,0,1
+A_pop2011_543,S2c_NDA_plus3_uniform,Lakshadweep,1,0,1,0
+A_pop2011_543,S2c_NDA_plus3_uniform,Madhya Pradesh,32,32,0,0
+A_pop2011_543,S2c_NDA_plus3_uniform,Maharashtra,50,34,16,0
+A_pop2011_543,S2c_NDA_plus3_uniform,Manipur,1,0,1,0
+A_pop2011_543,S2c_NDA_plus3_uniform,Meghalaya,1,0,1,0
+A_pop2011_543,S2c_NDA_plus3_uniform,Mizoram,1,0,0,1
+A_pop2011_543,S2c_NDA_plus3_uniform,Nagaland,1,0,1,0
+A_pop2011_543,S2c_NDA_plus3_uniform,Odisha,19,18,1,0
+A_pop2011_543,S2c_NDA_plus3_uniform,Puducherry,1,0,1,0
+A_pop2011_543,S2c_NDA_plus3_uniform,Punjab,12,3,8,1
+A_pop2011_543,S2c_NDA_plus3_uniform,Rajasthan,30,25,5,0
+A_pop2011_543,S2c_NDA_plus3_uniform,Sikkim,1,1,0,0
+A_pop2011_543,S2c_NDA_plus3_uniform,Tamil Nadu,32,0,32,0
+A_pop2011_543,S2c_NDA_plus3_uniform,Telangana,16,10,5,1
+A_pop2011_543,S2c_NDA_plus3_uniform,Tripura,2,2,0,0
+A_pop2011_543,S2c_NDA_plus3_uniform,Uttar Pradesh,89,63,26,0
+A_pop2011_543,S2c_NDA_plus3_uniform,Uttarakhand,5,5,0,0
+A_pop2011_543,S2c_NDA_plus3_uniform,West Bengal,40,18,22,0
+A_pop2011_543,S2d_regional_south_anti_north_pro,Andaman & Nicobar Islands,1,1,0,0
+A_pop2011_543,S2d_regional_south_anti_north_pro,Andhra Pradesh,22,19,0,3
+A_pop2011_543,S2d_regional_south_anti_north_pro,Arunachal Pradesh,1,1,0,0
+A_pop2011_543,S2d_regional_south_anti_north_pro,Assam,14,10,4,0
+A_pop2011_543,S2d_regional_south_anti_north_pro,Bihar,46,41,5,0
+A_pop2011_543,S2d_regional_south_anti_north_pro,Chandigarh,1,0,1,0
+A_pop2011_543,S2d_regional_south_anti_north_pro,Chhattisgarh,11,11,0,0
+A_pop2011_543,S2d_regional_south_anti_north_pro,Dadra & Nagar Haveli and Daman & Diu,1,1,0,0
+A_pop2011_543,S2d_regional_south_anti_north_pro,Delhi,7,7,0,0
+A_pop2011_543,S2d_regional_south_anti_north_pro,Goa,1,1,0,0
+A_pop2011_543,S2d_regional_south_anti_north_pro,Gujarat,27,26,1,0
+A_pop2011_543,S2d_regional_south_anti_north_pro,Haryana,11,8,3,0
+A_pop2011_543,S2d_regional_south_anti_north_pro,Himachal Pradesh,3,3,0,0
+A_pop2011_543,S2d_regional_south_anti_north_pro,Jammu & Kashmir,5,2,2,1
+A_pop2011_543,S2d_regional_south_anti_north_pro,Jharkhand,15,12,3,0
+A_pop2011_543,S2d_regional_south_anti_north_pro,Karnataka,27,13,14,0
+A_pop2011_543,S2d_regional_south_anti_north_pro,Kerala,15,0,15,0
+A_pop2011_543,S2d_regional_south_anti_north_pro,Ladakh,1,0,0,1
+A_pop2011_543,S2d_regional_south_anti_north_pro,Lakshadweep,1,0,1,0
+A_pop2011_543,S2d_regional_south_anti_north_pro,Madhya Pradesh,32,32,0,0
+A_pop2011_543,S2d_regional_south_anti_north_pro,Maharashtra,50,21,29,0
+A_pop2011_543,S2d_regional_south_anti_north_pro,Manipur,1,0,1,0
+A_pop2011_543,S2d_regional_south_anti_north_pro,Meghalaya,1,0,1,0
+A_pop2011_543,S2d_regional_south_anti_north_pro,Mizoram,1,0,0,1
+A_pop2011_543,S2d_regional_south_anti_north_pro,Nagaland,1,0,1,0
+A_pop2011_543,S2d_regional_south_anti_north_pro,Odisha,19,18,1,0
+A_pop2011_543,S2d_regional_south_anti_north_pro,Puducherry,1,0,1,0
+A_pop2011_543,S2d_regional_south_anti_north_pro,Punjab,12,0,10,2
+A_pop2011_543,S2d_regional_south_anti_north_pro,Rajasthan,30,23,7,0
+A_pop2011_543,S2d_regional_south_anti_north_pro,Sikkim,1,1,0,0
+A_pop2011_543,S2d_regional_south_anti_north_pro,Tamil Nadu,32,0,32,0
+A_pop2011_543,S2d_regional_south_anti_north_pro,Telangana,16,5,10,1
+A_pop2011_543,S2d_regional_south_anti_north_pro,Tripura,2,2,0,0
+A_pop2011_543,S2d_regional_south_anti_north_pro,Uttar Pradesh,89,59,30,0
+A_pop2011_543,S2d_regional_south_anti_north_pro,Uttarakhand,5,5,0,0
+A_pop2011_543,S2d_regional_south_anti_north_pro,West Bengal,40,9,31,0
+A_pop2011_543,S2e_regional_heartland_anti,Andaman & Nicobar Islands,1,1,0,0
+A_pop2011_543,S2e_regional_heartland_anti,Andhra Pradesh,22,21,0,1
+A_pop2011_543,S2e_regional_heartland_anti,Arunachal Pradesh,1,1,0,0
+A_pop2011_543,S2e_regional_heartland_anti,Assam,14,10,4,0
+A_pop2011_543,S2e_regional_heartland_anti,Bihar,46,30,16,0
+A_pop2011_543,S2e_regional_heartland_anti,Chandigarh,1,0,1,0
+A_pop2011_543,S2e_regional_heartland_anti,Chhattisgarh,11,6,5,0
+A_pop2011_543,S2e_regional_heartland_anti,Dadra & Nagar Haveli and Daman & Diu,1,1,0,0
+A_pop2011_543,S2e_regional_heartland_anti,Delhi,7,7,0,0
+A_pop2011_543,S2e_regional_heartland_anti,Goa,1,1,0,0
+A_pop2011_543,S2e_regional_heartland_anti,Gujarat,27,26,1,0
+A_pop2011_543,S2e_regional_heartland_anti,Haryana,11,2,9,0
+A_pop2011_543,S2e_regional_heartland_anti,Himachal Pradesh,3,3,0,0
+A_pop2011_543,S2e_regional_heartland_anti,Jammu & Kashmir,5,2,2,1
+A_pop2011_543,S2e_regional_heartland_anti,Jharkhand,15,9,6,0
+A_pop2011_543,S2e_regional_heartland_anti,Karnataka,27,21,6,0
+A_pop2011_543,S2e_regional_heartland_anti,Kerala,15,0,15,0
+A_pop2011_543,S2e_regional_heartland_anti,Ladakh,1,0,0,1
+A_pop2011_543,S2e_regional_heartland_anti,Lakshadweep,1,0,1,0
+A_pop2011_543,S2e_regional_heartland_anti,Madhya Pradesh,32,29,3,0
+A_pop2011_543,S2e_regional_heartland_anti,Maharashtra,50,21,29,0
+A_pop2011_543,S2e_regional_heartland_anti,Manipur,1,0,1,0
+A_pop2011_543,S2e_regional_heartland_anti,Meghalaya,1,0,1,0
+A_pop2011_543,S2e_regional_heartland_anti,Mizoram,1,0,0,1
+A_pop2011_543,S2e_regional_heartland_anti,Nagaland,1,0,1,0
+A_pop2011_543,S2e_regional_heartland_anti,Odisha,19,18,1,0
+A_pop2011_543,S2e_regional_heartland_anti,Puducherry,1,0,1,0
+A_pop2011_543,S2e_regional_heartland_anti,Punjab,12,0,10,2
+A_pop2011_543,S2e_regional_heartland_anti,Rajasthan,30,11,19,0
+A_pop2011_543,S2e_regional_heartland_anti,Sikkim,1,1,0,0
+A_pop2011_543,S2e_regional_heartland_anti,Tamil Nadu,32,0,32,0
+A_pop2011_543,S2e_regional_heartland_anti,Telangana,16,9,6,1
+A_pop2011_543,S2e_regional_heartland_anti,Tripura,2,2,0,0
+A_pop2011_543,S2e_regional_heartland_anti,Uttar Pradesh,89,17,71,1
+A_pop2011_543,S2e_regional_heartland_anti,Uttarakhand,5,5,0,0
+A_pop2011_543,S2e_regional_heartland_anti,West Bengal,40,9,31,0
+A_noloss_850,S1_no_change,Andaman & Nicobar Islands,1,1,0,0
+A_noloss_850,S1_no_change,Andhra Pradesh,34,32,0,2
+A_noloss_850,S1_no_change,Arunachal Pradesh,2,2,0,0
+A_noloss_850,S1_no_change,Assam,22,16,6,0
+A_noloss_850,S1_no_change,Bihar,72,56,16,0
+A_noloss_850,S1_no_change,Chandigarh,1,0,1,0
+A_noloss_850,S1_no_change,Chhattisgarh,18,18,0,0
+A_noloss_850,S1_no_change,Dadra & Nagar Haveli and Daman & Diu,2,1,0,1
+A_noloss_850,S1_no_change,Delhi,12,12,0,0
+A_noloss_850,S1_no_change,Goa,2,1,1,0
+A_noloss_850,S1_no_change,Gujarat,42,41,1,0
+A_noloss_850,S1_no_change,Haryana,18,7,11,0
+A_noloss_850,S1_no_change,Himachal Pradesh,5,5,0,0
+A_noloss_850,S1_no_change,Jammu & Kashmir,9,4,3,2
+A_noloss_850,S1_no_change,Jharkhand,23,16,7,0
+A_noloss_850,S1_no_change,Karnataka,42,31,11,0
+A_noloss_850,S1_no_change,Kerala,23,0,23,0
+A_noloss_850,S1_no_change,Ladakh,1,0,0,1
+A_noloss_850,S1_no_change,Lakshadweep,1,0,1,0
+A_noloss_850,S1_no_change,Madhya Pradesh,51,51,0,0
+A_noloss_850,S1_no_change,Maharashtra,78,28,49,1
+A_noloss_850,S1_no_change,Manipur,2,0,2,0
+A_noloss_850,S1_no_change,Meghalaya,2,0,1,1
+A_noloss_850,S1_no_change,Mizoram,1,0,0,1
+A_noloss_850,S1_no_change,Nagaland,1,0,1,0
+A_noloss_850,S1_no_change,Odisha,29,27,2,0
+A_noloss_850,S1_no_change,Puducherry,1,0,1,0
+A_noloss_850,S1_no_change,Punjab,19,0,17,2
+A_noloss_850,S1_no_change,Rajasthan,48,25,23,0
+A_noloss_850,S1_no_change,Sikkim,1,1,0,0
+A_noloss_850,S1_no_change,Tamil Nadu,50,0,50,0
+A_noloss_850,S1_no_change,Telangana,24,13,10,1
+A_noloss_850,S1_no_change,Tripura,3,3,0,0
+A_noloss_850,S1_no_change,Uttar Pradesh,139,66,73,0
+A_noloss_850,S1_no_change,Uttarakhand,7,7,0,0
+A_noloss_850,S1_no_change,West Bengal,64,17,47,0
+A_noloss_850,S2a_NDA_minus3_uniform,Andaman & Nicobar Islands,1,1,0,0
+A_noloss_850,S2a_NDA_minus3_uniform,Andhra Pradesh,34,29,0,5
+A_noloss_850,S2a_NDA_minus3_uniform,Arunachal Pradesh,2,2,0,0
+A_noloss_850,S2a_NDA_minus3_uniform,Assam,22,14,7,1
+A_noloss_850,S2a_NDA_minus3_uniform,Bihar,72,49,23,0
+A_noloss_850,S2a_NDA_minus3_uniform,Chandigarh,1,0,1,0
+A_noloss_850,S2a_NDA_minus3_uniform,Chhattisgarh,18,12,6,0
+A_noloss_850,S2a_NDA_minus3_uniform,Dadra & Nagar Haveli and Daman & Diu,2,1,0,1
+A_noloss_850,S2a_NDA_minus3_uniform,Delhi,12,12,0,0
+A_noloss_850,S2a_NDA_minus3_uniform,Goa,2,1,1,0
+A_noloss_850,S2a_NDA_minus3_uniform,Gujarat,42,36,6,0
+A_noloss_850,S2a_NDA_minus3_uniform,Haryana,18,5,13,0
+A_noloss_850,S2a_NDA_minus3_uniform,Himachal Pradesh,5,5,0,0
+A_noloss_850,S2a_NDA_minus3_uniform,Jammu & Kashmir,9,4,3,2
+A_noloss_850,S2a_NDA_minus3_uniform,Jharkhand,23,15,8,0
+A_noloss_850,S2a_NDA_minus3_uniform,Karnataka,42,19,23,0
+A_noloss_850,S2a_NDA_minus3_uniform,Kerala,23,0,23,0
+A_noloss_850,S2a_NDA_minus3_uniform,Ladakh,1,0,0,1
+A_noloss_850,S2a_NDA_minus3_uniform,Lakshadweep,1,0,1,0
+A_noloss_850,S2a_NDA_minus3_uniform,Madhya Pradesh,51,47,4,0
+A_noloss_850,S2a_NDA_minus3_uniform,Maharashtra,78,17,60,1
+A_noloss_850,S2a_NDA_minus3_uniform,Manipur,2,0,2,0
+A_noloss_850,S2a_NDA_minus3_uniform,Meghalaya,2,0,1,1
+A_noloss_850,S2a_NDA_minus3_uniform,Mizoram,1,0,0,1
+A_noloss_850,S2a_NDA_minus3_uniform,Nagaland,1,0,1,0
+A_noloss_850,S2a_NDA_minus3_uniform,Odisha,29,18,2,9
+A_noloss_850,S2a_NDA_minus3_uniform,Puducherry,1,0,1,0
+A_noloss_850,S2a_NDA_minus3_uniform,Punjab,19,0,17,2
+A_noloss_850,S2a_NDA_minus3_uniform,Rajasthan,48,20,28,0
+A_noloss_850,S2a_NDA_minus3_uniform,Sikkim,1,1,0,0
+A_noloss_850,S2a_NDA_minus3_uniform,Tamil Nadu,50,0,50,0
+A_noloss_850,S2a_NDA_minus3_uniform,Telangana,24,9,14,1
+A_noloss_850,S2a_NDA_minus3_uniform,Tripura,3,3,0,0
+A_noloss_850,S2a_NDA_minus3_uniform,Uttar Pradesh,139,36,102,1
+A_noloss_850,S2a_NDA_minus3_uniform,Uttarakhand,7,7,0,0
+A_noloss_850,S2a_NDA_minus3_uniform,West Bengal,64,5,59,0
+A_noloss_850,S2b_NDA_minus5_uniform,Andaman & Nicobar Islands,1,0,1,0
+A_noloss_850,S2b_NDA_minus5_uniform,Andhra Pradesh,34,26,0,8
+A_noloss_850,S2b_NDA_minus5_uniform,Arunachal Pradesh,2,2,0,0
+A_noloss_850,S2b_NDA_minus5_uniform,Assam,22,12,9,1
+A_noloss_850,S2b_NDA_minus5_uniform,Bihar,72,35,35,2
+A_noloss_850,S2b_NDA_minus5_uniform,Chandigarh,1,0,1,0
+A_noloss_850,S2b_NDA_minus5_uniform,Chhattisgarh,18,7,11,0
+A_noloss_850,S2b_NDA_minus5_uniform,Dadra & Nagar Haveli and Daman & Diu,2,1,0,1
+A_noloss_850,S2b_NDA_minus5_uniform,Delhi,12,6,6,0
+A_noloss_850,S2b_NDA_minus5_uniform,Goa,2,1,1,0
+A_noloss_850,S2b_NDA_minus5_uniform,Gujarat,42,36,6,0
+A_noloss_850,S2b_NDA_minus5_uniform,Haryana,18,3,15,0
+A_noloss_850,S2b_NDA_minus5_uniform,Himachal Pradesh,5,4,1,0
+A_noloss_850,S2b_NDA_minus5_uniform,Jammu & Kashmir,9,4,3,2
+A_noloss_850,S2b_NDA_minus5_uniform,Jharkhand,23,12,11,0
+A_noloss_850,S2b_NDA_minus5_uniform,Karnataka,42,16,26,0
+A_noloss_850,S2b_NDA_minus5_uniform,Kerala,23,0,23,0
+A_noloss_850,S2b_NDA_minus5_uniform,Ladakh,1,0,0,1
+A_noloss_850,S2b_NDA_minus5_uniform,Lakshadweep,1,0,1,0
+A_noloss_850,S2b_NDA_minus5_uniform,Madhya Pradesh,51,43,8,0
+A_noloss_850,S2b_NDA_minus5_uniform,Maharashtra,78,12,65,1
+A_noloss_850,S2b_NDA_minus5_uniform,Manipur,2,0,2,0
+A_noloss_850,S2b_NDA_minus5_uniform,Meghalaya,2,0,1,1
+A_noloss_850,S2b_NDA_minus5_uniform,Mizoram,1,0,0,1
+A_noloss_850,S2b_NDA_minus5_uniform,Nagaland,1,0,1,0
+A_noloss_850,S2b_NDA_minus5_uniform,Odisha,29,9,2,18
+A_noloss_850,S2b_NDA_minus5_uniform,Puducherry,1,0,1,0
+A_noloss_850,S2b_NDA_minus5_uniform,Punjab,19,0,17,2
+A_noloss_850,S2b_NDA_minus5_uniform,Rajasthan,48,16,32,0
+A_noloss_850,S2b_NDA_minus5_uniform,Sikkim,1,1,0,0
+A_noloss_850,S2b_NDA_minus5_uniform,Tamil Nadu,50,0,50,0
+A_noloss_850,S2b_NDA_minus5_uniform,Telangana,24,6,17,1
+A_noloss_850,S2b_NDA_minus5_uniform,Tripura,3,3,0,0
+A_noloss_850,S2b_NDA_minus5_uniform,Uttar Pradesh,139,20,118,1
+A_noloss_850,S2b_NDA_minus5_uniform,Uttarakhand,7,7,0,0
+A_noloss_850,S2b_NDA_minus5_uniform,West Bengal,64,2,62,0
+A_noloss_850,S2c_NDA_plus3_uniform,Andaman & Nicobar Islands,1,1,0,0
+A_noloss_850,S2c_NDA_plus3_uniform,Andhra Pradesh,34,34,0,0
+A_noloss_850,S2c_NDA_plus3_uniform,Arunachal Pradesh,2,2,0,0
+A_noloss_850,S2c_NDA_plus3_uniform,Assam,22,17,5,0
+A_noloss_850,S2c_NDA_plus3_uniform,Bihar,72,66,6,0
+A_noloss_850,S2c_NDA_plus3_uniform,Chandigarh,1,1,0,0
+A_noloss_850,S2c_NDA_plus3_uniform,Chhattisgarh,18,18,0,0
+A_noloss_850,S2c_NDA_plus3_uniform,Dadra & Nagar Haveli and Daman & Diu,2,1,0,1
+A_noloss_850,S2c_NDA_plus3_uniform,Delhi,12,12,0,0
+A_noloss_850,S2c_NDA_plus3_uniform,Goa,2,2,0,0
+A_noloss_850,S2c_NDA_plus3_uniform,Gujarat,42,42,0,0
+A_noloss_850,S2c_NDA_plus3_uniform,Haryana,18,13,5,0
+A_noloss_850,S2c_NDA_plus3_uniform,Himachal Pradesh,5,5,0,0
+A_noloss_850,S2c_NDA_plus3_uniform,Jammu & Kashmir,9,4,3,2
+A_noloss_850,S2c_NDA_plus3_uniform,Jharkhand,23,18,5,0
+A_noloss_850,S2c_NDA_plus3_uniform,Karnataka,42,37,5,0
+A_noloss_850,S2c_NDA_plus3_uniform,Kerala,23,3,20,0
+A_noloss_850,S2c_NDA_plus3_uniform,Ladakh,1,0,0,1
+A_noloss_850,S2c_NDA_plus3_uniform,Lakshadweep,1,0,1,0
+A_noloss_850,S2c_NDA_plus3_uniform,Madhya Pradesh,51,51,0,0
+A_noloss_850,S2c_NDA_plus3_uniform,Maharashtra,78,51,26,1
+A_noloss_850,S2c_NDA_plus3_uniform,Manipur,2,0,2,0
+A_noloss_850,S2c_NDA_plus3_uniform,Meghalaya,2,0,1,1
+A_noloss_850,S2c_NDA_plus3_uniform,Mizoram,1,0,0,1
+A_noloss_850,S2c_NDA_plus3_uniform,Nagaland,1,0,1,0
+A_noloss_850,S2c_NDA_plus3_uniform,Odisha,29,28,1,0
+A_noloss_850,S2c_NDA_plus3_uniform,Puducherry,1,0,1,0
+A_noloss_850,S2c_NDA_plus3_uniform,Punjab,19,2,15,2
+A_noloss_850,S2c_NDA_plus3_uniform,Rajasthan,48,40,8,0
+A_noloss_850,S2c_NDA_plus3_uniform,Sikkim,1,1,0,0
+A_noloss_850,S2c_NDA_plus3_uniform,Tamil Nadu,50,0,50,0
+A_noloss_850,S2c_NDA_plus3_uniform,Telangana,24,16,7,1
+A_noloss_850,S2c_NDA_plus3_uniform,Tripura,3,3,0,0
+A_noloss_850,S2c_NDA_plus3_uniform,Uttar Pradesh,139,93,46,0
+A_noloss_850,S2c_NDA_plus3_uniform,Uttarakhand,7,7,0,0
+A_noloss_850,S2c_NDA_plus3_uniform,West Bengal,64,29,35,0
+A_noloss_850,S2d_regional_south_anti_north_pro,Andaman & Nicobar Islands,1,1,0,0
+A_noloss_850,S2d_regional_south_anti_north_pro,Andhra Pradesh,34,29,0,5
+A_noloss_850,S2d_regional_south_anti_north_pro,Arunachal Pradesh,2,2,0,0
+A_noloss_850,S2d_regional_south_anti_north_pro,Assam,22,16,6,0
+A_noloss_850,S2d_regional_south_anti_north_pro,Bihar,72,63,9,0
+A_noloss_850,S2d_regional_south_anti_north_pro,Chandigarh,1,0,1,0
+A_noloss_850,S2d_regional_south_anti_north_pro,Chhattisgarh,18,18,0,0
+A_noloss_850,S2d_regional_south_anti_north_pro,Dadra & Nagar Haveli and Daman & Diu,2,1,0,1
+A_noloss_850,S2d_regional_south_anti_north_pro,Delhi,12,12,0,0
+A_noloss_850,S2d_regional_south_anti_north_pro,Goa,2,1,1,0
+A_noloss_850,S2d_regional_south_anti_north_pro,Gujarat,42,41,1,0
+A_noloss_850,S2d_regional_south_anti_north_pro,Haryana,18,13,5,0
+A_noloss_850,S2d_regional_south_anti_north_pro,Himachal Pradesh,5,5,0,0
+A_noloss_850,S2d_regional_south_anti_north_pro,Jammu & Kashmir,9,4,3,2
+A_noloss_850,S2d_regional_south_anti_north_pro,Jharkhand,23,18,5,0
+A_noloss_850,S2d_regional_south_anti_north_pro,Karnataka,42,18,24,0
+A_noloss_850,S2d_regional_south_anti_north_pro,Kerala,23,0,23,0
+A_noloss_850,S2d_regional_south_anti_north_pro,Ladakh,1,0,0,1
+A_noloss_850,S2d_regional_south_anti_north_pro,Lakshadweep,1,0,1,0
+A_noloss_850,S2d_regional_south_anti_north_pro,Madhya Pradesh,51,51,0,0
+A_noloss_850,S2d_regional_south_anti_north_pro,Maharashtra,78,28,49,1
+A_noloss_850,S2d_regional_south_anti_north_pro,Manipur,2,0,2,0
+A_noloss_850,S2d_regional_south_anti_north_pro,Meghalaya,2,0,1,1
+A_noloss_850,S2d_regional_south_anti_north_pro,Mizoram,1,0,0,1
+A_noloss_850,S2d_regional_south_anti_north_pro,Nagaland,1,0,1,0
+A_noloss_850,S2d_regional_south_anti_north_pro,Odisha,29,27,2,0
+A_noloss_850,S2d_regional_south_anti_north_pro,Puducherry,1,0,1,0
+A_noloss_850,S2d_regional_south_anti_north_pro,Punjab,19,0,17,2
+A_noloss_850,S2d_regional_south_anti_north_pro,Rajasthan,48,36,12,0
+A_noloss_850,S2d_regional_south_anti_north_pro,Sikkim,1,1,0,0
+A_noloss_850,S2d_regional_south_anti_north_pro,Tamil Nadu,50,0,50,0
+A_noloss_850,S2d_regional_south_anti_north_pro,Telangana,24,7,16,1
+A_noloss_850,S2d_regional_south_anti_north_pro,Tripura,3,3,0,0
+A_noloss_850,S2d_regional_south_anti_north_pro,Uttar Pradesh,139,86,53,0
+A_noloss_850,S2d_regional_south_anti_north_pro,Uttarakhand,7,7,0,0
+A_noloss_850,S2d_regional_south_anti_north_pro,West Bengal,64,17,47,0
+A_noloss_850,S2e_regional_heartland_anti,Andaman & Nicobar Islands,1,1,0,0
+A_noloss_850,S2e_regional_heartland_anti,Andhra Pradesh,34,32,0,2
+A_noloss_850,S2e_regional_heartland_anti,Arunachal Pradesh,2,2,0,0
+A_noloss_850,S2e_regional_heartland_anti,Assam,22,16,6,0
+A_noloss_850,S2e_regional_heartland_anti,Bihar,72,44,27,1
+A_noloss_850,S2e_regional_heartland_anti,Chandigarh,1,0,1,0
+A_noloss_850,S2e_regional_heartland_anti,Chhattisgarh,18,9,9,0
+A_noloss_850,S2e_regional_heartland_anti,Dadra & Nagar Haveli and Daman & Diu,2,1,0,1
+A_noloss_850,S2e_regional_heartland_anti,Delhi,12,12,0,0
+A_noloss_850,S2e_regional_heartland_anti,Goa,2,1,1,0
+A_noloss_850,S2e_regional_heartland_anti,Gujarat,42,41,1,0
+A_noloss_850,S2e_regional_heartland_anti,Haryana,18,3,15,0
+A_noloss_850,S2e_regional_heartland_anti,Himachal Pradesh,5,5,0,0
+A_noloss_850,S2e_regional_heartland_anti,Jammu & Kashmir,9,4,3,2
+A_noloss_850,S2e_regional_heartland_anti,Jharkhand,23,13,10,0
+A_noloss_850,S2e_regional_heartland_anti,Karnataka,42,31,11,0
+A_noloss_850,S2e_regional_heartland_anti,Kerala,23,0,23,0
+A_noloss_850,S2e_regional_heartland_anti,Ladakh,1,0,0,1
+A_noloss_850,S2e_regional_heartland_anti,Lakshadweep,1,0,1,0
+A_noloss_850,S2e_regional_heartland_anti,Madhya Pradesh,51,46,5,0
+A_noloss_850,S2e_regional_heartland_anti,Maharashtra,78,28,49,1
+A_noloss_850,S2e_regional_heartland_anti,Manipur,2,0,2,0
+A_noloss_850,S2e_regional_heartland_anti,Meghalaya,2,0,1,1
+A_noloss_850,S2e_regional_heartland_anti,Mizoram,1,0,0,1
+A_noloss_850,S2e_regional_heartland_anti,Nagaland,1,0,1,0
+A_noloss_850,S2e_regional_heartland_anti,Odisha,29,27,2,0
+A_noloss_850,S2e_regional_heartland_anti,Puducherry,1,0,1,0
+A_noloss_850,S2e_regional_heartland_anti,Punjab,19,0,17,2
+A_noloss_850,S2e_regional_heartland_anti,Rajasthan,48,17,31,0
+A_noloss_850,S2e_regional_heartland_anti,Sikkim,1,1,0,0
+A_noloss_850,S2e_regional_heartland_anti,Tamil Nadu,50,0,50,0
+A_noloss_850,S2e_regional_heartland_anti,Telangana,24,13,10,1
+A_noloss_850,S2e_regional_heartland_anti,Tripura,3,3,0,0
+A_noloss_850,S2e_regional_heartland_anti,Uttar Pradesh,139,31,107,1
+A_noloss_850,S2e_regional_heartland_anti,Uttarakhand,7,7,0,0
+A_noloss_850,S2e_regional_heartland_anti,West Bengal,64,17,47,0
+B_base_plus_pop,S1_no_change,Andaman & Nicobar Islands,1,1,0,0
+B_base_plus_pop,S1_no_change,Andhra Pradesh,38,36,0,2
+B_base_plus_pop,S1_no_change,Arunachal Pradesh,2,2,0,0
+B_base_plus_pop,S1_no_change,Assam,22,16,6,0
+B_base_plus_pop,S1_no_change,Bihar,66,51,14,1
+B_base_plus_pop,S1_no_change,Chandigarh,1,0,1,0
+B_base_plus_pop,S1_no_change,Chhattisgarh,18,18,0,0
+B_base_plus_pop,S1_no_change,Dadra & Nagar Haveli and Daman & Diu,2,1,0,1
+B_base_plus_pop,S1_no_change,Delhi,11,11,0,0
+B_base_plus_pop,S1_no_change,Goa,2,1,1,0
+B_base_plus_pop,S1_no_change,Gujarat,41,40,1,0
+B_base_plus_pop,S1_no_change,Haryana,16,7,9,0
+B_base_plus_pop,S1_no_change,Himachal Pradesh,6,6,0,0
+B_base_plus_pop,S1_no_change,Jammu & Kashmir,8,3,4,1
+B_base_plus_pop,S1_no_change,Jharkhand,22,17,5,0
+B_base_plus_pop,S1_no_change,Karnataka,44,32,12,0
+B_base_plus_pop,S1_no_change,Kerala,29,1,28,0
+B_base_plus_pop,S1_no_change,Ladakh,1,0,0,1
+B_base_plus_pop,S1_no_change,Lakshadweep,1,0,1,0
+B_base_plus_pop,S1_no_change,Madhya Pradesh,47,47,0,0
+B_base_plus_pop,S1_no_change,Maharashtra,77,29,47,1
+B_base_plus_pop,S1_no_change,Manipur,3,0,3,0
+B_base_plus_pop,S1_no_change,Meghalaya,3,0,1,2
+B_base_plus_pop,S1_no_change,Mizoram,1,0,0,1
+B_base_plus_pop,S1_no_change,Nagaland,2,0,2,0
+B_base_plus_pop,S1_no_change,Odisha,32,30,2,0
+B_base_plus_pop,S1_no_change,Puducherry,1,0,1,0
+B_base_plus_pop,S1_no_change,Punjab,20,0,18,2
+B_base_plus_pop,S1_no_change,Rajasthan,42,23,19,0
+B_base_plus_pop,S1_no_change,Sikkim,1,1,0,0
+B_base_plus_pop,S1_no_change,Tamil Nadu,57,0,57,0
+B_base_plus_pop,S1_no_change,Telangana,26,13,12,1
+B_base_plus_pop,S1_no_change,Tripura,3,3,0,0
+B_base_plus_pop,S1_no_change,Uttar Pradesh,131,59,72,0
+B_base_plus_pop,S1_no_change,Uttarakhand,8,8,0,0
+B_base_plus_pop,S1_no_change,West Bengal,65,18,47,0
+B_base_plus_pop,S2a_NDA_minus3_uniform,Andaman & Nicobar Islands,1,1,0,0
+B_base_plus_pop,S2a_NDA_minus3_uniform,Andhra Pradesh,38,30,0,8
+B_base_plus_pop,S2a_NDA_minus3_uniform,Arunachal Pradesh,2,2,0,0
+B_base_plus_pop,S2a_NDA_minus3_uniform,Assam,22,14,7,1
+B_base_plus_pop,S2a_NDA_minus3_uniform,Bihar,66,44,21,1
+B_base_plus_pop,S2a_NDA_minus3_uniform,Chandigarh,1,0,1,0
+B_base_plus_pop,S2a_NDA_minus3_uniform,Chhattisgarh,18,12,6,0
+B_base_plus_pop,S2a_NDA_minus3_uniform,Dadra & Nagar Haveli and Daman & Diu,2,1,0,1
+B_base_plus_pop,S2a_NDA_minus3_uniform,Delhi,11,11,0,0
+B_base_plus_pop,S2a_NDA_minus3_uniform,Goa,2,1,1,0
+B_base_plus_pop,S2a_NDA_minus3_uniform,Gujarat,41,37,4,0
+B_base_plus_pop,S2a_NDA_minus3_uniform,Haryana,16,4,12,0
+B_base_plus_pop,S2a_NDA_minus3_uniform,Himachal Pradesh,6,6,0,0
+B_base_plus_pop,S2a_NDA_minus3_uniform,Jammu & Kashmir,8,3,4,1
+B_base_plus_pop,S2a_NDA_minus3_uniform,Jharkhand,22,12,10,0
+B_base_plus_pop,S2a_NDA_minus3_uniform,Karnataka,44,26,18,0
+B_base_plus_pop,S2a_NDA_minus3_uniform,Kerala,29,0,29,0
+B_base_plus_pop,S2a_NDA_minus3_uniform,Ladakh,1,0,0,1
+B_base_plus_pop,S2a_NDA_minus3_uniform,Lakshadweep,1,0,1,0
+B_base_plus_pop,S2a_NDA_minus3_uniform,Madhya Pradesh,47,44,3,0
+B_base_plus_pop,S2a_NDA_minus3_uniform,Maharashtra,77,15,61,1
+B_base_plus_pop,S2a_NDA_minus3_uniform,Manipur,3,0,3,0
+B_base_plus_pop,S2a_NDA_minus3_uniform,Meghalaya,3,0,1,2
+B_base_plus_pop,S2a_NDA_minus3_uniform,Mizoram,1,0,0,1
+B_base_plus_pop,S2a_NDA_minus3_uniform,Nagaland,2,0,2,0
+B_base_plus_pop,S2a_NDA_minus3_uniform,Odisha,32,20,2,10
+B_base_plus_pop,S2a_NDA_minus3_uniform,Puducherry,1,0,1,0
+B_base_plus_pop,S2a_NDA_minus3_uniform,Punjab,20,0,18,2
+B_base_plus_pop,S2a_NDA_minus3_uniform,Rajasthan,42,17,25,0
+B_base_plus_pop,S2a_NDA_minus3_uniform,Sikkim,1,1,0,0
+B_base_plus_pop,S2a_NDA_minus3_uniform,Tamil Nadu,57,0,57,0
+B_base_plus_pop,S2a_NDA_minus3_uniform,Telangana,26,11,14,1
+B_base_plus_pop,S2a_NDA_minus3_uniform,Tripura,3,3,0,0
+B_base_plus_pop,S2a_NDA_minus3_uniform,Uttar Pradesh,131,41,89,1
+B_base_plus_pop,S2a_NDA_minus3_uniform,Uttarakhand,8,8,0,0
+B_base_plus_pop,S2a_NDA_minus3_uniform,West Bengal,65,5,60,0
+B_base_plus_pop,S2b_NDA_minus5_uniform,Andaman & Nicobar Islands,1,0,1,0
+B_base_plus_pop,S2b_NDA_minus5_uniform,Andhra Pradesh,38,25,0,13
+B_base_plus_pop,S2b_NDA_minus5_uniform,Arunachal Pradesh,2,2,0,0
+B_base_plus_pop,S2b_NDA_minus5_uniform,Assam,22,12,9,1
+B_base_plus_pop,S2b_NDA_minus5_uniform,Bihar,66,31,33,2
+B_base_plus_pop,S2b_NDA_minus5_uniform,Chandigarh,1,0,1,0
+B_base_plus_pop,S2b_NDA_minus5_uniform,Chhattisgarh,18,7,11,0
+B_base_plus_pop,S2b_NDA_minus5_uniform,Dadra & Nagar Haveli and Daman & Diu,2,1,0,1
+B_base_plus_pop,S2b_NDA_minus5_uniform,Delhi,11,5,6,0
+B_base_plus_pop,S2b_NDA_minus5_uniform,Goa,2,1,1,0
+B_base_plus_pop,S2b_NDA_minus5_uniform,Gujarat,41,36,5,0
+B_base_plus_pop,S2b_NDA_minus5_uniform,Haryana,16,3,13,0
+B_base_plus_pop,S2b_NDA_minus5_uniform,Himachal Pradesh,6,4,2,0
+B_base_plus_pop,S2b_NDA_minus5_uniform,Jammu & Kashmir,8,3,4,1
+B_base_plus_pop,S2b_NDA_minus5_uniform,Jharkhand,22,12,10,0
+B_base_plus_pop,S2b_NDA_minus5_uniform,Karnataka,44,16,28,0
+B_base_plus_pop,S2b_NDA_minus5_uniform,Kerala,29,0,29,0
+B_base_plus_pop,S2b_NDA_minus5_uniform,Ladakh,1,0,0,1
+B_base_plus_pop,S2b_NDA_minus5_uniform,Lakshadweep,1,0,1,0
+B_base_plus_pop,S2b_NDA_minus5_uniform,Madhya Pradesh,47,38,9,0
+B_base_plus_pop,S2b_NDA_minus5_uniform,Maharashtra,77,12,64,1
+B_base_plus_pop,S2b_NDA_minus5_uniform,Manipur,3,0,3,0
+B_base_plus_pop,S2b_NDA_minus5_uniform,Meghalaya,3,0,1,2
+B_base_plus_pop,S2b_NDA_minus5_uniform,Mizoram,1,0,0,1
+B_base_plus_pop,S2b_NDA_minus5_uniform,Nagaland,2,0,2,0
+B_base_plus_pop,S2b_NDA_minus5_uniform,Odisha,32,10,2,20
+B_base_plus_pop,S2b_NDA_minus5_uniform,Puducherry,1,0,1,0
+B_base_plus_pop,S2b_NDA_minus5_uniform,Punjab,20,0,18,2
+B_base_plus_pop,S2b_NDA_minus5_uniform,Rajasthan,42,16,26,0
+B_base_plus_pop,S2b_NDA_minus5_uniform,Sikkim,1,1,0,0
+B_base_plus_pop,S2b_NDA_minus5_uniform,Tamil Nadu,57,0,57,0
+B_base_plus_pop,S2b_NDA_minus5_uniform,Telangana,26,6,19,1
+B_base_plus_pop,S2b_NDA_minus5_uniform,Tripura,3,3,0,0
+B_base_plus_pop,S2b_NDA_minus5_uniform,Uttar Pradesh,131,22,108,1
+B_base_plus_pop,S2b_NDA_minus5_uniform,Uttarakhand,8,8,0,0
+B_base_plus_pop,S2b_NDA_minus5_uniform,West Bengal,65,1,64,0
+B_base_plus_pop,S2c_NDA_plus3_uniform,Andaman & Nicobar Islands,1,1,0,0
+B_base_plus_pop,S2c_NDA_plus3_uniform,Andhra Pradesh,38,38,0,0
+B_base_plus_pop,S2c_NDA_plus3_uniform,Arunachal Pradesh,2,2,0,0
+B_base_plus_pop,S2c_NDA_plus3_uniform,Assam,22,17,5,0
+B_base_plus_pop,S2c_NDA_plus3_uniform,Bihar,66,60,6,0
+B_base_plus_pop,S2c_NDA_plus3_uniform,Chandigarh,1,1,0,0
+B_base_plus_pop,S2c_NDA_plus3_uniform,Chhattisgarh,18,18,0,0
+B_base_plus_pop,S2c_NDA_plus3_uniform,Dadra & Nagar Haveli and Daman & Diu,2,1,0,1
+B_base_plus_pop,S2c_NDA_plus3_uniform,Delhi,11,11,0,0
+B_base_plus_pop,S2c_NDA_plus3_uniform,Goa,2,2,0,0
+B_base_plus_pop,S2c_NDA_plus3_uniform,Gujarat,41,41,0,0
+B_base_plus_pop,S2c_NDA_plus3_uniform,Haryana,16,11,5,0
+B_base_plus_pop,S2c_NDA_plus3_uniform,Himachal Pradesh,6,6,0,0
+B_base_plus_pop,S2c_NDA_plus3_uniform,Jammu & Kashmir,8,4,3,1
+B_base_plus_pop,S2c_NDA_plus3_uniform,Jharkhand,22,17,5,0
+B_base_plus_pop,S2c_NDA_plus3_uniform,Karnataka,44,40,4,0
+B_base_plus_pop,S2c_NDA_plus3_uniform,Kerala,29,4,25,0
+B_base_plus_pop,S2c_NDA_plus3_uniform,Ladakh,1,0,0,1
+B_base_plus_pop,S2c_NDA_plus3_uniform,Lakshadweep,1,0,1,0
+B_base_plus_pop,S2c_NDA_plus3_uniform,Madhya Pradesh,47,47,0,0
+B_base_plus_pop,S2c_NDA_plus3_uniform,Maharashtra,77,52,24,1
+B_base_plus_pop,S2c_NDA_plus3_uniform,Manipur,3,0,3,0
+B_base_plus_pop,S2c_NDA_plus3_uniform,Meghalaya,3,0,1,2
+B_base_plus_pop,S2c_NDA_plus3_uniform,Mizoram,1,0,0,1
+B_base_plus_pop,S2c_NDA_plus3_uniform,Nagaland,2,0,2,0
+B_base_plus_pop,S2c_NDA_plus3_uniform,Odisha,32,30,2,0
+B_base_plus_pop,S2c_NDA_plus3_uniform,Puducherry,1,0,1,0
+B_base_plus_pop,S2c_NDA_plus3_uniform,Punjab,20,3,13,4
+B_base_plus_pop,S2c_NDA_plus3_uniform,Rajasthan,42,34,8,0
+B_base_plus_pop,S2c_NDA_plus3_uniform,Sikkim,1,1,0,0
+B_base_plus_pop,S2c_NDA_plus3_uniform,Tamil Nadu,57,0,56,1
+B_base_plus_pop,S2c_NDA_plus3_uniform,Telangana,26,17,8,1
+B_base_plus_pop,S2c_NDA_plus3_uniform,Tripura,3,3,0,0
+B_base_plus_pop,S2c_NDA_plus3_uniform,Uttar Pradesh,131,88,43,0
+B_base_plus_pop,S2c_NDA_plus3_uniform,Uttarakhand,8,8,0,0
+B_base_plus_pop,S2c_NDA_plus3_uniform,West Bengal,65,29,36,0
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Andaman & Nicobar Islands,1,1,0,0
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Andhra Pradesh,38,29,0,9
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Arunachal Pradesh,2,2,0,0
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Assam,22,16,6,0
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Bihar,66,58,8,0
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Chandigarh,1,0,1,0
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Chhattisgarh,18,18,0,0
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Dadra & Nagar Haveli and Daman & Diu,2,1,0,1
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Delhi,11,11,0,0
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Goa,2,1,1,0
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Gujarat,41,40,1,0
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Haryana,16,11,5,0
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Himachal Pradesh,6,6,0,0
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Jammu & Kashmir,8,3,4,1
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Jharkhand,22,17,5,0
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Karnataka,44,19,25,0
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Kerala,29,0,29,0
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Ladakh,1,0,0,1
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Lakshadweep,1,0,1,0
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Madhya Pradesh,47,47,0,0
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Maharashtra,77,29,47,1
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Manipur,3,0,3,0
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Meghalaya,3,0,1,2
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Mizoram,1,0,0,1
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Nagaland,2,0,2,0
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Odisha,32,30,2,0
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Puducherry,1,0,1,0
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Punjab,20,0,18,2
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Rajasthan,42,29,13,0
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Sikkim,1,1,0,0
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Tamil Nadu,57,0,57,0
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Telangana,26,10,15,1
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Tripura,3,3,0,0
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Uttar Pradesh,131,80,51,0
+B_base_plus_pop,S2d_regional_south_anti_north_pro,Uttarakhand,8,8,0,0
+B_base_plus_pop,S2d_regional_south_anti_north_pro,West Bengal,65,18,47,0
+B_base_plus_pop,S2e_regional_heartland_anti,Andaman & Nicobar Islands,1,1,0,0
+B_base_plus_pop,S2e_regional_heartland_anti,Andhra Pradesh,38,36,0,2
+B_base_plus_pop,S2e_regional_heartland_anti,Arunachal Pradesh,2,2,0,0
+B_base_plus_pop,S2e_regional_heartland_anti,Assam,22,16,6,0
+B_base_plus_pop,S2e_regional_heartland_anti,Bihar,66,40,25,1
+B_base_plus_pop,S2e_regional_heartland_anti,Chandigarh,1,0,1,0
+B_base_plus_pop,S2e_regional_heartland_anti,Chhattisgarh,18,9,9,0
+B_base_plus_pop,S2e_regional_heartland_anti,Dadra & Nagar Haveli and Daman & Diu,2,1,0,1
+B_base_plus_pop,S2e_regional_heartland_anti,Delhi,11,11,0,0
+B_base_plus_pop,S2e_regional_heartland_anti,Goa,2,1,1,0
+B_base_plus_pop,S2e_regional_heartland_anti,Gujarat,41,40,1,0
+B_base_plus_pop,S2e_regional_heartland_anti,Haryana,16,4,12,0
+B_base_plus_pop,S2e_regional_heartland_anti,Himachal Pradesh,6,6,0,0
+B_base_plus_pop,S2e_regional_heartland_anti,Jammu & Kashmir,8,3,4,1
+B_base_plus_pop,S2e_regional_heartland_anti,Jharkhand,22,12,10,0
+B_base_plus_pop,S2e_regional_heartland_anti,Karnataka,44,32,12,0
+B_base_plus_pop,S2e_regional_heartland_anti,Kerala,29,1,28,0
+B_base_plus_pop,S2e_regional_heartland_anti,Ladakh,1,0,0,1
+B_base_plus_pop,S2e_regional_heartland_anti,Lakshadweep,1,0,1,0
+B_base_plus_pop,S2e_regional_heartland_anti,Madhya Pradesh,47,41,6,0
+B_base_plus_pop,S2e_regional_heartland_anti,Maharashtra,77,29,47,1
+B_base_plus_pop,S2e_regional_heartland_anti,Manipur,3,0,3,0
+B_base_plus_pop,S2e_regional_heartland_anti,Meghalaya,3,0,1,2
+B_base_plus_pop,S2e_regional_heartland_anti,Mizoram,1,0,0,1
+B_base_plus_pop,S2e_regional_heartland_anti,Nagaland,2,0,2,0
+B_base_plus_pop,S2e_regional_heartland_anti,Odisha,32,30,2,0
+B_base_plus_pop,S2e_regional_heartland_anti,Puducherry,1,0,1,0
+B_base_plus_pop,S2e_regional_heartland_anti,Punjab,20,0,18,2
+B_base_plus_pop,S2e_regional_heartland_anti,Rajasthan,42,16,26,0
+B_base_plus_pop,S2e_regional_heartland_anti,Sikkim,1,1,0,0
+B_base_plus_pop,S2e_regional_heartland_anti,Tamil Nadu,57,0,57,0
+B_base_plus_pop,S2e_regional_heartland_anti,Telangana,26,13,12,1
+B_base_plus_pop,S2e_regional_heartland_anti,Tripura,3,3,0,0
+B_base_plus_pop,S2e_regional_heartland_anti,Uttar Pradesh,131,27,103,1
+B_base_plus_pop,S2e_regional_heartland_anti,Uttarakhand,8,8,0,0
+B_base_plus_pop,S2e_regional_heartland_anti,West Bengal,65,18,47,0
+C_bounded_850,S1_no_change,Andaman & Nicobar Islands,2,2,0,0
+C_bounded_850,S1_no_change,Andhra Pradesh,35,33,0,2
+C_bounded_850,S1_no_change,Arunachal Pradesh,3,3,0,0
+C_bounded_850,S1_no_change,Assam,21,15,6,0
+C_bounded_850,S1_no_change,Bihar,70,55,14,1
+C_bounded_850,S1_no_change,Chandigarh,2,0,2,0
+C_bounded_850,S1_no_change,Chhattisgarh,17,17,0,0
+C_bounded_850,S1_no_change,Dadra & Nagar Haveli and Daman & Diu,3,2,0,1
+C_bounded_850,S1_no_change,Delhi,11,11,0,0
+C_bounded_850,S1_no_change,Goa,3,2,1,0
+C_bounded_850,S1_no_change,Gujarat,41,40,1,0
+C_bounded_850,S1_no_change,Haryana,17,8,9,0
+C_bounded_850,S1_no_change,Himachal Pradesh,6,6,0,0
+C_bounded_850,S1_no_change,Jammu & Kashmir,8,3,4,1
+C_bounded_850,S1_no_change,Jharkhand,22,17,5,0
+C_bounded_850,S1_no_change,Karnataka,41,31,10,0
+C_bounded_850,S1_no_change,Kerala,28,1,27,0
+C_bounded_850,S1_no_change,Ladakh,2,0,0,2
+C_bounded_850,S1_no_change,Lakshadweep,2,0,2,0
+C_bounded_850,S1_no_change,Madhya Pradesh,49,49,0,0
+C_bounded_850,S1_no_change,Maharashtra,76,30,45,1
+C_bounded_850,S1_no_change,Manipur,3,0,3,0
+C_bounded_850,S1_no_change,Meghalaya,3,0,1,2
+C_bounded_850,S1_no_change,Mizoram,2,0,0,2
+C_bounded_850,S1_no_change,Nagaland,2,0,2,0
+C_bounded_850,S1_no_change,Odisha,30,28,2,0
+C_bounded_850,S1_no_change,Puducherry,2,0,2,0
+C_bounded_850,S1_no_change,Punjab,19,0,17,2
+C_bounded_850,S1_no_change,Rajasthan,43,25,18,0
+C_bounded_850,S1_no_change,Sikkim,2,2,0,0
+C_bounded_850,S1_no_change,Tamil Nadu,55,0,55,0
+C_bounded_850,S1_no_change,Telangana,24,13,10,1
+C_bounded_850,S1_no_change,Tripura,3,3,0,0
+C_bounded_850,S1_no_change,Uttar Pradesh,135,60,75,0
+C_bounded_850,S1_no_change,Uttarakhand,7,7,0,0
+C_bounded_850,S1_no_change,West Bengal,61,16,45,0
+C_bounded_850,S2a_NDA_minus3_uniform,Andaman & Nicobar Islands,2,2,0,0
+C_bounded_850,S2a_NDA_minus3_uniform,Andhra Pradesh,35,29,0,6
+C_bounded_850,S2a_NDA_minus3_uniform,Arunachal Pradesh,3,3,0,0
+C_bounded_850,S2a_NDA_minus3_uniform,Assam,21,13,7,1
+C_bounded_850,S2a_NDA_minus3_uniform,Bihar,70,48,21,1
+C_bounded_850,S2a_NDA_minus3_uniform,Chandigarh,2,0,2,0
+C_bounded_850,S2a_NDA_minus3_uniform,Chhattisgarh,17,9,8,0
+C_bounded_850,S2a_NDA_minus3_uniform,Dadra & Nagar Haveli and Daman & Diu,3,1,0,2
+C_bounded_850,S2a_NDA_minus3_uniform,Delhi,11,11,0,0
+C_bounded_850,S2a_NDA_minus3_uniform,Goa,3,2,1,0
+C_bounded_850,S2a_NDA_minus3_uniform,Gujarat,41,37,4,0
+C_bounded_850,S2a_NDA_minus3_uniform,Haryana,17,4,13,0
+C_bounded_850,S2a_NDA_minus3_uniform,Himachal Pradesh,6,6,0,0
+C_bounded_850,S2a_NDA_minus3_uniform,Jammu & Kashmir,8,3,4,1
+C_bounded_850,S2a_NDA_minus3_uniform,Jharkhand,22,12,10,0
+C_bounded_850,S2a_NDA_minus3_uniform,Karnataka,41,21,20,0
+C_bounded_850,S2a_NDA_minus3_uniform,Kerala,28,0,28,0
+C_bounded_850,S2a_NDA_minus3_uniform,Ladakh,2,0,0,2
+C_bounded_850,S2a_NDA_minus3_uniform,Lakshadweep,2,0,2,0
+C_bounded_850,S2a_NDA_minus3_uniform,Madhya Pradesh,49,45,4,0
+C_bounded_850,S2a_NDA_minus3_uniform,Maharashtra,76,16,59,1
+C_bounded_850,S2a_NDA_minus3_uniform,Manipur,3,0,3,0
+C_bounded_850,S2a_NDA_minus3_uniform,Meghalaya,3,0,1,2
+C_bounded_850,S2a_NDA_minus3_uniform,Mizoram,2,0,0,2
+C_bounded_850,S2a_NDA_minus3_uniform,Nagaland,2,0,2,0
+C_bounded_850,S2a_NDA_minus3_uniform,Odisha,30,20,2,8
+C_bounded_850,S2a_NDA_minus3_uniform,Puducherry,2,0,2,0
+C_bounded_850,S2a_NDA_minus3_uniform,Punjab,19,0,17,2
+C_bounded_850,S2a_NDA_minus3_uniform,Rajasthan,43,18,25,0
+C_bounded_850,S2a_NDA_minus3_uniform,Sikkim,2,2,0,0
+C_bounded_850,S2a_NDA_minus3_uniform,Tamil Nadu,55,0,55,0
+C_bounded_850,S2a_NDA_minus3_uniform,Telangana,24,9,14,1
+C_bounded_850,S2a_NDA_minus3_uniform,Tripura,3,3,0,0
+C_bounded_850,S2a_NDA_minus3_uniform,Uttar Pradesh,135,37,97,1
+C_bounded_850,S2a_NDA_minus3_uniform,Uttarakhand,7,7,0,0
+C_bounded_850,S2a_NDA_minus3_uniform,West Bengal,61,5,56,0
+C_bounded_850,S2b_NDA_minus5_uniform,Andaman & Nicobar Islands,2,0,2,0
+C_bounded_850,S2b_NDA_minus5_uniform,Andhra Pradesh,35,23,0,12
+C_bounded_850,S2b_NDA_minus5_uniform,Arunachal Pradesh,3,2,1,0
+C_bounded_850,S2b_NDA_minus5_uniform,Assam,21,12,8,1
+C_bounded_850,S2b_NDA_minus5_uniform,Bihar,70,35,34,1
+C_bounded_850,S2b_NDA_minus5_uniform,Chandigarh,2,0,2,0
+C_bounded_850,S2b_NDA_minus5_uniform,Chhattisgarh,17,7,10,0
+C_bounded_850,S2b_NDA_minus5_uniform,Dadra & Nagar Haveli and Daman & Diu,3,1,0,2
+C_bounded_850,S2b_NDA_minus5_uniform,Delhi,11,5,6,0
+C_bounded_850,S2b_NDA_minus5_uniform,Goa,3,2,1,0
+C_bounded_850,S2b_NDA_minus5_uniform,Gujarat,41,36,5,0
+C_bounded_850,S2b_NDA_minus5_uniform,Haryana,17,4,13,0
+C_bounded_850,S2b_NDA_minus5_uniform,Himachal Pradesh,6,4,2,0
+C_bounded_850,S2b_NDA_minus5_uniform,Jammu & Kashmir,8,3,4,1
+C_bounded_850,S2b_NDA_minus5_uniform,Jharkhand,22,12,10,0
+C_bounded_850,S2b_NDA_minus5_uniform,Karnataka,41,16,25,0
+C_bounded_850,S2b_NDA_minus5_uniform,Kerala,28,0,28,0
+C_bounded_850,S2b_NDA_minus5_uniform,Ladakh,2,0,0,2
+C_bounded_850,S2b_NDA_minus5_uniform,Lakshadweep,2,0,2,0
+C_bounded_850,S2b_NDA_minus5_uniform,Madhya Pradesh,49,41,8,0
+C_bounded_850,S2b_NDA_minus5_uniform,Maharashtra,76,12,63,1
+C_bounded_850,S2b_NDA_minus5_uniform,Manipur,3,0,3,0
+C_bounded_850,S2b_NDA_minus5_uniform,Meghalaya,3,0,1,2
+C_bounded_850,S2b_NDA_minus5_uniform,Mizoram,2,0,0,2
+C_bounded_850,S2b_NDA_minus5_uniform,Nagaland,2,0,2,0
+C_bounded_850,S2b_NDA_minus5_uniform,Odisha,30,8,2,20
+C_bounded_850,S2b_NDA_minus5_uniform,Puducherry,2,0,2,0
+C_bounded_850,S2b_NDA_minus5_uniform,Punjab,19,0,17,2
+C_bounded_850,S2b_NDA_minus5_uniform,Rajasthan,43,16,27,0
+C_bounded_850,S2b_NDA_minus5_uniform,Sikkim,2,2,0,0
+C_bounded_850,S2b_NDA_minus5_uniform,Tamil Nadu,55,0,55,0
+C_bounded_850,S2b_NDA_minus5_uniform,Telangana,24,6,17,1
+C_bounded_850,S2b_NDA_minus5_uniform,Tripura,3,3,0,0
+C_bounded_850,S2b_NDA_minus5_uniform,Uttar Pradesh,135,26,108,1
+C_bounded_850,S2b_NDA_minus5_uniform,Uttarakhand,7,7,0,0
+C_bounded_850,S2b_NDA_minus5_uniform,West Bengal,61,1,60,0
+C_bounded_850,S2c_NDA_plus3_uniform,Andaman & Nicobar Islands,2,2,0,0
+C_bounded_850,S2c_NDA_plus3_uniform,Andhra Pradesh,35,35,0,0
+C_bounded_850,S2c_NDA_plus3_uniform,Arunachal Pradesh,3,3,0,0
+C_bounded_850,S2c_NDA_plus3_uniform,Assam,21,16,5,0
+C_bounded_850,S2c_NDA_plus3_uniform,Bihar,70,64,6,0
+C_bounded_850,S2c_NDA_plus3_uniform,Chandigarh,2,2,0,0
+C_bounded_850,S2c_NDA_plus3_uniform,Chhattisgarh,17,17,0,0
+C_bounded_850,S2c_NDA_plus3_uniform,Dadra & Nagar Haveli and Daman & Diu,3,2,0,1
+C_bounded_850,S2c_NDA_plus3_uniform,Delhi,11,11,0,0
+C_bounded_850,S2c_NDA_plus3_uniform,Goa,3,3,0,0
+C_bounded_850,S2c_NDA_plus3_uniform,Gujarat,41,41,0,0
+C_bounded_850,S2c_NDA_plus3_uniform,Haryana,17,13,4,0
+C_bounded_850,S2c_NDA_plus3_uniform,Himachal Pradesh,6,6,0,0
+C_bounded_850,S2c_NDA_plus3_uniform,Jammu & Kashmir,8,4,3,1
+C_bounded_850,S2c_NDA_plus3_uniform,Jharkhand,22,17,5,0
+C_bounded_850,S2c_NDA_plus3_uniform,Karnataka,41,37,4,0
+C_bounded_850,S2c_NDA_plus3_uniform,Kerala,28,4,24,0
+C_bounded_850,S2c_NDA_plus3_uniform,Ladakh,2,0,0,2
+C_bounded_850,S2c_NDA_plus3_uniform,Lakshadweep,2,0,2,0
+C_bounded_850,S2c_NDA_plus3_uniform,Madhya Pradesh,49,49,0,0
+C_bounded_850,S2c_NDA_plus3_uniform,Maharashtra,76,50,25,1
+C_bounded_850,S2c_NDA_plus3_uniform,Manipur,3,0,3,0
+C_bounded_850,S2c_NDA_plus3_uniform,Meghalaya,3,0,1,2
+C_bounded_850,S2c_NDA_plus3_uniform,Mizoram,2,0,0,2
+C_bounded_850,S2c_NDA_plus3_uniform,Nagaland,2,0,2,0
+C_bounded_850,S2c_NDA_plus3_uniform,Odisha,30,29,1,0
+C_bounded_850,S2c_NDA_plus3_uniform,Puducherry,2,0,2,0
+C_bounded_850,S2c_NDA_plus3_uniform,Punjab,19,2,15,2
+C_bounded_850,S2c_NDA_plus3_uniform,Rajasthan,43,35,8,0
+C_bounded_850,S2c_NDA_plus3_uniform,Sikkim,2,2,0,0
+C_bounded_850,S2c_NDA_plus3_uniform,Tamil Nadu,55,1,54,0
+C_bounded_850,S2c_NDA_plus3_uniform,Telangana,24,16,7,1
+C_bounded_850,S2c_NDA_plus3_uniform,Tripura,3,3,0,0
+C_bounded_850,S2c_NDA_plus3_uniform,Uttar Pradesh,135,93,42,0
+C_bounded_850,S2c_NDA_plus3_uniform,Uttarakhand,7,7,0,0
+C_bounded_850,S2c_NDA_plus3_uniform,West Bengal,61,26,35,0
+C_bounded_850,S2d_regional_south_anti_north_pro,Andaman & Nicobar Islands,2,2,0,0
+C_bounded_850,S2d_regional_south_anti_north_pro,Andhra Pradesh,35,28,0,7
+C_bounded_850,S2d_regional_south_anti_north_pro,Arunachal Pradesh,3,3,0,0
+C_bounded_850,S2d_regional_south_anti_north_pro,Assam,21,15,6,0
+C_bounded_850,S2d_regional_south_anti_north_pro,Bihar,70,62,8,0
+C_bounded_850,S2d_regional_south_anti_north_pro,Chandigarh,2,0,2,0
+C_bounded_850,S2d_regional_south_anti_north_pro,Chhattisgarh,17,17,0,0
+C_bounded_850,S2d_regional_south_anti_north_pro,Dadra & Nagar Haveli and Daman & Diu,3,2,0,1
+C_bounded_850,S2d_regional_south_anti_north_pro,Delhi,11,11,0,0
+C_bounded_850,S2d_regional_south_anti_north_pro,Goa,3,2,1,0
+C_bounded_850,S2d_regional_south_anti_north_pro,Gujarat,41,40,1,0
+C_bounded_850,S2d_regional_south_anti_north_pro,Haryana,17,11,6,0
+C_bounded_850,S2d_regional_south_anti_north_pro,Himachal Pradesh,6,6,0,0
+C_bounded_850,S2d_regional_south_anti_north_pro,Jammu & Kashmir,8,3,4,1
+C_bounded_850,S2d_regional_south_anti_north_pro,Jharkhand,22,17,5,0
+C_bounded_850,S2d_regional_south_anti_north_pro,Karnataka,41,19,22,0
+C_bounded_850,S2d_regional_south_anti_north_pro,Kerala,28,0,28,0
+C_bounded_850,S2d_regional_south_anti_north_pro,Ladakh,2,0,0,2
+C_bounded_850,S2d_regional_south_anti_north_pro,Lakshadweep,2,0,2,0
+C_bounded_850,S2d_regional_south_anti_north_pro,Madhya Pradesh,49,49,0,0
+C_bounded_850,S2d_regional_south_anti_north_pro,Maharashtra,76,30,45,1
+C_bounded_850,S2d_regional_south_anti_north_pro,Manipur,3,0,3,0
+C_bounded_850,S2d_regional_south_anti_north_pro,Meghalaya,3,0,1,2
+C_bounded_850,S2d_regional_south_anti_north_pro,Mizoram,2,0,0,2
+C_bounded_850,S2d_regional_south_anti_north_pro,Nagaland,2,0,2,0
+C_bounded_850,S2d_regional_south_anti_north_pro,Odisha,30,28,2,0
+C_bounded_850,S2d_regional_south_anti_north_pro,Puducherry,2,0,2,0
+C_bounded_850,S2d_regional_south_anti_north_pro,Punjab,19,0,17,2
+C_bounded_850,S2d_regional_south_anti_north_pro,Rajasthan,43,30,13,0
+C_bounded_850,S2d_regional_south_anti_north_pro,Sikkim,2,2,0,0
+C_bounded_850,S2d_regional_south_anti_north_pro,Tamil Nadu,55,0,55,0
+C_bounded_850,S2d_regional_south_anti_north_pro,Telangana,24,7,16,1
+C_bounded_850,S2d_regional_south_anti_north_pro,Tripura,3,3,0,0
+C_bounded_850,S2d_regional_south_anti_north_pro,Uttar Pradesh,135,85,50,0
+C_bounded_850,S2d_regional_south_anti_north_pro,Uttarakhand,7,7,0,0
+C_bounded_850,S2d_regional_south_anti_north_pro,West Bengal,61,16,45,0
+C_bounded_850,S2e_regional_heartland_anti,Andaman & Nicobar Islands,2,2,0,0
+C_bounded_850,S2e_regional_heartland_anti,Andhra Pradesh,35,33,0,2
+C_bounded_850,S2e_regional_heartland_anti,Arunachal Pradesh,3,3,0,0
+C_bounded_850,S2e_regional_heartland_anti,Assam,21,15,6,0
+C_bounded_850,S2e_regional_heartland_anti,Bihar,70,44,25,1
+C_bounded_850,S2e_regional_heartland_anti,Chandigarh,2,0,2,0
+C_bounded_850,S2e_regional_heartland_anti,Chhattisgarh,17,9,8,0
+C_bounded_850,S2e_regional_heartland_anti,Dadra & Nagar Haveli and Daman & Diu,3,2,0,1
+C_bounded_850,S2e_regional_heartland_anti,Delhi,11,11,0,0
+C_bounded_850,S2e_regional_heartland_anti,Goa,3,2,1,0
+C_bounded_850,S2e_regional_heartland_anti,Gujarat,41,40,1,0
+C_bounded_850,S2e_regional_heartland_anti,Haryana,17,4,13,0
+C_bounded_850,S2e_regional_heartland_anti,Himachal Pradesh,6,6,0,0
+C_bounded_850,S2e_regional_heartland_anti,Jammu & Kashmir,8,3,4,1
+C_bounded_850,S2e_regional_heartland_anti,Jharkhand,22,12,10,0
+C_bounded_850,S2e_regional_heartland_anti,Karnataka,41,31,10,0
+C_bounded_850,S2e_regional_heartland_anti,Kerala,28,1,27,0
+C_bounded_850,S2e_regional_heartland_anti,Ladakh,2,0,0,2
+C_bounded_850,S2e_regional_heartland_anti,Lakshadweep,2,0,2,0
+C_bounded_850,S2e_regional_heartland_anti,Madhya Pradesh,49,43,6,0
+C_bounded_850,S2e_regional_heartland_anti,Maharashtra,76,30,45,1
+C_bounded_850,S2e_regional_heartland_anti,Manipur,3,0,3,0
+C_bounded_850,S2e_regional_heartland_anti,Meghalaya,3,0,1,2
+C_bounded_850,S2e_regional_heartland_anti,Mizoram,2,0,0,2
+C_bounded_850,S2e_regional_heartland_anti,Nagaland,2,0,2,0
+C_bounded_850,S2e_regional_heartland_anti,Odisha,30,28,2,0
+C_bounded_850,S2e_regional_heartland_anti,Puducherry,2,0,2,0
+C_bounded_850,S2e_regional_heartland_anti,Punjab,19,0,17,2
+C_bounded_850,S2e_regional_heartland_anti,Rajasthan,43,17,26,0
+C_bounded_850,S2e_regional_heartland_anti,Sikkim,2,2,0,0
+C_bounded_850,S2e_regional_heartland_anti,Tamil Nadu,55,0,55,0
+C_bounded_850,S2e_regional_heartland_anti,Telangana,24,13,10,1
+C_bounded_850,S2e_regional_heartland_anti,Tripura,3,3,0,0
+C_bounded_850,S2e_regional_heartland_anti,Uttar Pradesh,135,31,103,1
+C_bounded_850,S2e_regional_heartland_anti,Uttarakhand,7,7,0,0
+C_bounded_850,S2e_regional_heartland_anti,West Bengal,61,16,45,0
+actual_2024_PCs,S1_no_change,Andaman & Nicobar Islands,1,1,0,0
+actual_2024_PCs,S1_no_change,Andhra Pradesh,25,21,0,4
+actual_2024_PCs,S1_no_change,Arunachal Pradesh,2,2,0,0
+actual_2024_PCs,S1_no_change,Assam,14,11,3,0
+actual_2024_PCs,S1_no_change,Bihar,40,30,9,1
+actual_2024_PCs,S1_no_change,Chandigarh,1,0,1,0
+actual_2024_PCs,S1_no_change,Chhattisgarh,11,10,1,0
+actual_2024_PCs,S1_no_change,Dadra & Nagar Haveli and Daman & Diu,2,1,0,1
+actual_2024_PCs,S1_no_change,Delhi,7,7,0,0
+actual_2024_PCs,S1_no_change,Goa,2,1,1,0
+actual_2024_PCs,S1_no_change,Gujarat,26,25,1,0
+actual_2024_PCs,S1_no_change,Haryana,10,5,5,0
+actual_2024_PCs,S1_no_change,Himachal Pradesh,4,4,0,0
+actual_2024_PCs,S1_no_change,Jammu & Kashmir,5,2,2,1
+actual_2024_PCs,S1_no_change,Jharkhand,14,9,5,0
+actual_2024_PCs,S1_no_change,Karnataka,28,19,9,0
+actual_2024_PCs,S1_no_change,Kerala,20,1,19,0
+actual_2024_PCs,S1_no_change,Ladakh,1,0,0,1
+actual_2024_PCs,S1_no_change,Lakshadweep,1,0,1,0
+actual_2024_PCs,S1_no_change,Madhya Pradesh,29,29,0,0
+actual_2024_PCs,S1_no_change,Maharashtra,48,17,30,1
+actual_2024_PCs,S1_no_change,Manipur,2,0,2,0
+actual_2024_PCs,S1_no_change,Meghalaya,2,0,1,1
+actual_2024_PCs,S1_no_change,Mizoram,1,0,0,1
+actual_2024_PCs,S1_no_change,Nagaland,1,0,1,0
+actual_2024_PCs,S1_no_change,Odisha,21,20,1,0
+actual_2024_PCs,S1_no_change,Puducherry,1,0,1,0
+actual_2024_PCs,S1_no_change,Punjab,13,0,10,3
+actual_2024_PCs,S1_no_change,Rajasthan,25,14,11,0
+actual_2024_PCs,S1_no_change,Sikkim,1,1,0,0
+actual_2024_PCs,S1_no_change,Tamil Nadu,39,0,39,0
+actual_2024_PCs,S1_no_change,Telangana,17,8,8,1
+actual_2024_PCs,S1_no_change,Tripura,2,2,0,0
+actual_2024_PCs,S1_no_change,Uttar Pradesh,80,36,43,1
+actual_2024_PCs,S1_no_change,Uttarakhand,5,5,0,0
+actual_2024_PCs,S1_no_change,West Bengal,42,12,30,0
+actual_2024_PCs,S2a_NDA_minus3_uniform,Andaman & Nicobar Islands,1,1,0,0
+actual_2024_PCs,S2a_NDA_minus3_uniform,Andhra Pradesh,25,20,0,5
+actual_2024_PCs,S2a_NDA_minus3_uniform,Arunachal Pradesh,2,2,0,0
+actual_2024_PCs,S2a_NDA_minus3_uniform,Assam,14,9,4,1
+actual_2024_PCs,S2a_NDA_minus3_uniform,Bihar,40,25,14,1
+actual_2024_PCs,S2a_NDA_minus3_uniform,Chandigarh,1,0,1,0
+actual_2024_PCs,S2a_NDA_minus3_uniform,Chhattisgarh,11,5,6,0
+actual_2024_PCs,S2a_NDA_minus3_uniform,Dadra & Nagar Haveli and Daman & Diu,2,1,0,1
+actual_2024_PCs,S2a_NDA_minus3_uniform,Delhi,7,7,0,0
+actual_2024_PCs,S2a_NDA_minus3_uniform,Goa,2,1,1,0
+actual_2024_PCs,S2a_NDA_minus3_uniform,Gujarat,26,24,2,0
+actual_2024_PCs,S2a_NDA_minus3_uniform,Haryana,10,2,8,0
+actual_2024_PCs,S2a_NDA_minus3_uniform,Himachal Pradesh,4,4,0,0
+actual_2024_PCs,S2a_NDA_minus3_uniform,Jammu & Kashmir,5,2,2,1
+actual_2024_PCs,S2a_NDA_minus3_uniform,Jharkhand,14,9,5,0
+actual_2024_PCs,S2a_NDA_minus3_uniform,Karnataka,28,14,14,0
+actual_2024_PCs,S2a_NDA_minus3_uniform,Kerala,20,1,19,0
+actual_2024_PCs,S2a_NDA_minus3_uniform,Ladakh,1,0,0,1
+actual_2024_PCs,S2a_NDA_minus3_uniform,Lakshadweep,1,0,1,0
+actual_2024_PCs,S2a_NDA_minus3_uniform,Madhya Pradesh,29,27,2,0
+actual_2024_PCs,S2a_NDA_minus3_uniform,Maharashtra,48,11,36,1
+actual_2024_PCs,S2a_NDA_minus3_uniform,Manipur,2,0,2,0
+actual_2024_PCs,S2a_NDA_minus3_uniform,Meghalaya,2,0,1,1
+actual_2024_PCs,S2a_NDA_minus3_uniform,Mizoram,1,0,0,1
+actual_2024_PCs,S2a_NDA_minus3_uniform,Nagaland,1,0,1,0
+actual_2024_PCs,S2a_NDA_minus3_uniform,Odisha,21,14,1,6
+actual_2024_PCs,S2a_NDA_minus3_uniform,Puducherry,1,0,1,0
+actual_2024_PCs,S2a_NDA_minus3_uniform,Punjab,13,0,10,3
+actual_2024_PCs,S2a_NDA_minus3_uniform,Rajasthan,25,9,16,0
+actual_2024_PCs,S2a_NDA_minus3_uniform,Sikkim,1,1,0,0
+actual_2024_PCs,S2a_NDA_minus3_uniform,Tamil Nadu,39,0,39,0
+actual_2024_PCs,S2a_NDA_minus3_uniform,Telangana,17,5,11,1
+actual_2024_PCs,S2a_NDA_minus3_uniform,Tripura,2,2,0,0
+actual_2024_PCs,S2a_NDA_minus3_uniform,Uttar Pradesh,80,15,64,1
+actual_2024_PCs,S2a_NDA_minus3_uniform,Uttarakhand,5,5,0,0
+actual_2024_PCs,S2a_NDA_minus3_uniform,West Bengal,42,2,40,0
+actual_2024_PCs,S2b_NDA_minus5_uniform,Andaman & Nicobar Islands,1,0,1,0
+actual_2024_PCs,S2b_NDA_minus5_uniform,Andhra Pradesh,25,17,0,8
+actual_2024_PCs,S2b_NDA_minus5_uniform,Arunachal Pradesh,2,1,1,0
+actual_2024_PCs,S2b_NDA_minus5_uniform,Assam,14,8,5,1
+actual_2024_PCs,S2b_NDA_minus5_uniform,Bihar,40,18,20,2
+actual_2024_PCs,S2b_NDA_minus5_uniform,Chandigarh,1,0,1,0
+actual_2024_PCs,S2b_NDA_minus5_uniform,Chhattisgarh,11,5,6,0
+actual_2024_PCs,S2b_NDA_minus5_uniform,Dadra & Nagar Haveli and Daman & Diu,2,1,0,1
+actual_2024_PCs,S2b_NDA_minus5_uniform,Delhi,7,2,5,0
+actual_2024_PCs,S2b_NDA_minus5_uniform,Goa,2,1,1,0
+actual_2024_PCs,S2b_NDA_minus5_uniform,Gujarat,26,22,4,0
+actual_2024_PCs,S2b_NDA_minus5_uniform,Haryana,10,2,8,0
+actual_2024_PCs,S2b_NDA_minus5_uniform,Himachal Pradesh,4,2,2,0
+actual_2024_PCs,S2b_NDA_minus5_uniform,Jammu & Kashmir,5,2,2,1
+actual_2024_PCs,S2b_NDA_minus5_uniform,Jharkhand,14,6,8,0
+actual_2024_PCs,S2b_NDA_minus5_uniform,Karnataka,28,11,17,0
+actual_2024_PCs,S2b_NDA_minus5_uniform,Kerala,20,0,20,0
+actual_2024_PCs,S2b_NDA_minus5_uniform,Ladakh,1,0,0,1
+actual_2024_PCs,S2b_NDA_minus5_uniform,Lakshadweep,1,0,1,0
+actual_2024_PCs,S2b_NDA_minus5_uniform,Madhya Pradesh,29,22,7,0
+actual_2024_PCs,S2b_NDA_minus5_uniform,Maharashtra,48,9,38,1
+actual_2024_PCs,S2b_NDA_minus5_uniform,Manipur,2,0,2,0
+actual_2024_PCs,S2b_NDA_minus5_uniform,Meghalaya,2,0,1,1
+actual_2024_PCs,S2b_NDA_minus5_uniform,Mizoram,1,0,0,1
+actual_2024_PCs,S2b_NDA_minus5_uniform,Nagaland,1,0,1,0
+actual_2024_PCs,S2b_NDA_minus5_uniform,Odisha,21,8,1,12
+actual_2024_PCs,S2b_NDA_minus5_uniform,Puducherry,1,0,1,0
+actual_2024_PCs,S2b_NDA_minus5_uniform,Punjab,13,0,10,3
+actual_2024_PCs,S2b_NDA_minus5_uniform,Rajasthan,25,8,17,0
+actual_2024_PCs,S2b_NDA_minus5_uniform,Sikkim,1,1,0,0
+actual_2024_PCs,S2b_NDA_minus5_uniform,Tamil Nadu,39,0,39,0
+actual_2024_PCs,S2b_NDA_minus5_uniform,Telangana,17,3,13,1
+actual_2024_PCs,S2b_NDA_minus5_uniform,Tripura,2,2,0,0
+actual_2024_PCs,S2b_NDA_minus5_uniform,Uttar Pradesh,80,11,68,1
+actual_2024_PCs,S2b_NDA_minus5_uniform,Uttarakhand,5,5,0,0
+actual_2024_PCs,S2b_NDA_minus5_uniform,West Bengal,42,2,40,0
+actual_2024_PCs,S2c_NDA_plus3_uniform,Andaman & Nicobar Islands,1,1,0,0
+actual_2024_PCs,S2c_NDA_plus3_uniform,Andhra Pradesh,25,25,0,0
+actual_2024_PCs,S2c_NDA_plus3_uniform,Arunachal Pradesh,2,2,0,0
+actual_2024_PCs,S2c_NDA_plus3_uniform,Assam,14,11,3,0
+actual_2024_PCs,S2c_NDA_plus3_uniform,Bihar,40,36,4,0
+actual_2024_PCs,S2c_NDA_plus3_uniform,Chandigarh,1,1,0,0
+actual_2024_PCs,S2c_NDA_plus3_uniform,Chhattisgarh,11,11,0,0
+actual_2024_PCs,S2c_NDA_plus3_uniform,Dadra & Nagar Haveli and Daman & Diu,2,1,0,1
+actual_2024_PCs,S2c_NDA_plus3_uniform,Delhi,7,7,0,0
+actual_2024_PCs,S2c_NDA_plus3_uniform,Goa,2,2,0,0
+actual_2024_PCs,S2c_NDA_plus3_uniform,Gujarat,26,26,0,0
+actual_2024_PCs,S2c_NDA_plus3_uniform,Haryana,10,8,2,0
+actual_2024_PCs,S2c_NDA_plus3_uniform,Himachal Pradesh,4,4,0,0
+actual_2024_PCs,S2c_NDA_plus3_uniform,Jammu & Kashmir,5,2,2,1
+actual_2024_PCs,S2c_NDA_plus3_uniform,Jharkhand,14,10,4,0
+actual_2024_PCs,S2c_NDA_plus3_uniform,Karnataka,28,23,5,0
+actual_2024_PCs,S2c_NDA_plus3_uniform,Kerala,20,3,17,0
+actual_2024_PCs,S2c_NDA_plus3_uniform,Ladakh,1,0,0,1
+actual_2024_PCs,S2c_NDA_plus3_uniform,Lakshadweep,1,0,1,0
+actual_2024_PCs,S2c_NDA_plus3_uniform,Madhya Pradesh,29,29,0,0
+actual_2024_PCs,S2c_NDA_plus3_uniform,Maharashtra,48,28,19,1
+actual_2024_PCs,S2c_NDA_plus3_uniform,Manipur,2,0,2,0
+actual_2024_PCs,S2c_NDA_plus3_uniform,Meghalaya,2,0,1,1
+actual_2024_PCs,S2c_NDA_plus3_uniform,Mizoram,1,0,0,1
+actual_2024_PCs,S2c_NDA_plus3_uniform,Nagaland,1,0,1,0
+actual_2024_PCs,S2c_NDA_plus3_uniform,Odisha,21,20,1,0
+actual_2024_PCs,S2c_NDA_plus3_uniform,Puducherry,1,0,1,0
+actual_2024_PCs,S2c_NDA_plus3_uniform,Punjab,13,4,6,3
+actual_2024_PCs,S2c_NDA_plus3_uniform,Rajasthan,25,20,5,0
+actual_2024_PCs,S2c_NDA_plus3_uniform,Sikkim,1,1,0,0
+actual_2024_PCs,S2c_NDA_plus3_uniform,Tamil Nadu,39,1,36,2
+actual_2024_PCs,S2c_NDA_plus3_uniform,Telangana,17,9,7,1
+actual_2024_PCs,S2c_NDA_plus3_uniform,Tripura,2,2,0,0
+actual_2024_PCs,S2c_NDA_plus3_uniform,Uttar Pradesh,80,53,26,1
+actual_2024_PCs,S2c_NDA_plus3_uniform,Uttarakhand,5,5,0,0
+actual_2024_PCs,S2c_NDA_plus3_uniform,West Bengal,42,21,21,0
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Andaman & Nicobar Islands,1,1,0,0
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Andhra Pradesh,25,20,0,5
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Arunachal Pradesh,2,2,0,0
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Assam,14,11,3,0
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Bihar,40,33,7,0
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Chandigarh,1,0,1,0
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Chhattisgarh,11,11,0,0
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Dadra & Nagar Haveli and Daman & Diu,2,1,0,1
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Delhi,7,7,0,0
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Goa,2,1,1,0
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Gujarat,26,25,1,0
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Haryana,10,7,3,0
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Himachal Pradesh,4,4,0,0
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Jammu & Kashmir,5,2,2,1
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Jharkhand,14,10,4,0
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Karnataka,28,12,16,0
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Kerala,20,0,20,0
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Ladakh,1,0,0,1
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Lakshadweep,1,0,1,0
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Madhya Pradesh,29,29,0,0
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Maharashtra,48,17,30,1
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Manipur,2,0,2,0
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Meghalaya,2,0,1,1
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Mizoram,1,0,0,1
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Nagaland,1,0,1,0
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Odisha,21,20,1,0
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Puducherry,1,0,1,0
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Punjab,13,0,10,3
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Rajasthan,25,16,9,0
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Sikkim,1,1,0,0
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Tamil Nadu,39,0,39,0
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Telangana,17,4,12,1
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Tripura,2,2,0,0
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Uttar Pradesh,80,47,32,1
+actual_2024_PCs,S2d_regional_south_anti_north_pro,Uttarakhand,5,5,0,0
+actual_2024_PCs,S2d_regional_south_anti_north_pro,West Bengal,42,12,30,0
+actual_2024_PCs,S2e_regional_heartland_anti,Andaman & Nicobar Islands,1,1,0,0
+actual_2024_PCs,S2e_regional_heartland_anti,Andhra Pradesh,25,21,0,4
+actual_2024_PCs,S2e_regional_heartland_anti,Arunachal Pradesh,2,2,0,0
+actual_2024_PCs,S2e_regional_heartland_anti,Assam,14,11,3,0
+actual_2024_PCs,S2e_regional_heartland_anti,Bihar,40,22,17,1
+actual_2024_PCs,S2e_regional_heartland_anti,Chandigarh,1,0,1,0
+actual_2024_PCs,S2e_regional_heartland_anti,Chhattisgarh,11,5,6,0
+actual_2024_PCs,S2e_regional_heartland_anti,Dadra & Nagar Haveli and Daman & Diu,2,1,0,1
+actual_2024_PCs,S2e_regional_heartland_anti,Delhi,7,7,0,0
+actual_2024_PCs,S2e_regional_heartland_anti,Goa,2,1,1,0
+actual_2024_PCs,S2e_regional_heartland_anti,Gujarat,26,25,1,0
+actual_2024_PCs,S2e_regional_heartland_anti,Haryana,10,2,8,0
+actual_2024_PCs,S2e_regional_heartland_anti,Himachal Pradesh,4,4,0,0
+actual_2024_PCs,S2e_regional_heartland_anti,Jammu & Kashmir,5,2,2,1
+actual_2024_PCs,S2e_regional_heartland_anti,Jharkhand,14,7,7,0
+actual_2024_PCs,S2e_regional_heartland_anti,Karnataka,28,19,9,0
+actual_2024_PCs,S2e_regional_heartland_anti,Kerala,20,1,19,0
+actual_2024_PCs,S2e_regional_heartland_anti,Ladakh,1,0,0,1
+actual_2024_PCs,S2e_regional_heartland_anti,Lakshadweep,1,0,1,0
+actual_2024_PCs,S2e_regional_heartland_anti,Madhya Pradesh,29,24,5,0
+actual_2024_PCs,S2e_regional_heartland_anti,Maharashtra,48,17,30,1
+actual_2024_PCs,S2e_regional_heartland_anti,Manipur,2,0,2,0
+actual_2024_PCs,S2e_regional_heartland_anti,Meghalaya,2,0,1,1
+actual_2024_PCs,S2e_regional_heartland_anti,Mizoram,1,0,0,1
+actual_2024_PCs,S2e_regional_heartland_anti,Nagaland,1,0,1,0
+actual_2024_PCs,S2e_regional_heartland_anti,Odisha,21,20,1,0
+actual_2024_PCs,S2e_regional_heartland_anti,Puducherry,1,0,1,0
+actual_2024_PCs,S2e_regional_heartland_anti,Punjab,13,0,10,3
+actual_2024_PCs,S2e_regional_heartland_anti,Rajasthan,25,9,16,0
+actual_2024_PCs,S2e_regional_heartland_anti,Sikkim,1,1,0,0
+actual_2024_PCs,S2e_regional_heartland_anti,Tamil Nadu,39,0,39,0
+actual_2024_PCs,S2e_regional_heartland_anti,Telangana,17,8,8,1
+actual_2024_PCs,S2e_regional_heartland_anti,Tripura,2,2,0,0
+actual_2024_PCs,S2e_regional_heartland_anti,Uttar Pradesh,80,12,67,1
+actual_2024_PCs,S2e_regional_heartland_anti,Uttarakhand,5,5,0,0
+actual_2024_PCs,S2e_regional_heartland_anti,West Bengal,42,12,30,0
+current_543,S3_intrastate_growth_weights,Andaman & Nicobar Islands,1,1,0,0
+current_543,S3_intrastate_growth_weights,Andhra Pradesh,25,22,0,3
+current_543,S3_intrastate_growth_weights,Arunachal Pradesh,2,2,0,0
+current_543,S3_intrastate_growth_weights,Assam,14,10,4,0
+current_543,S3_intrastate_growth_weights,Bihar,40,32,8,0
+current_543,S3_intrastate_growth_weights,Chandigarh,1,0,1,0
+current_543,S3_intrastate_growth_weights,Chhattisgarh,11,11,0,0
+current_543,S3_intrastate_growth_weights,Dadra & Nagar Haveli and Daman & Diu,2,2,0,0
+current_543,S3_intrastate_growth_weights,Delhi,7,7,0,0
+current_543,S3_intrastate_growth_weights,Goa,2,1,1,0
+current_543,S3_intrastate_growth_weights,Gujarat,26,25,1,0
+current_543,S3_intrastate_growth_weights,Haryana,10,4,6,0
+current_543,S3_intrastate_growth_weights,Himachal Pradesh,4,4,0,0
+current_543,S3_intrastate_growth_weights,Jammu & Kashmir,5,2,2,1
+current_543,S3_intrastate_growth_weights,Jharkhand,14,11,3,0
+current_543,S3_intrastate_growth_weights,Karnataka,28,21,7,0
+current_543,S3_intrastate_growth_weights,Kerala,20,0,20,0
+current_543,S3_intrastate_growth_weights,Ladakh,1,0,0,1
+current_543,S3_intrastate_growth_weights,Lakshadweep,1,0,1,0
+current_543,S3_intrastate_growth_weights,Madhya Pradesh,29,29,0,0
+current_543,S3_intrastate_growth_weights,Maharashtra,48,20,28,0
+current_543,S3_intrastate_growth_weights,Manipur,2,0,2,0
+current_543,S3_intrastate_growth_weights,Meghalaya,2,0,1,1
+current_543,S3_intrastate_growth_weights,Mizoram,1,0,0,1
+current_543,S3_intrastate_growth_weights,Nagaland,1,0,1,0
+current_543,S3_intrastate_growth_weights,Odisha,21,20,1,0
+current_543,S3_intrastate_growth_weights,Puducherry,1,0,1,0
+current_543,S3_intrastate_growth_weights,Punjab,13,0,11,2
+current_543,S3_intrastate_growth_weights,Rajasthan,25,14,11,0
+current_543,S3_intrastate_growth_weights,Sikkim,1,1,0,0
+current_543,S3_intrastate_growth_weights,Tamil Nadu,39,0,39,0
+current_543,S3_intrastate_growth_weights,Telangana,17,11,5,1
+current_543,S3_intrastate_growth_weights,Tripura,2,2,0,0
+current_543,S3_intrastate_growth_weights,Uttar Pradesh,80,37,43,0
+current_543,S3_intrastate_growth_weights,Uttarakhand,5,5,0,0
+current_543,S3_intrastate_growth_weights,West Bengal,42,13,29,0
+G_uniform50_ceil,S3_intrastate_growth_weights,Andaman & Nicobar Islands,2,2,0,0
+G_uniform50_ceil,S3_intrastate_growth_weights,Andhra Pradesh,38,36,0,2
+G_uniform50_ceil,S3_intrastate_growth_weights,Arunachal Pradesh,3,3,0,0
+G_uniform50_ceil,S3_intrastate_growth_weights,Assam,21,15,6,0
+G_uniform50_ceil,S3_intrastate_growth_weights,Bihar,60,46,13,1
+G_uniform50_ceil,S3_intrastate_growth_weights,Chandigarh,2,0,2,0
+G_uniform50_ceil,S3_intrastate_growth_weights,Chhattisgarh,17,17,0,0
+G_uniform50_ceil,S3_intrastate_growth_weights,Dadra & Nagar Haveli and Daman & Diu,3,2,0,1
+G_uniform50_ceil,S3_intrastate_growth_weights,Delhi,11,11,0,0
+G_uniform50_ceil,S3_intrastate_growth_weights,Goa,3,2,1,0
+G_uniform50_ceil,S3_intrastate_growth_weights,Gujarat,39,38,1,0
+G_uniform50_ceil,S3_intrastate_growth_weights,Haryana,15,7,8,0
+G_uniform50_ceil,S3_intrastate_growth_weights,Himachal Pradesh,6,6,0,0
+G_uniform50_ceil,S3_intrastate_growth_weights,Jammu & Kashmir,8,3,4,1
+G_uniform50_ceil,S3_intrastate_growth_weights,Jharkhand,21,16,5,0
+G_uniform50_ceil,S3_intrastate_growth_weights,Karnataka,42,31,11,0
+G_uniform50_ceil,S3_intrastate_growth_weights,Kerala,30,1,29,0
+G_uniform50_ceil,S3_intrastate_growth_weights,Ladakh,2,0,0,2
+G_uniform50_ceil,S3_intrastate_growth_weights,Lakshadweep,2,0,2,0
+G_uniform50_ceil,S3_intrastate_growth_weights,Madhya Pradesh,44,44,0,0
+G_uniform50_ceil,S3_intrastate_growth_weights,Maharashtra,72,27,44,1
+G_uniform50_ceil,S3_intrastate_growth_weights,Manipur,3,0,3,0
+G_uniform50_ceil,S3_intrastate_growth_weights,Meghalaya,3,0,1,2
+G_uniform50_ceil,S3_intrastate_growth_weights,Mizoram,2,0,0,2
+G_uniform50_ceil,S3_intrastate_growth_weights,Nagaland,2,0,2,0
+G_uniform50_ceil,S3_intrastate_growth_weights,Odisha,32,30,2,0
+G_uniform50_ceil,S3_intrastate_growth_weights,Puducherry,2,0,2,0
+G_uniform50_ceil,S3_intrastate_growth_weights,Punjab,20,0,18,2
+G_uniform50_ceil,S3_intrastate_growth_weights,Rajasthan,38,21,17,0
+G_uniform50_ceil,S3_intrastate_growth_weights,Sikkim,2,2,0,0
+G_uniform50_ceil,S3_intrastate_growth_weights,Tamil Nadu,59,0,59,0
+G_uniform50_ceil,S3_intrastate_growth_weights,Telangana,26,14,11,1
+G_uniform50_ceil,S3_intrastate_growth_weights,Tripura,3,3,0,0
+G_uniform50_ceil,S3_intrastate_growth_weights,Uttar Pradesh,120,54,65,1
+G_uniform50_ceil,S3_intrastate_growth_weights,Uttarakhand,8,8,0,0
+G_uniform50_ceil,S3_intrastate_growth_weights,West Bengal,63,16,47,0
+A_pop2011_850,S3_intrastate_growth_weights,Andaman & Nicobar Islands,1,1,0,0
+A_pop2011_850,S3_intrastate_growth_weights,Andhra Pradesh,35,32,0,3
+A_pop2011_850,S3_intrastate_growth_weights,Arunachal Pradesh,1,1,0,0
+A_pop2011_850,S3_intrastate_growth_weights,Assam,22,16,6,0
+A_pop2011_850,S3_intrastate_growth_weights,Bihar,73,55,17,1
+A_pop2011_850,S3_intrastate_growth_weights,Chandigarh,1,0,1,0
+A_pop2011_850,S3_intrastate_growth_weights,Chhattisgarh,18,18,0,0
+A_pop2011_850,S3_intrastate_growth_weights,Dadra & Nagar Haveli and Daman & Diu,1,1,0,0
+A_pop2011_850,S3_intrastate_growth_weights,Delhi,12,12,0,0
+A_pop2011_850,S3_intrastate_growth_weights,Goa,1,1,0,0
+A_pop2011_850,S3_intrastate_growth_weights,Gujarat,42,41,1,0
+A_pop2011_850,S3_intrastate_growth_weights,Haryana,18,9,9,0
+A_pop2011_850,S3_intrastate_growth_weights,Himachal Pradesh,5,5,0,0
+A_pop2011_850,S3_intrastate_growth_weights,Jammu & Kashmir,9,4,3,2
+A_pop2011_850,S3_intrastate_growth_weights,Jharkhand,23,17,6,0
+A_pop2011_850,S3_intrastate_growth_weights,Karnataka,43,33,10,0
+A_pop2011_850,S3_intrastate_growth_weights,Kerala,23,0,23,0
+A_pop2011_850,S3_intrastate_growth_weights,Ladakh,1,0,0,1
+A_pop2011_850,S3_intrastate_growth_weights,Lakshadweep,1,0,1,0
+A_pop2011_850,S3_intrastate_growth_weights,Madhya Pradesh,51,51,0,0
+A_pop2011_850,S3_intrastate_growth_weights,Maharashtra,78,30,47,1
+A_pop2011_850,S3_intrastate_growth_weights,Manipur,2,0,2,0
+A_pop2011_850,S3_intrastate_growth_weights,Meghalaya,2,0,1,1
+A_pop2011_850,S3_intrastate_growth_weights,Mizoram,1,0,0,1
+A_pop2011_850,S3_intrastate_growth_weights,Nagaland,1,0,1,0
+A_pop2011_850,S3_intrastate_growth_weights,Odisha,29,27,2,0
+A_pop2011_850,S3_intrastate_growth_weights,Puducherry,1,0,1,0
+A_pop2011_850,S3_intrastate_growth_weights,Punjab,19,0,17,2
+A_pop2011_850,S3_intrastate_growth_weights,Rajasthan,48,25,23,0
+A_pop2011_850,S3_intrastate_growth_weights,Sikkim,1,1,0,0
+A_pop2011_850,S3_intrastate_growth_weights,Tamil Nadu,50,0,50,0
+A_pop2011_850,S3_intrastate_growth_weights,Telangana,24,12,11,1
+A_pop2011_850,S3_intrastate_growth_weights,Tripura,3,3,0,0
+A_pop2011_850,S3_intrastate_growth_weights,Uttar Pradesh,139,65,74,0
+A_pop2011_850,S3_intrastate_growth_weights,Uttarakhand,7,7,0,0
+A_pop2011_850,S3_intrastate_growth_weights,West Bengal,64,18,46,0
